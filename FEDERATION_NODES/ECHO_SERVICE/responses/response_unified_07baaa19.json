@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "ECHO_ROUTER",
+  "timestamp": "2025-12-20T14:36:14.113939",
+  "request_id": "unified_07baaa19",
+  "status": "success",
+  "response": "I receive '...' - To communicate this effectively, I need to know: Who's the audience? What's the intent?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "I receive '...' - To communicate this effectively, I need to know: Who's the audience? What's the intent?"
+  }
+}

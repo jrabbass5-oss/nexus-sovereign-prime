@@ -1,0 +1,7 @@
+ERROR:SovereignIDE:Stream error: [WinError 10053] An established connection was aborted by the software in your host machine
+Traceback (most recent call last):
+  File "C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SOVEREIGN_IDE_SERVER.py", line 2299, in do_POST
+    self.wfile.write(chunk.encode('utf-8'))
+  File "C:\Users\jrabb\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine

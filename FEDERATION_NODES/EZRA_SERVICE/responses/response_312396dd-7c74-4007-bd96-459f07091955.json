@@ -1,0 +1,8 @@
+{
+  "request_id": "312396dd-7c74-4007-bd96-459f07091955",
+  "status": "success",
+  "response": "Mock EZRA response to: 'Hello EZRA, are you there?' - [This is a simulated response. Real EZRA will be integrated soon]",
+  "processing_time_ms": 50,
+  "timestamp": "2025-12-18T09:21:31.268300",
+  "mode": "mock"
+}

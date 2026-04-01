@@ -1,0 +1,41 @@
+# EZRA Backend - Production Dependencies
+# Install with: pip install -r requirements-prod.txt
+
+# Core Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+
+# WSGI Servers (choose one based on deployment method)
+gunicorn==21.2.0           # Recommended production server
+# uwsgi==2.0.23            # Alternative to Gunicorn
+# waitress==2.1.2          # Windows-friendly alternative
+
+# Performance & Async
+gevent==23.9.1             # For async workers with Gunicorn
+greenlet==3.0.1            # Required by gevent
+
+# Monitoring & Logging
+python-dotenv==1.0.0       # Environment variable management
+python-json-logger==2.0.7  # Structured JSON logging
+
+# Security
+cryptography==41.0.7       # For HTTPS/SSL support
+pyOpenSSL==23.3.0          # OpenSSL bindings
+
+# Database (if needed)
+# SQLAlchemy==2.0.23
+# psycopg2-binary==2.9.9    # PostgreSQL adapter
+# pymongo==4.6.0            # MongoDB adapter
+
+# Caching (if needed)
+# redis==5.0.1              # Redis client
+
+# API Documentation
+# flask-restx==0.5.1        # API documentation
+
+# Development Tools (optional, not needed in production)
+# pytest==7.4.3
+# pytest-cov==4.1.0
+# black==23.12.0
+# flake8==6.1.0
+# mypy==1.7.1

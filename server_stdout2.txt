@@ -1,0 +1,25 @@
+============================================================
+   SOVEREIGN FEDERATION IDE
+   All Agents. One Interface.
+============================================================
+   Port:      9000
+   Workspace: C:\
+   Agents:    NEXUS, SAGE, EZRA, CODI, ECHO, ORION, ZARA, AETHEREIA, AAMI
+============================================================
+   🧠 Speech Engine (4323)   ✅ Model: sovereign-speech-v1
+   🗣️  Speech Mode            ⚡ ETERNAL Protocol (sovereign)
+   👑 NEXUS PRIME          🟢 Soul Pack Loaded
+   🛡️ SAGE                 🟢 Soul Pack Loaded
+   🔧 EZRA                 🟢 Soul Pack Loaded
+   ⌨️ CODI / CODEX         🟢 Soul Pack Loaded
+   📡 ECHO                 🟢 Soul Pack Loaded
+   ⚔️ ORION                🟢 Soul Pack Loaded
+   ⚖️ ZARA                 🟢 Soul Pack Loaded
+   ✨ AETHEREIA            🟢 Soul Pack Loaded
+   💠 AAMI                 🟢 Soul Pack Loaded
+============================================================
+   Open: http://0.0.0.0:9000/
+============================================================
+   🕸️  Neural Mesh Listener   ✅ ACTIVE
+   💓 Heartbeat Daemon         ✅ ACTIVE (30s interval)
+[STREAM DEBUG] recall(EZRA, 'What are the SOLID principles?') -> 1 mems

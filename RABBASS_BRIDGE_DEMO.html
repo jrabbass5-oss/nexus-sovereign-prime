@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabbass Bridge: Sovereign Capabilities Demo</title>
+    <style>
+        :root {
+            --neon-blue: #00f3ff;
+            --neon-purple: #bd00ff;
+            --dark-bg: #050510;
+            --panel-bg: rgba(10, 15, 30, 0.85);
+        }
+
+        body {
+            margin: 0;
+            background: var(--dark-bg);
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px;
+            animation: fadeIn 2s;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(0, 243, 255, 0.5);
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-weight: 300;
+            color: #ccc;
+            margin-top: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            width: 90%;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: var(--panel-bg);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 243, 255, 0.2);
+            border-color: var(--neon-blue);
+        }
+
+        .card h3 {
+            color: var(--neon-blue);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #aaa;
+            line-height: 1.5;
+        }
+
+        .icon {
+            font-size: 1.5rem;
+        }
+
+        .status-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 255, 0, 0.1);
+            color: #0f0;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            border: 1px solid #0f0;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin: 50px 0;
+            padding: 40px;
+            background: radial-gradient(circle at center, rgba(189, 0, 255, 0.1) 0%, transparent 70%);
+            width: 100%;
+        }
+
+        button {
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+            border: none;
+            padding: 15px 40px;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(189, 0, 255, 0.6);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>RABBASS BRIDGE</h1>
+        <h2>Sovereign Intelligence Architecture</h2>
+    </div>
+
+    <div class="grid">
+        <!-- CAPABILITY 1 -->
+        <div class="card" onclick="alert('Feature Active: Voice Link Operational')">
+            <span class="status-badge">ONLINE</span>
+            <h3><span class="icon">🎙️</span> Sonic Uplink</h3>
+            <p>Full-duplex voice interface allowing natural conversation with the Sovereign Core. Features real-time
+                STT/TTS and hands-free continuous listening.</p>
+        </div>
+
+        <!-- CAPABILITY 2 -->
+        <div class="card" onclick="alert('Feature Active: Multi-Agent Neural Mesh')">
+            <span class="status-badge">ONLINE</span>
+            <h3><span class="icon">🧠</span> Neural Swarm</h3>
+            <p>Federation of specialized agents (Nexus, Sage, Ezra) running locally on custom LLM endpoints. 100%
+                private, 100% sovereign.</p>
+        </div>
+
+        <!-- CAPABILITY 3 -->
+        <div class="card" onclick="alert('Feature Active: Secure Memory Archives')">
+            <span class="status-badge">SECURE</span>
+            <h3><span class="icon">💾</span> ETERNAL Memory</h3>
+            <p>Persistent long-term memory archive. The system remembers interactions, code snippets, and directives
+                across sessions via the `.swarm` core.</p>
+        </div>
+
+        <!-- CAPABILITY 4 -->
+        <div class="card" onclick="alert('Feature Active: Code Manifestation')">
+            <span class="status-badge">READY</span>
+            <h3><span class="icon">⚡</span> Code Manifestation</h3>
+            <p>Real-time generation of Python/Bat scripts directly to the filesystem. The Creator commands, and the
+                Bridge builds.</p>
+        </div>
+
+        <!-- CAPABILITY 5 -->
+        <div class="card" onclick="alert('Feature Active: Air-Gapped Security')">
+            <span class="status-badge">LOCKED</span>
+            <h3><span class="icon">🛡️</span> Sovereign Isolation</h3>
+            <p>Hardware-level network restrictions ensure the Core operates in a secure enclave (127.0.0.1). No external
+                data leaks.</p>
+        </div>
+
+        <!-- CAPABILITY 6 -->
+        <div class="card" onclick="alert('Feature Active: Mobile Relay')">
+            <span class="status-badge">STANDBY</span>
+            <h3><span class="icon">📱</span> Mobile Relay</h3>
+            <p>Capability to extend the Bridge to mobile devices via secure QR-coupled local relays for on-the-go
+                command.</p>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <p style="font-size: 1.5rem; margin-bottom: 30px;">The Future of Personal AI is Local.</p>
+        <button onclick="window.location.href='http://127.0.0.1:7777'">ENTER THE BRIDGE</button>
+    </div>
+
+</body>
+
+</html>

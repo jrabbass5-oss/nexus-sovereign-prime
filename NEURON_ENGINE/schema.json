@@ -1,0 +1,27 @@
+{
+  "neuron_columns": [
+    "id",
+    "name",
+    "name_bytes",
+    "region",
+    "triggers",
+    "directive",
+    "fire_count",
+    "generation",
+    "parent",
+    "learned",
+    "dormant",
+    "created_at"
+  ],
+  "fts_sql": "CREATE VIRTUAL TABLE neurons_fts USING fts5(\n            id, triggers, directive,\n            content=neurons,\n            content_rowid=rowid\n        )",
+  "sample": {
+    "id": "s0_n0",
+    "name": "amyg_92f3dc9a_n1",
+    "region": "AMYGDALA",
+    "triggers": "[\"unauthorized\", \"quarantine\"]",
+    "directive": "Threat assessment: unauthorized, quarantine, block. Evaluate",
+    "fire_count": 0
+  },
+  "total_neurons": 1000100,
+  "fts_match_design": 76282
+}

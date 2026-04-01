@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "ZARA_GOVERNANCE",
+  "timestamp": "2025-12-20T14:26:53.151294",
+  "request_id": "test_fcc69705",
+  "status": "success",
+  "response": "I hear you on '...' - Let's ensure this aligns with ethical principles and governance standards. What's your concern?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "I hear you on '...' - Let's ensure this aligns with ethical principles and governance standards. What's your concern?"
+  }
+}

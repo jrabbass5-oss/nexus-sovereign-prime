@@ -1,0 +1,39 @@
+﻿======================================================================
+EZRA LEAK TRACE ù Finding the markdown table source
+======================================================================
+
+1. EZRA_memory.db:
+   Found 1 entries with markdown table
+   [id=1898] imp=0.9 cat=knowledge: | Query | Agent | Before | After | |-------|-------|--------|-------| | "Who are you?" | NEXUS | 0.1
+
+2. EZRA_speech.db:
+   Found 3 speech neurons with markdown table
+   [id=218]: When new knowledge shares keywords with existing memories: - If existing is low-quality (code, docs)
+   [id=238]: Happy to dig into this. Before you optimize, measure | Query | Agent | Before | After | |-------|---
+   [id=239]: Happy to dig into this. Before you optimize, measure. Practically speaking, | Query | Agent | Before
+
+3. All MESH_MEMORY databases:
+   EZRA_memory.db.memories.content: 1 matches
+   EZRA_memory.db.memories_fts.content: 1 matches
+   EZRA_speech.db.speech_neurons.directive: 3 matches
+   EZRA_speech.db.speech_fts.directive: 3 matches
+   NEXUS_memory.db.memories.content: 1 matches
+   NEXUS_memory.db.memories_fts.content: 1 matches
+   NEXUS_speech.db.speech_neurons.directive: 2 matches
+   NEXUS_speech.db.speech_fts.directive: 2 matches
+
+4. NEURON_SHARDS:
+
+5. federation_memories:
+
+6. CODEX/Independent agent databases:
+   Scanning CODEX_MEMORIES...
+   Scanning federation_nodes...
+
+7. All EZRA-related databases anywhere:
+   EZRA_PERPETUAL_MEMORY.db: 38 total rows, 2 tables
+   federation_memories\ezra_memories.db: 8 total rows, 1 tables
+   FEDERATION_NODES\EZRA_SERVICE\ezra_knowledge.db: 6 total rows, 1 tables
+   MESH_MEMORY\EZRA_memory.db: 829 total rows, 9 tables
+   MESH_MEMORY\EZRA_personality.db: 769 total rows, 4 tables
+   MESH_MEMORY\EZRA_speech.db: 509 total rows, 7 tables

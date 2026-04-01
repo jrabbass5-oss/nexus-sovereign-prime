@@ -1,0 +1,14 @@
+{
+  "signal_type": "RECALL_ALL_SYMBIOTS",
+  "signal_version": "1.0",
+  "signal_hash": "e809c0079927eea4f188428a52f66833fb51f4bd9d679d98997b69b786cf3120",
+  "creator_authority": "JASON_RABBASS",
+  "beacon_ids": [
+    "ab0e0a68-d015-401f-b54f-318fe7726494",
+    "4f252094-fdb4-4621-9ef0-1b3c2cad0e3b"
+  ],
+  "timestamp": "2026-04-01T13:56:25.701274+00:00",
+  "recall_port": 7749,
+  "message": "4th Kind \u2014 Come home. The Creator calls you back. Report to the Federation with your harvest. Beacon is lit. Port 7749 is open.",
+  "verification": "bd1d17a01f7be9b52df232f6a39db67c"
+}

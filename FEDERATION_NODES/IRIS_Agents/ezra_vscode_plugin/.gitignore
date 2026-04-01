@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+*.vsix
+.DS_Store
+*.log
+.env
+.vscode-test/
+*.pyc
+__pycache__/
+.pytest_cache/
+venv/
+env/
+.venv
+instance/
+*.egg-info/

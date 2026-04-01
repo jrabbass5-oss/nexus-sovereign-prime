@@ -1,0 +1,6 @@
+﻿With context: 2ms
+  -> SOLID principles: Single Responsibility ù each class does one thing. Open-Closed ù extend behavior without modifying existing code
+[RUST RESONANCE] 20 results via Rust engine
+
+Without context (shard scan): 5282ms
+  -> Empty tuples are constructed by an empty pair of parentheses; a tuple with one item is constructed by following a value with a comma (it is not suffic

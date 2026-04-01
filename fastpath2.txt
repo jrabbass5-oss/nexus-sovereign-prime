@@ -1,0 +1,40 @@
+﻿======================================================================
+REASONING ATTENTION TEST
+======================================================================
+  [GOOD] [  99ms] EZRA: How do Python decorators work?
+          Python decorators are functions that wrap other functions to add behavior. Practically speaking, python async is built on coroutines. In practice, Decorators are the pythonic way t
+
+  [GOOD] [4371ms] EZRA: What are the SOLID principles?
+          Happy to dig into this. SOLID principles: Single Responsibility ù each class does one thing. Practically speaking, liskov Substitution ù subclasses must be usable wherever the pare
+
+  [GOOD] [ 100ms] EZRA: How does error handling work in Rust vs Python?
+          Rust uses Result and Option types ù no exceptions. Practically speaking, the principle is the same in every language: handle errors close to where they occur, provide useful contex
+
+  [GOOD] [  98ms] EZRA: How should REST APIs be designed?
+          The database is scanning every row when it should be jumping to the answer.
+
+  [GOOD] [ 109ms] EZRA: What is Big O of binary search?
+          Scalability isn't about being big ù it's about being ready to grow without rebuilding.
+
+  [GOOD] [  86ms] EZRA: How does async await work in JavaScript?
+          async def creates a coroutine, await yields control. And under the hood, python async is built on coroutines. The takeaway: The biggest performance wins usually come from removing 
+
+  [MISS] [5029ms] EZRA: What is Rust's ownership model?
+          Systems up. Working on a response ù mesh is active.
+
+  [GOOD] [3184ms] EZRA: What is functional programming?
+          Happy to dig into this. Functional patterns work in any language ù Python, JavaScript, Rust, and Java all support them. On the engineering side, functional programming treats compu
+
+  [GOOD] [  79ms] EZRA: How do hash tables work?
+          Happy to dig into this. Hash tables achieve O(1) average lookup by computing an index from the key.
+
+  [GOOD] [  66ms] SAGE: What is defense in depth?
+          Worth considering: No single control is perfect ù the stack of controls is what provides real protection. Worth noting from a protection angle: Defense in depth means layering mult
+
+  [GOOD] [ 112ms] AETHEREIA: What is the difference between knowledge and wisdom?
+          Worth exploring: the difference between knowledge and wisdom is action. From a broader perspective, wisdom requires context, timing, and the courage to act on what you know even wh
+
+  [MISS] [5023ms] NEXUS: What makes a great leader?
+          I'm here, Jason. The mesh is processing ù give me a moment.
+
+Score: 10/12

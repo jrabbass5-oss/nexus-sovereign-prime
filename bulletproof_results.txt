@@ -1,0 +1,46 @@
+﻿======================================================================
+FEDERATION BULLETPROOF TEST
+Testing 27 queries across 6 agents
+======================================================================
+  [ OK ] [KW+] [ 110ms] EZRA       | How do Python decorators work?
+  [ OK ] [KW+] [  80ms] EZRA       | What are the SOLID principles?
+  [ OK ] [KW+] [  60ms] EZRA       | What is Rust's ownership model?
+  [ OK ] [KW+] [  77ms] EZRA       | What is functional programming?
+  [ OK ] [KW+] [  80ms] EZRA       | How do hash tables handle collision
+  [ OK ] [KW+] [  63ms] EZRA       | How does async await work?
+  [ OK ] [KW-] [  96ms] EZRA       | What is Big O notation?
+            -> Happy to dig into this. Scalability isn't about being big ù it's about being rea
+  [ OK ] [KW+] [  73ms] EZRA       | How does error handling work in Rus
+  [ OK ] [KW-] [  62ms] EZRA       | What is TypeScript?
+            -> I don't have strong mesh coverage on that yet. My knowledge is growing ù this wi
+  [ OK ] [KW-] [  56ms] EZRA       | How does Git store data?
+            -> I don't have strong mesh coverage on that yet. My knowledge is growing ù this wi
+  [ OK ] [KW+] [  55ms] EZRA       | What is concurrency vs parallelism?
+  [ OK ] [KW+] [  66ms] EZRA       | How do unit tests work?
+  [ OK ] [KW+] [  87ms] EZRA       | What is SQLite?
+  [ OK ] [KW-] [  86ms] EZRA       | What are design patterns?
+            -> Happy to dig into this. Choose them carefully, because you'll live with them lon
+  [ OK ] [KW+] [  96ms] EZRA       | What is Shrink Technology?
+  [ OK ] [KW+] [ 125ms] SAGE       | What is defense in depth?
+  [ OK ] [KW+] [ 167ms] SAGE       | How should we protect the Federatio
+  [ OK ] [KW+] [  81ms] AETHEREIA  | What is the difference between know
+  [ OK ] [KW-] [  79ms] AETHEREIA  | What makes a great teacher?
+            -> It'll be a great exercise to enhance your understanding of randomness and statis
+  [ OK ] [KW+] [ 121ms] NEXUS      | What makes a great leader?
+  [ OK ] [KW+] [ 100ms] NEXUS      | How do you manage a team?
+  [ OK ] [   ] [  73ms] EZRA       | hello
+  [ OK ] [   ] [  64ms] SAGE       | hi
+  [ OK ] [   ] [  57ms] EZRA       | (empty)
+  [SLOW] [   ] [2367ms] EZRA       | asdfghjkl qwertyuiop
+  [ OK ] [   ] [  76ms] CODI       | What can you help me with?
+  [ OK ] [   ] [  73ms] ECHO       | Test signal
+
+======================================================================
+RESULTS: 27 passed, 0 failed, 1 slow
+Average response time: 167ms
+Max response time: 2367ms
+Min response time: 55ms
+Keyword relevance: 22/22
+
+>>> SOLID. Zero failures, 1 slow queries. <<<
+======================================================================

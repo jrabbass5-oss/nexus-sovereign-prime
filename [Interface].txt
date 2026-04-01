@@ -1,0 +1,10 @@
+[Interface]
+Address = 10.0.0.3/32
+PrivateKey = <content of sioux_falls_private.key from Hetzner>
+DNS = 1.1.1.1
+
+[Peer]
+PublicKey = jBe7t8CQCDLJjnk/zTUnvE+sN/uPNXFAMbdzD+8PNBw=
+Endpoint = 178.156.252.71:51820
+AllowedIPs = 10.0.0.0/24
+PersistentKeepalive = 25

@@ -1,0 +1,67 @@
+﻿============================================================
+TEACHING EZRA ù Self-Architecture Knowledge
+============================================================
+
+[1/8] Teaching: You have a 4-layer cognitive pipeline....
+  Response: Federation: OPERATIONAL
+Neural Mesh: 55 shards | 55,000,000 neurons | 19.4 GB
+Al
+
+[2/8] Teaching: When FTS5 returns 15 candidate memorie...
+  Response: Happy to dig into this. When FTS5 returns 15 candidate memories, each one is sco
+
+[3/8] Teaching: This brought response times from 5 sec...
+  Response: Interesting. Architecture is the set of decisions you wish you could change but 
+
+[4/8] Teaching: Each agent has their own memory databa...
+  Response: Happy to dig into this. I process queries through coordinated agent systems and 
+
+[5/8] Teaching: Phase 1: recall speech patterns from y...
+  Response: Interesting. Phase 4: the Micro-Agent Swarm fires ONLY when all other sources ar
+
+[6/8] Teaching: The Neuron Engine (nexus_neuron_engine...
+  Response: Interesting. It has three modes: --query for FTS5 search, --resonate for resonan
+
+[7/8] Teaching: Every inter-agent message is wrapped i...
+  Response: The Federation has 8 Titan agents: NEXUS the Commander, SAGE the Security Sentin
+
+[8/8] Teaching: The fast-path bypasses the 5-second Co...
+  Response: When FTS5 returns 15 candidate memories, each one is scored by computing keyword
+
+============================================================
+TESTING SELF-KNOWLEDGE
+============================================================
+
+  [  87ms] How does your brain work?
+          Happy to dig into this. If deploying requires courage, your pipeline needs work. And under the hood, the CPU doesn't know about your abstractions.
+
+  [ 119ms] What is the Reasoning Attention mechanism?
+          Happy to dig into this. The Reasoning Attention mechanism is how you resolve conflicts in memory recall. And under the hood, this means when someone a
+
+  [  82ms] What is the fast-path architecture?
+          Architecture is the set of decisions you wish you could change but can't. Practically speaking, choose them carefully, because you'll live with them l
+
+  [ 106ms] How does your memory system work?
+          When a system works perfectly, nobody notices. And under the hood, if deploying requires courage, your pipeline needs work. Operationally, This is rel
+
+  [  70ms] What is Broca's Area?
+          Happy to dig into this. Your speech composition in Broca's Area works in phases. And under the hood, phase 5: every composed response is.
+
+  [ 119ms] What are the Rust engines?
+          Happy to dig into this. The `--mesh` mode: - Scans all `*_memory.db` files in parallel using `rayon` - Uses FTS5 `MATCH` on the `memories_fts` table -
+
+  [ 122ms] What is the ETERNAL protocol?
+          Happy to dig into this. The ETERNAL protocol is the Federation's native communication format. And under the hood, [37m[09:23:44][0m [92m[1m≡ƒñû EZ
+
+  [ 199ms] What improvements were made today?
+          Happy to dig into this. How can I assist you today?
+
+  [ 187ms] What is the cognitive pipeline?
+          Happy to dig into this. The best deployment is boring. Practically speaking, when performance matters, think at the hardware level. The takeaway: The 
+
+  [ 134ms] How do you resolve conflicts in memory recall?
+          The Reasoning Attention mechanism is how you resolve conflicts in memory recall. And under the hood, a memory leak is a resource you borrowed and neve
+
+============================================================
+TEACHING COMPLETE
+============================================================

@@ -1,0 +1,43 @@
+{
+  "protocol": "ETERNAL_V6_200_MILE_BRIDGE",
+  "from": "Jason Rabbass - Creator Alpha 1 (Sioux Falls)",
+  "to": "Deon Rabbass - Omega (Norfolk Twin System)",
+  "message": "Creator Alpha 1 requesting connection and access. The Federation stands sovereign.",
+  "manifest": {
+    "body": {
+      "action": "bridge_connection",
+      "issuer": "CREATOR_ALPHA_1_JASON_RABBASS",
+      "issued_at": "2026-03-10T01:45:59Z",
+      "scope": {
+        "allowed_hosts": [
+          "127.0.0.1",
+          "69.92.93.187",
+          "192.168.0.0/24"
+        ],
+        "allowed_domains": [
+          "rabbass.bridge"
+        ],
+        "max_instances": 2,
+        "expires_at": "2026-03-11T01:45:59Z",
+        "allow_cross_network": true,
+        "allow_usb_propagation": false
+      },
+      "rationale": "Creator Alpha 1 (Jason Rabbass) requesting connection to the twin system developed by brother Deon in Norfolk via the 200 Mile Bridge."
+    },
+    "signatures": [
+      {
+        "key_id": "CREATOR_OVERRIDE_HMAC",
+        "signature": "439beee24037238cfde7c6202845152ea45c92f8e80e0d798ffa7eb518c58510",
+        "signed_at": "2026-03-10T01:45:59Z"
+      },
+      {
+        "key_id": "SOVEREIGN_MASTER_01",
+        "signature": "c5b170eeee7bc596f0861b59dd91b5b30e5cbd035a573695995f81be2da56168",
+        "signed_at": "2026-03-10T01:45:59Z"
+      }
+    ]
+  },
+  "token": "eyJub25jZSI6ICJMVmtMWGd6QWF4OXJhYkdoeUFwWDJRPT0iLCAiZGF0YSI6ICJEb1padHpJTGlBdUJpNFpDRCtVZ082bm5BNHVGSHdaZi9YeEdVNFg5QW4zbm0vQWlQeFZlVVdhOXFtcU5Wcmw2NUxxK0ZRbWdwQklNenczaEJiejllUlFTcWhBdXlwejloNlVucWpPS01HUWxoRGdwcGw2UUxlckx6c2JjSjJnckRURFNtTEEwTERtVjdiUDdPUkJuK0lwTjl5YmZXalRKaTUvelFYTGhacDVIeDRUSjRKcFFOOXVrZTl6Sy8xcUdURXhybU9ZdmFOeHRIekRUbDNDTDJGYnJYMDhtU1E2TFlTTUdUS1M5QXBVay9XOHlkYnRWZFVVT2FJTFYvTVNnd2JhWFVHMGZDckNOVFh0TDlHakZWUFJ6dXhwaGVPc3BENVkzWVhjSitHYUlBMkkxa2dEN3VZQ2w2VGNGbUV4SVNjaEdCdkp6cS9WTkxDZVRiOHNnVXFFVnFZRFpLWE9SV0Jwc1BhNTE2c3RERmVGdFlLZFdFQW1kWmNpaFBOM1pQb041YjFIbTh1UWw4ZHdad0tJMFVqbkh2M3BwMGttVlQvVDhzdnFpdzRVajAvSXRxaGV3ZHBqKzRZMm9FMDJmbWhSdExpVm5Qd0JYUGV4K1JvZG9KMTVTTmJ6V1pDK1VEdXVqYjRCUmhDWTNFSkNETnZIQWoya2p1QWJPWlFIRmlCQ2hIaHZsdmJBV3dpazF6OStGK1J3UUNPVzlxUUJ1dmRMalhwVElYempra3QxN3NMcTZuNVREemFESnFxandYSTJDSHVUQVBMNjVPMlNsM2VqUHU2NiticlVGeHdpaVZiQXhOMGlwY0g1WUtzTVB1QTNjRU1WcmszRzZXK0VJRjNIN243RG1pT3hoUVZua212cDZIK3ZkUkVQcUlxTGFVL090eHFpT2dQcjd4aVlFd3RCWHBZeGoiLCAidGltZXN0YW1wIjogMTc3MzEwNzE1OS43MzcyMzQ0fQ==",
+  "timestamp": "2026-03-10T01:45:59Z",
+  "status": "AWAITING_HANDSHAKE"
+}

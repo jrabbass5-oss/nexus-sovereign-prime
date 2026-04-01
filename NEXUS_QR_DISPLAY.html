@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NEXUS OMEGA MOBILE LINK</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <style>
+        body {
+            background: #000;
+            color: #00ff9f;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: monospace;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        #qrcode {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-top: 20px;
+            color: white;
+            font-size: 24px;
+        }
+
+        .footer {
+            margin-top: 50px;
+            color: #555;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Nexus Omega Mobile Uplink</h1>
+    <div id="qrcode"></div>
+    <h2 id="link-text"></h2>
+
+    <div class="footer">Scan to Initialize Secure Uplink</div>
+
+    <script>
+        // Use the current page usage to determine IP (this works if we access via IP on PC)
+        // If accessed via localhost, it might generate a localhost QR which is useless.
+        // So we default to the known IP if localhost is detected.
+
+        let targetHost = window.location.hostname;
+        const port = window.location.port;
+
+        // HARDCODED OVERRIDE FOR LOCALHOST
+        if (targetHost === "localhost" || targetHost === "127.0.0.1") {
+            targetHost = "192.168.4.181"; // User's known IP from ipconfig
+        }
+
+        const url = `http://${targetHost}:${port}`;
+
+        document.getElementById('link-text').innerText = url;
+
+        new QRCode(document.getElementById("qrcode"), {
+            text: url,
+            width: 300,
+            height: 300,
+            colorDark: "#000000",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+        });
+    </script>
+</body>
+
+</html>

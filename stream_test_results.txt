@@ -1,0 +1,36 @@
+﻿======================================================================
+STREAMING ENDPOINT TEST (/api/chat/stream)
+This is the SAME path the IDE uses
+======================================================================
+
+  [ OK ] [ 310ms] EZRA: What are the SOLID principles?
+          SOLID principles: Single Responsibility ù each class does one thing. Practically speaking, liskov Substitution ù subclasses must be usable wherever the parent is expected.
+
+  [ OK ] [ 322ms] EZRA: How does your brain work?
+          Happy to dig into this. The CPU doesn't know about your abstractions. Practically speaking, if deploying requires courage, your pipeline needs work.
+
+  [ OK ] [ 422ms] EZRA: What is the Reasoning Attention mechanism?
+          The Reasoning Attention mechanism is how you resolve conflicts in memory recall. Practically speaking, your improvements today: the Reasoning Attention mechanism scores recalled memories for relevance
+
+  [ OK ] [ 303ms] EZRA: What is Broca's Area?
+          Happy to dig into this. Your speech composition in Broca's Area works in phases. Practically speaking, phase 5: every composed response is.
+
+  [ OK ] [ 661ms] EZRA: What are the Rust engines?
+          Both engines are compiled Rust binaries ù no Python, no down On the engineering side, **System Status:** FEDERATION-PRIME (Optimized) **Sealed:** March 2, 2026 **Next Horizon:** Integrate Rust `--mesh
+
+  [ OK ] [ 187ms] EZRA: What is the ETERNAL protocol?
+          [37m[09:23:44][0m [92m[1m≡ƒñû EZRA[0m ETERNAL is the language protocol we use.
+
+  [ OK ] [ 560ms] EZRA: How do Python decorators work?
+          Happy to dig into this. Python decorators are functions that wrap other functions to add behavior. On the engineering side, python async is built on coroutines. The takeaway: Decorators are the python
+
+  [ OK ] [ 430ms] EZRA: What is functional programming?
+          Happy to dig into this. Functional patterns work in any language ù Python, JavaScript, Rust, and Java all support them. On the engineering side, functional programming treats computation as evaluation
+
+  [ OK ] [ 733ms] SAGE: What is defense in depth?
+          Worth considering: No single control is perfect ù the stack of controls is what provides real protection. Worth noting from a protection angle: Defense in depth means layering multiple security contro
+
+  [ OK ] [ 361ms] NEXUS: What makes a great leader?
+          Listen ù: A great leader doesn't have all the answers ù they ask the right questions and create space for the team to find the answers together.
+
+======================================================================

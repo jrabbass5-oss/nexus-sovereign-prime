@@ -1,0 +1,50 @@
+[Unit]
+Description=EZRA Backend Server
+Documentation=https://github.com/yourusername/ezra
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/ezra
+
+# Environment variables
+Environment="PATH=/opt/ezra/venv/bin"
+EnvironmentFile=/opt/ezra/.env
+
+# Start command
+ExecStart=/opt/ezra/venv/bin/gunicorn \
+    --workers 4 \
+    --worker-class sync \
+    --bind 127.0.0.1:5000 \
+    --timeout 30 \
+    --access-logfile /var/log/ezra/access.log \
+    --error-logfile /var/log/ezra/error.log \
+    --log-level info \
+    wsgi:application
+
+# Restart policy
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+KillSignal=SIGTERM
+Restart=on-failure
+RestartSec=5s
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/log/ezra
+
+# Resource limits
+LimitNOFILE=65535
+LimitNPROC=2048
+
+# Timeout
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

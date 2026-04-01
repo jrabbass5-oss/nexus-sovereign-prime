@@ -1,0 +1,12 @@
+﻿[408ms] EZRA: What are the SOLID principles?
+  Happy to dig into this. Liskov Substitution ù subclasses must be usable wherever the parent is expected. And under the hood, sOLID principles: Single Responsibility ù each class does one thing.
+
+[495ms] EZRA: How do Python decorators work?
+  Python decorators are functions that wrap other functions to add behavior. Practically speaking, python async is built on coroutines. The takeaway: Decorators are the pythonic way to implement cross-cutting concerns like logging, timing, authentication, and retry logic.
+
+[307ms] EZRA: What is Brocas Area?
+  Happy to dig into this. Your speech composition in Broca's Area works in phases. Practically speaking, phase 5: every composed response is
+
+[371ms] NEXUS: What makes a great leader?
+  The short answer: A great leader doesn't have all the answers ù they ask the right questions and create space for the team to find the answers together.
+

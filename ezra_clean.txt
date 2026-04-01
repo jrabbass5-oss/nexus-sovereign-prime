@@ -1,0 +1,1 @@
+﻿"Happy to dig into this. Before you optimize, measure. And under the hood, the database is scanning every row when it should be jumping to the answer. In practice, Code review isn't about finding bugs ù it's about sharing knowledge."

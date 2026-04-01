@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "ECHO_ROUTER",
+  "timestamp": "2025-12-20T14:18:22.491219",
+  "request_id": "test_93a68f38",
+  "status": "success",
+  "response": "I hear '...' - Let me help ensure clear transmission. What's the key point, and where should it go?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "I hear '...' - Let me help ensure clear transmission. What's the key point, and where should it go?"
+  }
+}

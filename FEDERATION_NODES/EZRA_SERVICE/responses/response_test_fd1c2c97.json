@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-20T14:26:52.852041",
+  "request_id": "test_fd1c2c97",
+  "status": "success",
+  "response": "Regarding '...' - I'm listening. What would you like to know?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "Regarding '...' - I'm listening. What would you like to know?"
+  }
+}

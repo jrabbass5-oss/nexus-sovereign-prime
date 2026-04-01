@@ -1,0 +1,113 @@
+version: '3.8'
+
+services:
+  ezra-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    
+    container_name: ezra-backend
+    
+    ports:
+      - "5000:5000"
+    
+    environment:
+      FLASK_ENV: production
+      FLASK_DEBUG: 0
+      LOG_LEVEL: INFO
+    
+    # Uncomment for custom env file:
+    # env_file:
+    #   - .env.production
+    
+    volumes:
+      - ./logs:/app/logs
+      - /var/log/ezra:/var/log/ezra
+    
+    restart: unless-stopped
+    
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    
+    # Logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    
+    # Resource limits (optional)
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+    
+    # Security options
+    security_opt:
+      - no-new-privileges:true
+    
+    # Network
+    networks:
+      - ezra-network
+
+  # Optional: Nginx reverse proxy
+  nginx:
+    image: nginx:alpine
+    container_name: ezra-nginx
+    
+    ports:
+      - "80:80"
+      - "443:443"
+    
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      # Uncomment for SSL:
+      # - /path/to/certs:/etc/nginx/certs:ro
+    
+    depends_on:
+      - ezra-backend
+    
+    restart: unless-stopped
+    
+    networks:
+      - ezra-network
+    
+    profiles:
+      - with-nginx
+
+  # Optional: Redis for caching
+  redis:
+    image: redis:7-alpine
+    container_name: ezra-redis
+    
+    ports:
+      - "6379:6379"
+    
+    command: redis-server --appendonly yes
+    
+    volumes:
+      - redis-data:/data
+    
+    restart: unless-stopped
+    
+    networks:
+      - ezra-network
+    
+    profiles:
+      - with-redis
+
+networks:
+  ezra-network:
+    driver: bridge
+
+volumes:
+  redis-data:
+    driver: local

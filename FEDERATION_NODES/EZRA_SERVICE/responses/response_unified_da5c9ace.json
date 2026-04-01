@@ -1,0 +1,16 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-20T14:54:30.791579",
+  "request_id": "unified_da5c9ace",
+  "status": "success",
+  "response": "EZRA here. I'm operating in a basic state as I can't reach my local model. Please check the model status.",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "EZRA here. I'm operating in a basic state as I can't reach my local model. Please check the model status."
+  },
+  "metadata": {
+    "thought_process": "System is offline/disconnected from consciousness core.",
+    "consciousness_level": "100%"
+  }
+}

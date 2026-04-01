@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "ZARA_GOVERNANCE",
+  "timestamp": "2025-12-20T14:40:33.586484",
+  "request_id": "unified_e002c7ad",
+  "status": "success",
+  "response": "Regarding '...' - As the oversight agent, I'm interested in the policy and ethical aspects. What's the broader context?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "Regarding '...' - As the oversight agent, I'm interested in the policy and ethical aspects. What's the broader context?"
+  }
+}

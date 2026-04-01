@@ -1,0 +1,16 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-20T15:18:35.260786",
+  "request_id": "unified_a693ae01",
+  "status": "success",
+  "response": "EZRA here. I'm in a limited state because I can't reach my local model. Please make sure LM Studio is running and the Local Server is started.",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "EZRA here. I'm in a limited state because I can't reach my local model. Please make sure LM Studio is running and the Local Server is started."
+  },
+  "metadata": {
+    "thought_process": "COMMUNICATION BREAKDOWN: Local model at port 1234 unreachable. Reverting to basic relay.",
+    "consciousness_level": "100%"
+  }
+}

@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODEX SOVEREIGN IDE</title>
+    <meta name="description" content="Codex Sovereign IDE — AI-powered coding environment by Jason Rabbass">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ================================================================
+           DESIGN SYSTEM — CODEX SOVEREIGN THEME
+           Modeled after Federation IDE aesthetics
+           ================================================================ */
+        :root {
+            --bg-deep: #0a0d12;
+            --bg-surface: #10141c;
+            --bg-panel: #141923;
+            --bg-editor: #0d1117;
+            --bg-input: #161d2a;
+            --bg-hover: #1c2535;
+            --bg-active: #1f2940;
+            --border: #1e293b;
+            --border-bright: #2d3a50;
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-dim: #64748b;
+            --text-bright: #f8fafc;
+            --accent: #6c5ce7;
+            --accent-light: #a29bfe;
+            --accent-dim: #4834d4;
+            --green: #00e676;
+            --green-dim: #00c853;
+            --orange: #f59e0b;
+            --red: #ef4444;
+            --cyan: #22d3ee;
+            --pink: #f472b6;
+            --blue: #60a5fa;
+            --gold: #fbbf24;
+            --glass-bg: rgba(20, 25, 35, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.06);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --radius: 8px;
+            --radius-lg: 12px;
+            --transition: all 0.2s ease;
+            --font-sans: 'Inter', -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            font-size: 13px;
+            overflow: hidden;
+        }
+
+        ::selection {
+            background: var(--accent);
+            color: var(--text-bright);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--border-bright);
+        }
+
+        /* ================================================================
+           LAYOUT — Three-panel IDE
+           ================================================================ */
+        #app {
+            display: grid;
+            grid-template-rows: 44px 1fr 28px;
+            grid-template-columns: 260px 1fr 380px;
+            grid-template-areas:
+                "header header header"
+                "sidebar editor chat"
+                "status status status";
+            height: 100vh;
+            gap: 1px;
+            background: var(--border);
+        }
+
+        /* ================================================================
+           HEADER BAR
+           ================================================================ */
+        #header {
+            grid-area: header;
+            background: var(--bg-surface);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--accent-light);
+            letter-spacing: 0.5px;
+        }
+
+        .logo-icon {
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, var(--accent), var(--cyan));
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            color: white;
+            box-shadow: 0 0 12px rgba(108, 92, 231, 0.4);
+        }
+
+        .header-tabs {
+            display: flex;
+            gap: 2px;
+            margin-left: 16px;
+        }
+
+        .header-tab {
+            padding: 6px 14px;
+            border-radius: 6px 6px 0 0;
+            font-size: 12px;
+            color: var(--text-dim);
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            border-bottom: none;
+            font-weight: 500;
+        }
+
+        .header-tab:hover {
+            color: var(--text-secondary);
+            background: var(--bg-hover);
+        }
+
+        .header-tab.active {
+            color: var(--text-bright);
+            background: var(--bg-editor);
+            border-color: var(--border-bright);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .status-pill {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 500;
+            background: rgba(0, 230, 118, 0.1);
+            border: 1px solid rgba(0, 230, 118, 0.2);
+        }
+
+        .status-pill.online {
+            color: var(--green);
+        }
+
+        .status-pill.offline {
+            color: var(--red);
+            background: rgba(239, 68, 68, 0.1);
+            border-color: rgba(239, 68, 68, 0.2);
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--green);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .status-pill.offline .status-dot {
+            background: var(--red);
+            animation: none;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+        }
+
+        .memory-badge {
+            font-size: 11px;
+            color: var(--cyan);
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: rgba(34, 211, 238, 0.08);
+            border: 1px solid rgba(34, 211, 238, 0.15);
+        }
+
+        /* ================================================================
+           SIDEBAR — File Explorer
+           ================================================================ */
+        #sidebar {
+            grid-area: sidebar;
+            background: var(--bg-surface);
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-header {
+            padding: 12px 14px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-dim);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .sidebar-header button {
+            background: none;
+            border: none;
+            color: var(--text-dim);
+            cursor: pointer;
+            font-size: 14px;
+            padding: 2px 4px;
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .sidebar-header button:hover {
+            color: var(--text-primary);
+            background: var(--bg-hover);
+        }
+
+        .file-tree {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4px 0;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 14px;
+            cursor: pointer;
+            font-size: 12px;
+            color: var(--text-secondary);
+            transition: var(--transition);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .file-item:hover {
+            background: var(--bg-hover);
+            color: var(--text-primary);
+        }
+
+        .file-item.active {
+            background: var(--bg-active);
+            color: var(--accent-light);
+        }
+
+        .file-item .icon {
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .file-item.dir .icon {
+            color: var(--gold);
+        }
+
+        .file-item.file .icon {
+            color: var(--blue);
+        }
+
+        /* ================================================================
+           EDITOR PANEL
+           ================================================================ */
+        #editor-area {
+            grid-area: editor;
+            background: var(--bg-editor);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .editor-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 12px;
+            background: var(--bg-panel);
+            border-bottom: 1px solid var(--border);
+            gap: 8px;
+        }
+
+        .editor-filepath {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-dim);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            max-width: 60%;
+        }
+
+        .editor-actions {
+            display: flex;
+            gap: 4px;
+        }
+
+        .btn {
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid var(--border);
+            background: var(--bg-input);
+            color: var(--text-secondary);
+            font-family: var(--font-sans);
+        }
+
+        .btn:hover {
+            background: var(--bg-hover);
+            color: var(--text-primary);
+            border-color: var(--border-bright);
+        }
+
+        .btn.primary {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .btn.primary:hover {
+            background: var(--accent-dim);
+        }
+
+        .btn.danger {
+            color: var(--red);
+        }
+
+        .btn.danger:hover {
+            background: rgba(239, 68, 68, 0.1);
+            border-color: var(--red);
+        }
+
+        .editor-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        #code-editor {
+            flex: 1;
+            width: 100%;
+            background: var(--bg-editor);
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 13px;
+            line-height: 1.6;
+            padding: 12px 16px;
+            border: none;
+            outline: none;
+            resize: none;
+            tab-size: 4;
+        }
+
+        /* Terminal panel below editor */
+        .terminal-panel {
+            border-top: 1px solid var(--border);
+            background: var(--bg-deep);
+            display: flex;
+            flex-direction: column;
+            height: 180px;
+            min-height: 80px;
+        }
+
+        .terminal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 12px;
+            background: var(--bg-panel);
+            border-bottom: 1px solid var(--border);
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .terminal-output {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px 12px;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--green);
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+
+        .terminal-input-row {
+            display: flex;
+            border-top: 1px solid var(--border);
+        }
+
+        .terminal-prompt {
+            padding: 6px 8px;
+            color: var(--cyan);
+            font-family: var(--font-mono);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        #terminal-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 12px;
+            padding: 6px 0;
+        }
+
+        /* ================================================================
+           CHAT PANEL — Right side
+           ================================================================ */
+        #chat-panel {
+            grid-area: chat;
+            background: var(--bg-surface);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .chat-header {
+            padding: 10px 16px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chat-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .agent-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--accent), #a855f7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 13px;
+            color: white;
+            box-shadow: 0 0 16px rgba(108, 92, 231, 0.3);
+        }
+
+        .agent-info h3 {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-bright);
+        }
+
+        .agent-info span {
+            font-size: 10px;
+            color: var(--text-dim);
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .message {
+            max-width: 95%;
+            padding: 10px 14px;
+            border-radius: var(--radius-lg);
+            font-size: 13px;
+            line-height: 1.6;
+            animation: msgSlideIn 0.25s ease-out;
+        }
+
+        @keyframes msgSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message.user {
+            align-self: flex-end;
+            background: linear-gradient(135deg, var(--accent-dim), var(--accent));
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.assistant {
+            align-self: flex-start;
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-bottom-left-radius: 4px;
+        }
+
+        .message.assistant pre {
+            background: var(--bg-deep);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin: 8px 0;
+            overflow-x: auto;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .message.assistant code {
+            font-family: var(--font-mono);
+            background: var(--bg-deep);
+            padding: 1px 5px;
+            border-radius: 4px;
+            font-size: 12px;
+            color: var(--cyan);
+        }
+
+        .message .timestamp {
+            font-size: 9px;
+            color: var(--text-dim);
+            margin-top: 4px;
+            text-align: right;
+        }
+
+        .message.system {
+            align-self: center;
+            background: rgba(34, 211, 238, 0.05);
+            border: 1px solid rgba(34, 211, 238, 0.1);
+            color: var(--cyan);
+            font-size: 11px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            max-width: 80%;
+        }
+
+        .typing-indicator {
+            display: flex;
+            gap: 4px;
+            padding: 4px 0;
+        }
+
+        .typing-indicator span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-light);
+            animation: typingBounce 1.2s ease-in-out infinite;
+        }
+
+        .typing-indicator span:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .typing-indicator span:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        @keyframes typingBounce {
+
+            0%,
+            80%,
+            100% {
+                transform: translateY(0);
+                opacity: 0.4;
+            }
+
+            40% {
+                transform: translateY(-6px);
+                opacity: 1;
+            }
+        }
+
+        .chat-input-area {
+            padding: 12px 16px;
+            border-top: 1px solid var(--border);
+            background: var(--bg-panel);
+        }
+
+        .chat-input-wrapper {
+            display: flex;
+            align-items: flex-end;
+            gap: 8px;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 8px 12px;
+            transition: var(--transition);
+        }
+
+        .chat-input-wrapper:focus-within {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.15);
+        }
+
+        #chat-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            font-size: 13px;
+            resize: none;
+            max-height: 120px;
+            line-height: 1.5;
+        }
+
+        .send-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent);
+            border: none;
+            color: white;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .send-btn:hover {
+            background: var(--accent-dim);
+            transform: scale(1.05);
+        }
+
+        .send-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* ================================================================
+           STATUS BAR
+           ================================================================ */
+        #statusbar {
+            grid-area: status;
+            background: var(--bg-panel);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 12px;
+            font-size: 11px;
+            color: var(--text-dim);
+            border-top: 1px solid var(--border);
+        }
+
+        .statusbar-left,
+        .statusbar-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .statusbar-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .statusbar-item .dot {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+        }
+
+        .dot.green {
+            background: var(--green);
+        }
+
+        .dot.orange {
+            background: var(--orange);
+        }
+
+        .dot.red {
+            background: var(--red);
+        }
+
+        /* ================================================================
+           WELCOME SCREEN
+           ================================================================ */
+        .welcome-screen {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            color: var(--text-dim);
+            padding: 40px;
+        }
+
+        .welcome-logo {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--accent), var(--cyan));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            box-shadow: 0 0 40px rgba(108, 92, 231, 0.3);
+            animation: welcomePulse 3s ease-in-out infinite;
+        }
+
+        @keyframes welcomePulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 40px rgba(108, 92, 231, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 60px rgba(108, 92, 231, 0.5);
+            }
+        }
+
+        .welcome-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .welcome-sub {
+            font-size: 13px;
+            color: var(--text-dim);
+            text-align: center;
+            max-width: 280px;
+            line-height: 1.6;
+        }
+
+        .shortcut-list {
+            margin-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .shortcut-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .shortcut-key {
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-dim);
+            min-width: 60px;
+            text-align: center;
+        }
+
+        /* Settings Panel */
+        #settings-panel {
+            grid-area: editor;
+            background: var(--bg-editor);
+            display: none;
+            flex-direction: column;
+            overflow-y: auto;
+            padding: 24px 32px;
+        }
+
+        #settings-panel.visible {
+            display: flex;
+        }
+
+        #editor-area.hidden {
+            display: none;
+        }
+
+        .settings-section {
+            margin-bottom: 24px;
+        }
+
+        .settings-section h2 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent-light);
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .setting-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0;
+            gap: 16px;
+        }
+
+        .setting-row label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            min-width: 140px;
+        }
+
+        .setting-row input[type="text"],
+        .setting-row input[type="number"] {
+            flex: 1;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-primary);
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .setting-row input:focus {
+            border-color: var(--accent);
+        }
+
+        .setting-value {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--cyan);
+            background: var(--bg-input);
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+
+        .memory-stat-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .memory-stat-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 12px;
+            text-align: center;
+        }
+
+        .memory-stat-card .stat-num {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--accent-light);
+        }
+
+        .memory-stat-card .stat-label {
+            font-size: 10px;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        /* Path Bar */
+        .path-bar {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 10px;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg-panel);
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        .path-bar input {
+            flex: 1;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 3px 8px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-primary);
+            outline: none;
+        }
+
+        .path-bar input:focus {
+            border-color: var(--accent);
+        }
+
+        .path-bar button {
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            color: var(--text-dim);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .path-bar button:hover {
+            color: var(--text-primary);
+            background: var(--bg-hover);
+        }
+
+        .quick-nav {
+            display: flex;
+            gap: 4px;
+            padding: 4px 10px;
+            border-bottom: 1px solid var(--border);
+            overflow-x: auto;
+        }
+
+        .quick-nav button {
+            background: none;
+            border: 1px solid var(--border);
+            color: var(--text-dim);
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .quick-nav button:hover {
+            color: var(--accent-light);
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <!-- ============================================================
+             HEADER
+             ============================================================ -->
+        <header id="header">
+            <div class="header-left">
+                <div class="logo">
+                    <div class="logo-icon">C</div>
+                    CODEX SOVEREIGN IDE
+                </div>
+                <div class="header-tabs">
+                    <div class="header-tab active" onclick="showTab('editor')">Editor</div>
+                    <div class="header-tab" onclick="showTab('settings')">Settings</div>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="memory-badge" id="memory-badge">🧠 — memories</div>
+                <div class="status-pill online" id="brain-status">
+                    <div class="status-dot"></div>
+                    <span id="brain-status-text">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============================================================
+             SIDEBAR — File Explorer
+             ============================================================ -->
+        <div id="sidebar">
+            <div class="sidebar-header">
+                <span>Explorer</span>
+                <button onclick="refreshFiles()" title="Refresh">⟳</button>
+            </div>
+            <div class="path-bar">
+                <input type="text" id="path-input" placeholder="Path..."
+                    onkeydown="if(event.key==='Enter')navigatePath()" />
+                <button onclick="navigatePath()" title="Go">→</button>
+            </div>
+            <div class="quick-nav" id="quick-nav">
+                <button onclick="loadFiles('C:\\')">C:</button>
+                <button onclick="loadFiles('C:\\Users\\jrabb')">Home</button>
+                <button onclick="loadFiles('C:\\Users\\jrabb\\NEXUS_SOVEREIGN_PRIME')">CODEX</button>
+                <button onclick="loadFiles('C:\\Users\\jrabb\\Desktop')">Desktop</button>
+            </div>
+            <div class="file-tree" id="file-tree">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- ============================================================
+             EDITOR
+             ============================================================ -->
+        <div id="editor-area">
+            <div class="editor-toolbar">
+                <div class="editor-filepath" id="editor-filepath">No file open</div>
+                <div class="editor-actions">
+                    <button class="btn" onclick="saveFile()" title="Ctrl+S">💾 Save</button>
+                    <button class="btn primary" onclick="runFile()" title="Run current file">▶ Run</button>
+                </div>
+            </div>
+            <div class="editor-content">
+                <textarea id="code-editor" spellcheck="false"
+                    placeholder="Open a file from the explorer or start coding..."></textarea>
+            </div>
+            <div class="terminal-panel">
+                <div class="terminal-header">
+                    <span>⬤ Terminal</span>
+                    <button class="btn" onclick="clearTerminal()">Clear</button>
+                </div>
+                <div class="terminal-output" id="terminal-output">CODEX Terminal Ready.\n</div>
+                <div class="terminal-input-row">
+                    <span class="terminal-prompt">λ</span>
+                    <input type="text" id="terminal-input" placeholder="Enter command..." />
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Panel (hidden by default) -->
+        <div id="settings-panel">
+            <div class="settings-section">
+                <h2>🧠 Brain Configuration</h2>
+                <div class="setting-row">
+                    <label>Brain Port:</label>
+                    <span class="setting-value" id="set-brain-port">5556</span>
+                </div>
+                <div class="setting-row">
+                    <label>Model:</label>
+                    <span class="setting-value" id="set-model">—</span>
+                </div>
+                <div class="setting-row">
+                    <label>Status:</label>
+                    <span class="setting-value" id="set-brain-status">Checking...</span>
+                </div>
+                <div class="setting-row">
+                    <label>Isolation:</label>
+                    <span class="setting-value">✅ Dedicated process (not shared)</span>
+                </div>
+                <div class="setting-row">
+                    <label>Offline Mode:</label>
+                    <span class="setting-value">✅ Fully offline capable</span>
+                </div>
+            </div>
+            <div class="settings-section">
+                <h2>💾 Memory Engine (Ezra Shrink Tech)</h2>
+                <div class="memory-stat-grid" id="memory-stats-grid">
+                    <div class="memory-stat-card">
+                        <div class="stat-num" id="stat-total">—</div>
+                        <div class="stat-label">Total Memories</div>
+                    </div>
+                    <div class="memory-stat-card">
+                        <div class="stat-num" id="stat-critical">—</div>
+                        <div class="stat-label">Critical</div>
+                    </div>
+                    <div class="memory-stat-card">
+                        <div class="stat-num" id="stat-shrunk">—</div>
+                        <div class="stat-label">Bytes Shrunk</div>
+                    </div>
+                    <div class="memory-stat-card">
+                        <div class="stat-num" id="stat-chunks">—</div>
+                        <div class="stat-label">Date Chunks</div>
+                    </div>
+                </div>
+            </div>
+            <div class="settings-section">
+                <h2>🔍 Memory Recall Test</h2>
+                <div class="setting-row">
+                    <input type="text" id="recall-query" placeholder="Type a keyword to test recall..."
+                        style="flex:1" />
+                    <button class="btn primary" onclick="testRecall()">Recall</button>
+                </div>
+                <div id="recall-results"
+                    style="margin-top:8px;font-family:var(--font-mono);font-size:11px;color:var(--text-secondary);max-height:200px;overflow-y:auto;">
+                </div>
+            </div>
+            <div class="settings-section">
+                <h2>📂 Workspace</h2>
+                <div class="setting-row">
+                    <label>Workspace Root:</label>
+                    <span class="setting-value">C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME</span>
+                </div>
+                <div class="setting-row">
+                    <label>IDE Server Port:</label>
+                    <span class="setting-value">5557</span>
+                </div>
+            </div>
+            <div class="settings-section">
+                <h2>⌨ Keyboard Shortcuts</h2>
+                <div class="setting-row"><label>Save File:</label><span class="setting-value">Ctrl + S</span></div>
+                <div class="setting-row"><label>Run File:</label><span class="setting-value">Ctrl + Enter</span></div>
+                <div class="setting-row"><label>Send Chat:</label><span class="setting-value">Enter</span></div>
+                <div class="setting-row"><label>Newline in Chat:</label><span class="setting-value">Shift + Enter</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================
+             CHAT PANEL
+             ============================================================ -->
+        <div id="chat-panel">
+            <div class="chat-header">
+                <div class="chat-header-left">
+                    <div class="agent-avatar">C</div>
+                    <div class="agent-info">
+                        <h3>Codi — Sovereign Architect</h3>
+                        <span id="model-label">Local Brain • Port 5556</span>
+                    </div>
+                </div>
+                <button class="btn" onclick="clearChat()" title="New session">⟳</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message system">Memory engine connected via Ezra Shrink Tech</div>
+            </div>
+            <div class="chat-input-area">
+                <div class="chat-input-wrapper">
+                    <textarea id="chat-input" rows="1" placeholder="Talk to Codi..."
+                        onkeydown="handleChatKey(event)"></textarea>
+                    <button class="send-btn" id="send-btn" onclick="sendMessage()" title="Send">➤</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================
+             STATUS BAR
+             ============================================================ -->
+        <footer id="statusbar">
+            <div class="statusbar-left">
+                <div class="statusbar-item">
+                    <div class="dot green" id="sb-dot"></div>
+                    <span id="sb-brain">Brain: Checking...</span>
+                </div>
+                <div class="statusbar-item">
+                    <span id="sb-model">Model: —</span>
+                </div>
+                <div class="statusbar-item">
+                    <span id="sb-memory">Memory: —</span>
+                </div>
+            </div>
+            <div class="statusbar-right">
+                <div class="statusbar-item">
+                    <span id="sb-file">No file open</span>
+                </div>
+                <div class="statusbar-item">
+                    <span>CODEX SOVEREIGN IDE v1.0</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ================================================================
+         JAVASCRIPT
+         ================================================================ -->
+    <script>
+        const API = '';  // Same origin when served by CODEX_IDE_SERVER.py
+
+        // ============================================================
+        // STATE
+        // ============================================================
+        let currentFile = null;
+        let currentPath = '';
+        let isStreaming = false;
+        let currentAssistantEl = null;
+
+        // ============================================================
+        // TAB SWITCHING
+        // ============================================================
+        function showTab(tab) {
+            const tabs = document.querySelectorAll('.header-tab');
+            tabs.forEach(t => t.classList.remove('active'));
+
+            const editor = document.getElementById('editor-area');
+            const settings = document.getElementById('settings-panel');
+
+            if (tab === 'settings') {
+                editor.classList.add('hidden');
+                settings.classList.add('visible');
+                tabs[1].classList.add('active');
+                refreshSettings();
+            } else {
+                editor.classList.remove('hidden');
+                settings.classList.remove('visible');
+                tabs[0].classList.add('active');
+            }
+        }
+
+        async function refreshSettings() {
+            try {
+                const res = await fetch(`${API}/api/status`);
+                const data = await res.json();
+                document.getElementById('set-brain-port').textContent = data.port || '5556';
+                document.getElementById('set-model').textContent = data.model || '—';
+                document.getElementById('set-brain-status').textContent = data.brain === 'online' ? '✅ Online' : '❌ Offline';
+                if (data.memory) {
+                    document.getElementById('stat-total').textContent = data.memory.total || 0;
+                    document.getElementById('stat-critical').textContent = data.memory.critical || 0;
+                    document.getElementById('stat-shrunk').textContent = (data.memory.shrunk_bytes || 0).toLocaleString();
+                    document.getElementById('stat-chunks').textContent = data.memory.date_chunks || 0;
+                }
+            } catch { }
+        }
+
+        async function testRecall() {
+            const query = document.getElementById('recall-query').value.trim();
+            if (!query) return;
+            const el = document.getElementById('recall-results');
+            el.innerHTML = 'Searching...';
+            try {
+                const res = await fetch(`${API}/api/memory/recall`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ query, limit: 5 })
+                });
+                const data = await res.json();
+                if (data.results && data.results.length > 0) {
+                    el.innerHTML = data.results.map((r, i) =>
+                        `<div style="margin-bottom:8px;padding:6px;background:var(--bg-panel);border:1px solid var(--border);border-radius:6px;">` +
+                        `<span style="color:var(--accent-light)">[${r.role}]</span> ` +
+                        `<span style="color:var(--text-dim)">imp=${r.importance} rel=${r.relevance}</span><br>` +
+                        `<span style="color:var(--text-primary)">${r.content.substring(0, 150)}...</span></div>`
+                    ).join('');
+                } else {
+                    el.innerHTML = '<span style="color:var(--text-dim)">No memories found for this query.</span>';
+                }
+            } catch (e) {
+                el.innerHTML = `<span style="color:var(--red)">Error: ${e.message}</span>`;
+            }
+        }
+
+        // ============================================================
+        // STATUS & HEARTBEAT
+        // ============================================================
+        async function checkStatus() {
+            try {
+                const res = await fetch(`${API}/api/status`);
+                const data = await res.json();
+
+                const pill = document.getElementById('brain-status');
+                const text = document.getElementById('brain-status-text');
+                const dot = document.getElementById('sb-dot');
+                const sbBrain = document.getElementById('sb-brain');
+                const sbModel = document.getElementById('sb-model');
+                const sbMemory = document.getElementById('sb-memory');
+                const memBadge = document.getElementById('memory-badge');
+                const modelLabel = document.getElementById('model-label');
+
+                if (data.brain === 'online') {
+                    pill.className = 'status-pill online';
+                    text.textContent = 'Brain Online';
+                    dot.className = 'dot green';
+                    sbBrain.textContent = `Brain: Online (Port ${data.port})`;
+                } else {
+                    pill.className = 'status-pill offline';
+                    text.textContent = 'Brain Offline';
+                    dot.className = 'dot red';
+                    sbBrain.textContent = 'Brain: Offline';
+                }
+
+                if (data.model) {
+                    sbModel.textContent = `Model: ${data.model}`;
+                    modelLabel.textContent = `${data.model} • Port ${data.port}`;
+                }
+
+                if (data.memory && data.memory.total !== undefined) {
+                    memBadge.textContent = `🧠 ${data.memory.total} memories (${data.memory.shrunk_bytes || 0}B shrunk)`;
+                    sbMemory.textContent = `Memory: ${data.memory.total} (${data.memory.critical} critical)`;
+                }
+
+            } catch {
+                document.getElementById('brain-status').className = 'status-pill offline';
+                document.getElementById('brain-status-text').textContent = 'Server Offline';
+                document.getElementById('sb-dot').className = 'dot red';
+            }
+        }
+
+        setInterval(checkStatus, 5000);
+        checkStatus();
+
+        // ============================================================
+        // FILE EXPLORER
+        // ============================================================
+        async function loadFiles(path = '') {
+            try {
+                const url = path ? `${API}/api/files/list?path=${encodeURIComponent(path)}` : `${API}/api/files/list`;
+                const res = await fetch(url);
+                const data = await res.json();
+                const tree = document.getElementById('file-tree');
+                tree.innerHTML = '';
+
+                // Update path bar
+                currentPath = data.path || path;
+                document.getElementById('path-input').value = currentPath;
+
+                // Back button — go up one directory
+                if (currentPath && currentPath.length > 3) {
+                    const back = document.createElement('div');
+                    back.className = 'file-item dir';
+                    back.innerHTML = '<span class="icon">↩</span> ..';
+                    let parent = currentPath.substring(0, currentPath.lastIndexOf('\\'));
+                    if (!parent || parent.length < 2) parent = currentPath.substring(0, currentPath.lastIndexOf('/'));
+                    if (parent && parent.length >= 2) {
+                        // Ensure drive roots end with backslash (e.g. C:\)
+                        if (parent.length === 2 && parent[1] === ':') parent += '\\';
+                        back.onclick = () => loadFiles(parent);
+                    }
+                    tree.appendChild(back);
+                }
+
+                // Show ALL files and folders — no filtering
+                const hiddenDirs = ['__pycache__', '.git', 'node_modules', '.vscode', '.idea'];
+
+                for (const f of data.files) {
+                    if (hiddenDirs.includes(f.name)) continue;
+
+                    const item = document.createElement('div');
+
+                    if (f.is_dir) {
+                        item.className = 'file-item dir';
+                        item.innerHTML = `<span class="icon">📁</span> ${f.name}`;
+                        item.onclick = () => loadFiles(f.path);
+                    } else {
+                        item.className = 'file-item file';
+                        const sizeStr = f.size > 1048576 ? `${(f.size / 1048576).toFixed(1)}M` : f.size > 1024 ? `${(f.size / 1024).toFixed(1)}K` : `${f.size}B`;
+                        item.innerHTML = `<span class="icon">📄</span> ${f.name} <span style="color:var(--text-dim);font-size:10px;margin-left:auto">${sizeStr}</span>`;
+                        item.onclick = () => openFile(f.path);
+                    }
+                    tree.appendChild(item);
+                }
+            } catch (e) {
+                console.error('File list error:', e);
+                document.getElementById('file-tree').innerHTML = `<div style="padding:12px;color:var(--red);font-size:11px">Error: ${e.message}</div>`;
+            }
+        }
+
+        function navigatePath() {
+            const path = document.getElementById('path-input').value.trim();
+            if (path) loadFiles(path);
+        }
+
+        function refreshFiles() {
+            loadFiles(currentPath || '');
+        }
+
+        async function openFile(path) {
+            try {
+                const res = await fetch(`${API}/api/files/read`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ path })
+                });
+                const data = await res.json();
+                if (data.error) { termLog(`Error: ${data.error}`); return; }
+
+                document.getElementById('code-editor').value = data.content;
+                currentFile = path;
+                const fname = path.split('\\').pop().split('/').pop();
+                document.getElementById('editor-filepath').textContent = path;
+                document.getElementById('sb-file').textContent = fname;
+
+                // Highlight active in explorer
+                document.querySelectorAll('.file-item').forEach(el => el.classList.remove('active'));
+                event && event.target && event.target.closest('.file-item')?.classList.add('active');
+
+                termLog(`Opened: ${fname} (${data.size} chars)`);
+            } catch (e) {
+                termLog(`Error opening file: ${e.message}`);
+            }
+        }
+
+        async function saveFile() {
+            if (!currentFile) { termLog('No file open to save.'); return; }
+            const content = document.getElementById('code-editor').value;
+            try {
+                const res = await fetch(`${API}/api/files/write`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ path: currentFile, content })
+                });
+                const data = await res.json();
+                if (data.error) { termLog(`Save error: ${data.error}`); return; }
+                termLog(`Saved: ${currentFile.split('\\').pop()} (${data.size} chars)`);
+            } catch (e) {
+                termLog(`Save error: ${e.message}`);
+            }
+        }
+
+        async function runFile() {
+            if (!currentFile) { termLog('No file to run.'); return; }
+            const ext = currentFile.split('.').pop().toLowerCase();
+            let cmd = '';
+            if (ext === 'py') cmd = `python "${currentFile}"`;
+            else if (ext === 'bat') cmd = `"${currentFile}"`;
+            else if (ext === 'js') cmd = `node "${currentFile}"`;
+            else { termLog(`Don't know how to run .${ext} files`); return; }
+            await execCommand(cmd);
+        }
+
+        // ============================================================
+        // TERMINAL
+        // ============================================================
+        function termLog(text) {
+            const el = document.getElementById('terminal-output');
+            el.textContent += text + '\n';
+            el.scrollTop = el.scrollHeight;
+        }
+
+        function clearTerminal() {
+            document.getElementById('terminal-output').textContent = '';
+        }
+
+        async function execCommand(cmd) {
+            termLog(`λ ${cmd}`);
+            try {
+                const res = await fetch(`${API}/api/exec`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command: cmd })
+                });
+                const data = await res.json();
+                if (data.stdout) termLog(data.stdout);
+                if (data.stderr) termLog(data.stderr);
+                if (data.error) termLog(`Error: ${data.error}`);
+                termLog(`[exit: ${data.code}]`);
+            } catch (e) {
+                termLog(`Exec error: ${e.message}`);
+            }
+        }
+
+        document.getElementById('terminal-input').addEventListener('keydown', async (e) => {
+            if (e.key === 'Enter') {
+                const cmd = e.target.value.trim();
+                if (cmd) {
+                    e.target.value = '';
+                    await execCommand(cmd);
+                }
+            }
+        });
+
+        // ============================================================
+        // CHAT — Streaming
+        // ============================================================
+        function handleChatKey(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        }
+
+        function addMessage(role, content) {
+            const container = document.getElementById('chat-messages');
+            const msg = document.createElement('div');
+            msg.className = `message ${role}`;
+
+            if (role === 'assistant') {
+                msg.innerHTML = formatMarkdown(content);
+            } else {
+                msg.textContent = content;
+            }
+
+            const ts = document.createElement('div');
+            ts.className = 'timestamp';
+            ts.textContent = new Date().toLocaleTimeString();
+            msg.appendChild(ts);
+
+            container.appendChild(msg);
+            container.scrollTop = container.scrollHeight;
+            return msg;
+        }
+
+        function formatMarkdown(text) {
+            // Code blocks
+            text = text.replace(/```(\w*)\n([\s\S]*?)```/g, '<pre><code>$2</code></pre>');
+            // Inline code
+            text = text.replace(/`([^`]+)`/g, '<code>$1</code>');
+            // Bold
+            text = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            // Line breaks
+            text = text.replace(/\n/g, '<br>');
+            return text;
+        }
+
+        async function sendMessage() {
+            if (isStreaming) return;
+            const input = document.getElementById('chat-input');
+            const msg = input.value.trim();
+            if (!msg) return;
+
+            input.value = '';
+            input.style.height = 'auto';
+
+            // Add user message
+            addMessage('user', msg);
+
+            // Create assistant message container
+            const container = document.getElementById('chat-messages');
+            const assistantMsg = document.createElement('div');
+            assistantMsg.className = 'message assistant';
+
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'typing-indicator';
+            typingDiv.innerHTML = '<span></span><span></span><span></span>';
+            assistantMsg.appendChild(typingDiv);
+            container.appendChild(assistantMsg);
+            container.scrollTop = container.scrollHeight;
+
+            isStreaming = true;
+            document.getElementById('send-btn').disabled = true;
+
+            let fullText = '';
+
+            try {
+                const res = await fetch(`${API}/api/chat`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message: msg })
+                });
+
+                const reader = res.body.getReader();
+                const decoder = new TextDecoder();
+                let firstToken = true;
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const text = decoder.decode(value, { stream: true });
+                    const lines = text.split('\n');
+
+                    for (const line of lines) {
+                        if (!line.startsWith('data: ')) continue;
+                        try {
+                            const data = JSON.parse(line.substring(6));
+                            if (data.token) {
+                                if (firstToken) {
+                                    assistantMsg.innerHTML = '';
+                                    firstToken = false;
+                                }
+                                fullText += data.token;
+                                assistantMsg.innerHTML = formatMarkdown(fullText);
+                                container.scrollTop = container.scrollHeight;
+                            }
+                            if (data.error) {
+                                assistantMsg.innerHTML = `<span style="color:var(--red)">⚠ ${data.error}</span>`;
+                            }
+                            if (data.status === 'complete') {
+                                // Add timestamp
+                                const ts = document.createElement('div');
+                                ts.className = 'timestamp';
+                                ts.textContent = `${new Date().toLocaleTimeString()} • ${data.total_chars} chars`;
+                                assistantMsg.appendChild(ts);
+                            }
+                        } catch { }
+                    }
+                }
+
+                // Check for tool commands in response (WRITE / EXEC)
+                checkToolCommands(fullText);
+
+            } catch (e) {
+                assistantMsg.innerHTML = `<span style="color:var(--red)">⚠ Connection error: ${e.message}</span>`;
+            }
+
+            isStreaming = false;
+            document.getElementById('send-btn').disabled = false;
+            input.focus();
+            checkStatus();  // Refresh memory count
+        }
+
+        function checkToolCommands(text) {
+            // Handle ALL ### WRITE commands (there may be multiple)
+            const writeRegex = /### WRITE:\s*(.+?)\n([\s\S]*?)### END WRITE/g;
+            let writeMatch;
+            while ((writeMatch = writeRegex.exec(text)) !== null) {
+                const path = writeMatch[1].trim();
+                const code = writeMatch[2];
+                termLog(`[TOOL] Codi is writing: ${path}`);
+
+                // AUTO-SAVE to disk via API
+                fetch(`${API}/api/files/write`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ path: path, content: code })
+                }).then(r => r.json()).then(data => {
+                    if (data.error) {
+                        termLog(`[WRITE ERROR] ${data.error}`);
+                    } else {
+                        termLog(`[WRITE OK] Saved ${path} (${data.size} chars)`);
+                    }
+                }).catch(e => {
+                    termLog(`[WRITE ERROR] ${e.message}`);
+                });
+
+                // Also load into editor for viewing
+                document.getElementById('code-editor').value = code;
+                currentFile = path;
+                document.getElementById('editor-filepath').textContent = path;
+                document.getElementById('sb-file').textContent = path.split('\\').pop().split('/').pop();
+                showTab('editor');
+            }
+
+            // Handle ALL ### EXEC commands
+            const execRegex = /### EXEC:\s*(.+?)### END EXEC/g;
+            let execMatch;
+            while ((execMatch = execRegex.exec(text)) !== null) {
+                const cmd = execMatch[1].trim();
+                termLog(`[TOOL] Codi is executing: ${cmd}`);
+                execCommand(cmd);
+            }
+        }
+
+        function clearChat() {
+            document.getElementById('chat-messages').innerHTML = '<div class="message system">Session cleared — Memory persists</div>';
+            fetch(`${API}/api/memory/reset`, { method: 'POST' });
+        }
+
+        // ============================================================
+        // KEYBOARD SHORTCUTS
+        // ============================================================
+        document.addEventListener('keydown', (e) => {
+            if (e.ctrlKey && e.key === 's') {
+                e.preventDefault();
+                saveFile();
+            }
+            if (e.ctrlKey && e.key === 'Enter') {
+                e.preventDefault();
+                runFile();
+            }
+        });
+
+        // Auto-resize chat input
+        document.getElementById('chat-input').addEventListener('input', function () {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 120) + 'px';
+        });
+
+        // ============================================================
+        // INIT
+        // ============================================================
+        loadFiles();
+    </script>
+</body>
+
+</html>

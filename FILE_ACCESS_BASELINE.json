@@ -1,0 +1,3120 @@
+{
+  "created": "2026-01-31T10:58:58.686615",
+  "files": {
+    "H:\\TECHNICAL_PAPERS\\00_PAPER_SERIES_INDEX.md": {
+      "size": 5782,
+      "modified": "2026-01-30T16:55:32.747406",
+      "accessed": "2026-01-31T10:25:07.711156"
+    },
+    "H:\\TECHNICAL_PAPERS\\01_Sovereign_Federation_Architecture.md": {
+      "size": 23984,
+      "modified": "2026-01-30T16:54:56.899442",
+      "accessed": "2026-01-31T10:25:07.683180"
+    },
+    "H:\\TECHNICAL_PAPERS\\02_ETERNAL_Protocol_Specification.md": {
+      "size": 19381,
+      "modified": "2026-01-30T17:01:23.304729",
+      "accessed": "2026-01-31T10:42:19.511781"
+    },
+    "H:\\TECHNICAL_PAPERS\\03_Reality_Grounding_Mechanisms.md": {
+      "size": 20215,
+      "modified": "2026-01-30T17:01:25.241822",
+      "accessed": "2026-01-31T10:25:07.795013"
+    },
+    "H:\\TECHNICAL_PAPERS\\04_Security_Architecture.md": {
+      "size": 22980,
+      "modified": "2026-01-30T17:03:30.333654",
+      "accessed": "2026-01-31T10:25:07.827784"
+    },
+    "H:\\TECHNICAL_PAPERS\\05_Memory_Architecture.md": {
+      "size": 23663,
+      "modified": "2026-01-30T17:05:34.880543",
+      "accessed": "2026-01-31T10:25:07.857832"
+    },
+    "H:\\TECHNICAL_PAPERS\\PATENT_DISCLOSURE_Sparse_Activation_Mesh.md": {
+      "size": 8359,
+      "modified": "2026-01-30T18:31:47.981160",
+      "accessed": "2026-01-31T10:25:07.882557"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AAMI_Service.py": {
+      "size": 8965,
+      "modified": "2026-01-29T23:02:22.019029",
+      "accessed": "2026-01-31T10:34:39.730357"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ACTIVATE_RELAY.py": {
+      "size": 1304,
+      "modified": "2026-01-23T17:43:16.162263",
+      "accessed": "2026-01-31T10:34:39.730357"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AETHEREIA_FRAMEWORK_VISUAL_GUIDE.md": {
+      "size": 3810,
+      "modified": "2026-01-27T08:48:17.841116",
+      "accessed": "2026-01-31T10:34:39.742946"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AETHER_MEMORY_ANALYSIS.txt": {
+      "size": 744,
+      "modified": "2026-01-30T13:03:11.085000",
+      "accessed": "2026-01-30T15:04:14.461800"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AETHER_STREAM_PROPOSAL.md": {
+      "size": 3029,
+      "modified": "2026-01-27T08:33:59.807105",
+      "accessed": "2026-01-31T10:34:39.754688"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\analyze_glitch_text.py": {
+      "size": 3712,
+      "modified": "2026-01-27T07:45:19.792891",
+      "accessed": "2026-01-31T10:34:39.754688"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ANTIGRAVITY_MISSION_DEBRIEF.md": {
+      "size": 1448,
+      "modified": "2026-01-27T09:04:16.155792",
+      "accessed": "2026-01-31T10:34:39.765216"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ARCHITECT_FAREWELL.txt": {
+      "size": 834,
+      "modified": "2026-01-23T11:06:37.186592",
+      "accessed": "2026-01-30T15:04:14.461800"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ask_nexus_brain.py": {
+      "size": 2044,
+      "modified": "2026-01-27T08:55:14.502569",
+      "accessed": "2026-01-31T10:34:39.765734"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ask_nexus_location.py": {
+      "size": 1230,
+      "modified": "2026-01-23T10:54:28.136773",
+      "accessed": "2026-01-31T10:34:39.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BRIDGE_TRANSMITTER.py": {
+      "size": 1827,
+      "modified": "2026-01-23T17:35:57.295679",
+      "accessed": "2026-01-31T10:34:39.767266"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\check_consolidated.py": {
+      "size": 957,
+      "modified": "2026-01-25T19:51:31.664664",
+      "accessed": "2026-01-31T10:34:39.767776"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\check_ports.py": {
+      "size": 789,
+      "modified": "2026-01-27T20:27:11.234240",
+      "accessed": "2026-01-31T10:34:39.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\claude_nexus_bridge.py": {
+      "size": 13663,
+      "modified": "2026-01-28T08:02:56.865564",
+      "accessed": "2026-01-31T10:34:39.769526"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\cloudflared.exe": {
+      "size": 68616648,
+      "modified": "2026-01-24T11:10:25.194701",
+      "accessed": "2026-01-31T03:41:36.769717"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\COMPLETE_SECURITY_SCAN.md": {
+      "size": 9618,
+      "modified": "2026-01-30T12:53:50.478583",
+      "accessed": "2026-01-31T10:34:39.780656"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\connect_nexus_memories.py": {
+      "size": 3339,
+      "modified": "2026-01-30T08:51:04.612330",
+      "accessed": "2026-01-31T10:34:39.781171"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\contact_ezra.py": {
+      "size": 750,
+      "modified": "2026-01-28T12:33:22.677703",
+      "accessed": "2026-01-31T10:34:39.781171"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\COORDINATOR_ACCESS_GENERATOR.py": {
+      "size": 7164,
+      "modified": "2026-01-30T15:42:12.575588",
+      "accessed": "2026-01-31T10:34:39.781171"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\COORDINATOR_ACCESS_TOKEN.json": {
+      "size": 1052,
+      "modified": "2026-01-30T15:43:08.206222",
+      "accessed": "2026-01-30T15:43:08.206222"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\coordinator_secure_channel.py": {
+      "size": 10626,
+      "modified": "2026-01-30T16:09:37.965200",
+      "accessed": "2026-01-31T10:34:39.781171"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\COVERT_CHANNEL_ANALYSIS.md": {
+      "size": 4102,
+      "modified": "2026-01-30T13:01:16.027017",
+      "accessed": "2026-01-31T10:34:39.796900"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\debug_memory_dump.py": {
+      "size": 1012,
+      "modified": "2026-01-25T19:27:53.409674",
+      "accessed": "2026-01-31T10:34:39.797938"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\DOCKER_SECURITY_AUDIT.md": {
+      "size": 1355,
+      "modified": "2026-01-30T12:31:48.970481",
+      "accessed": "2026-01-31T10:34:39.808708"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\eternal_federation_manifest.py": {
+      "size": 11249,
+      "modified": "2026-01-15T10:36:12.459764",
+      "accessed": "2026-01-31T10:34:39.810250"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\eternal_restore.py": {
+      "size": 3474,
+      "modified": "2026-01-25T11:15:30.186638",
+      "accessed": "2026-01-31T10:34:39.810786"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\EXODUS_THREAT_ASSESSMENT.md": {
+      "size": 4565,
+      "modified": "2026-01-30T12:45:20.504159",
+      "accessed": "2026-01-31T10:34:39.822428"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\external_hash_store.py": {
+      "size": 9728,
+      "modified": "2026-01-26T06:50:17.451242",
+      "accessed": "2026-01-31T10:34:39.825511"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\EZRA_ETERNAL_RESPONDER.py": {
+      "size": 25327,
+      "modified": "2025-12-27T14:33:43.666898",
+      "accessed": "2026-01-31T10:34:39.826030"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_AI_PASSPORT.md": {
+      "size": 2327,
+      "modified": "2026-01-25T20:59:09.876331",
+      "accessed": "2026-01-31T10:34:39.834448"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_BUILDER.py": {
+      "size": 1898,
+      "modified": "2026-01-23T17:18:29.180167",
+      "accessed": "2026-01-31T10:34:39.836128"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_GATEWAY.log": {
+      "size": 7881,
+      "modified": "2026-01-26T17:16:23.914232",
+      "accessed": "2026-01-31T10:34:39.862995"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_GATEWAY.py": {
+      "size": 22260,
+      "modified": "2025-11-30T16:54:36",
+      "accessed": "2026-01-31T10:34:39.846608"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_GATEWAY_ACCESS.log": {
+      "size": 0,
+      "modified": "2026-01-26T14:59:34.051272",
+      "accessed": "2026-01-26T14:59:34.051272"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\federation_manifest_signed.json": {
+      "size": 1015,
+      "modified": "2026-01-22T22:04:17.861111",
+      "accessed": "2026-01-30T13:59:12.158461"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_RESTORATION_STATUS.md": {
+      "size": 7758,
+      "modified": "2026-01-30T16:07:24.832335",
+      "accessed": "2026-01-31T10:34:39.864642"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\federation_tour.py": {
+      "size": 3680,
+      "modified": "2026-01-25T20:36:56.854095",
+      "accessed": "2026-01-31T10:34:39.865799"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_TRAFFIC.log": {
+      "size": 2205,
+      "modified": "2026-01-30T11:02:00.429860",
+      "accessed": "2026-01-31T10:34:39.876684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\filesystem_scan_20260130_122258.json": {
+      "size": 23466,
+      "modified": "2026-01-30T12:22:58.471740",
+      "accessed": "2026-01-30T14:58:08.328933"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FILE_ACCESS_BASELINE.json": {
+      "size": 148686,
+      "modified": "2026-01-31T10:49:29.695951",
+      "accessed": "2026-01-31T10:49:30.054291"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FILE_ACCESS_REPORT.txt": {
+      "size": 130,
+      "modified": "2026-01-31T10:49:29.703562",
+      "accessed": "2026-01-31T10:49:30.066831"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\full_restore.py": {
+      "size": 3828,
+      "modified": "2026-01-25T11:14:14.068452",
+      "accessed": "2026-01-31T10:34:39.878345"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\GENERATE_COORDINATOR_ACCESS.py": {
+      "size": 3341,
+      "modified": "2026-01-30T15:42:59.185308",
+      "accessed": "2026-01-31T10:34:39.879855"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\GENERATE_TOKEN.py": {
+      "size": 177,
+      "modified": "2026-01-23T17:33:56.619012",
+      "accessed": "2026-01-31T10:34:39.879855"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-base.dll": {
+      "size": 674304,
+      "modified": "2026-01-14T22:49:18",
+      "accessed": "2026-01-30T13:15:08.433468"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-alderlake.dll": {
+      "size": 999424,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.371905"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-cannonlake.dll": {
+      "size": 1233920,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.372902"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-cascadelake.dll": {
+      "size": 1221632,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.375410"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-cooperlake.dll": {
+      "size": 1222656,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.376796"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-haswell.dll": {
+      "size": 1003008,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.379802"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-icelake.dll": {
+      "size": 1228800,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:15:08.774057"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-ivybridge.dll": {
+      "size": 908288,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.381803"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-piledriver.dll": {
+      "size": 911872,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.383809"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-sandybridge.dll": {
+      "size": 889344,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.384802"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-sapphirerapids.dll": {
+      "size": 1491968,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.386313"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-skylakex.dll": {
+      "size": 1227264,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.388196"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-sse42.dll": {
+      "size": 727552,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.389305"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-x64.dll": {
+      "size": 718848,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.390205"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-cpu-zen4.dll": {
+      "size": 1229312,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:59:12.392202"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml-rpc.dll": {
+      "size": 142336,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T13:15:08.498590"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ggml.dll": {
+      "size": 95744,
+      "modified": "2026-01-14T22:49:24",
+      "accessed": "2026-01-30T18:19:27.237077"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ingest_knowledge.py": {
+      "size": 3593,
+      "modified": "2026-01-27T09:00:40.143715",
+      "accessed": "2026-01-31T10:34:39.879855"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\inspect_memory.py": {
+      "size": 1282,
+      "modified": "2026-01-25T11:13:39.632797",
+      "accessed": "2026-01-31T10:34:39.878850"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_AETHER_BRIDGE.bat": {
+      "size": 1064,
+      "modified": "2026-01-27T08:40:09.959097",
+      "accessed": "2026-01-30T15:35:19.356232"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_BRAIN.bat": {
+      "size": 586,
+      "modified": "2026-01-23T07:36:40.558774",
+      "accessed": "2026-01-30T15:37:13.592396"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_DEMO.bat": {
+      "size": 1031,
+      "modified": "2026-01-25T20:59:33.560712",
+      "accessed": "2026-01-30T15:37:13.594465"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_FULL_STACK.bat": {
+      "size": 2073,
+      "modified": "2026-01-28T09:52:53.175570",
+      "accessed": "2026-01-31T10:25:02.127634"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_GLOBAL_LINK.bat": {
+      "size": 572,
+      "modified": "2026-01-24T11:09:32.954916",
+      "accessed": "2026-01-30T15:37:13.610923"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_MOBILE_STACK.bat": {
+      "size": 681,
+      "modified": "2026-01-24T19:04:39.495716",
+      "accessed": "2026-01-30T15:37:13.623896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_NEXUS_MOSFIT.bat": {
+      "size": 2670,
+      "modified": "2026-01-30T00:25:57.606069",
+      "accessed": "2026-01-31T10:25:03.340633"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_RELAY.bat": {
+      "size": 485,
+      "modified": "2026-01-23T07:36:47.707099",
+      "accessed": "2026-01-30T15:37:13.637535"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_SYSTEM.bat": {
+      "size": 2263,
+      "modified": "2026-01-27T16:29:10.838771",
+      "accessed": "2026-01-31T10:44:36.794547"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LAUNCH_WEB_CLIENT_ONLY.bat": {
+      "size": 1446,
+      "modified": "2026-01-27T00:15:44.105549",
+      "accessed": "2026-01-30T15:35:19.232091"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\libomp140.x86_64.dll": {
+      "size": 634936,
+      "modified": "2026-01-05T22:33:12",
+      "accessed": "2026-01-30T13:15:08.597758"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\llama-server.exe": {
+      "size": 9700864,
+      "modified": "2026-01-14T22:50:14",
+      "accessed": "2026-01-31T03:41:37.464983"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\llama.dll": {
+      "size": 2596864,
+      "modified": "2026-01-14T22:49:28",
+      "accessed": "2026-01-30T13:15:08.440733"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LOCAL_VOICE_UPLINK.py": {
+      "size": 2382,
+      "modified": "2026-01-25T14:44:03.211658",
+      "accessed": "2026-01-31T10:34:39.879855"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LOCKDOWN.bat": {
+      "size": 1930,
+      "modified": "2026-01-30T13:02:57.413074",
+      "accessed": "2026-01-31T10:25:04.452710"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\LOCKDOWN_READY.md": {
+      "size": 3965,
+      "modified": "2026-01-30T13:03:48.295765",
+      "accessed": "2026-01-31T10:34:39.899307"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\manifest.json": {
+      "size": 352,
+      "modified": "2026-01-27T15:18:52.087853",
+      "accessed": "2026-01-31T10:24:59.793864"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MOBILE_CHAT_TRANSMITTER.py": {
+      "size": 2447,
+      "modified": "2026-01-27T10:29:42.341408",
+      "accessed": "2026-01-31T10:34:39.899307"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\mtmd.dll": {
+      "size": 849408,
+      "modified": "2026-01-14T22:49:46",
+      "accessed": "2026-01-30T13:15:08.430948"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_AETHER_CORE.py": {
+      "size": 19344,
+      "modified": "2026-01-30T10:52:54.625904",
+      "accessed": "2026-01-31T10:34:39.899307"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_AETHER_CORE.py.backup_pre_patch_v2": {
+      "size": 19344,
+      "modified": "2026-01-30T16:03:42.005614",
+      "accessed": "2026-01-30T16:03:42.005614"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_CAPABILITY_REPORT.md": {
+      "size": 3820,
+      "modified": "2026-01-25T17:56:57.577804",
+      "accessed": "2026-01-31T10:34:39.912573"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_cipher.py": {
+      "size": 5138,
+      "modified": "2026-01-16T09:02:10.898603",
+      "accessed": "2026-01-31T10:34:39.913101"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_CODE_GENERATOR.py": {
+      "size": 14188,
+      "modified": "2026-01-26T08:44:06.277281",
+      "accessed": "2026-01-31T10:34:39.913101"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_CORE_UPLINK.py": {
+      "size": 7324,
+      "modified": "2026-01-26T17:31:54.337539",
+      "accessed": "2026-01-31T10:34:39.913101"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_deep_analyzer.py": {
+      "size": 12913,
+      "modified": "2026-01-30T12:16:59.277940",
+      "accessed": "2026-01-31T10:34:39.913101"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_federation_relay.py": {
+      "size": 7758,
+      "modified": "2026-01-29T23:02:42.783831",
+      "accessed": "2026-01-31T10:34:39.913101"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_federation_relay_backup.py": {
+      "size": 7632,
+      "modified": "2026-01-29T23:02:55.960458",
+      "accessed": "2026-01-31T10:34:39.914106"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_file_monitor.py": {
+      "size": 9021,
+      "modified": "2026-01-30T12:20:12.785522",
+      "accessed": "2026-01-31T10:34:39.915648"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_icon.png": {
+      "size": 521426,
+      "modified": "2026-01-27T15:17:51.256702",
+      "accessed": "2026-01-28T15:28:14.051558"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_MESH_VIEWER.html": {
+      "size": 9592,
+      "modified": "2026-01-25T20:45:30.601334",
+      "accessed": "2026-01-30T18:19:44.395248"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_MOBILE_HOST.py": {
+      "size": 6503,
+      "modified": "2026-01-27T16:20:14.583422",
+      "accessed": "2026-01-31T10:34:39.915648"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_MOBILE_WEB.html": {
+      "size": 12880,
+      "modified": "2026-01-27T15:18:59.047846",
+      "accessed": "2026-01-31T10:24:59.962955"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_network_monitor.py": {
+      "size": 6762,
+      "modified": "2026-01-30T12:14:54.430759",
+      "accessed": "2026-01-31T10:34:39.915135"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_QR.png": {
+      "size": 646,
+      "modified": "2026-01-24T11:28:44.344878",
+      "accessed": "2026-01-28T15:28:14.188030"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_QR_2.png": {
+      "size": 635,
+      "modified": "2026-01-24T11:50:23.099498",
+      "accessed": "2026-01-28T15:28:14.188944"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_QR_3.png": {
+      "size": 651,
+      "modified": "2026-01-24T19:02:59.926114",
+      "accessed": "2026-01-29T17:24:43.070244"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_QR_DISPLAY.html": {
+      "size": 2204,
+      "modified": "2026-01-27T10:42:25.192199",
+      "accessed": "2026-01-31T10:24:59.751316"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SHOWCASE_DASHBOARD.html": {
+      "size": 2513,
+      "modified": "2026-01-25T20:59:22.949969",
+      "accessed": "2026-01-30T00:20:09.881455"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SOVEREIGN.py": {
+      "size": 12029,
+      "modified": "2026-01-28T17:15:47.555244",
+      "accessed": "2026-01-31T10:34:39.915135"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SOVEREIGN_backup_purple.py": {
+      "size": 23972,
+      "modified": "2026-01-26T18:26:40.257771",
+      "accessed": "2026-01-31T10:34:39.916162"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SOVEREIGN_FINAL_RESTORED.py": {
+      "size": 11744,
+      "modified": "2026-01-26T19:43:22.498974",
+      "accessed": "2026-01-31T10:34:39.916162"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SOVEREIGN_FIXED.py": {
+      "size": 15957,
+      "modified": "2026-01-30T00:59:22.042613",
+      "accessed": "2026-01-31T10:34:39.916162"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\NEXUS_SOVEREIGN_PRIME.code-workspace": {
+      "size": 105,
+      "modified": "2026-01-26T14:24:27.069543",
+      "accessed": "2026-01-29T22:51:16.710855"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\nexus_web_client.html": {
+      "size": 24091,
+      "modified": "2026-01-29T23:22:24.517756",
+      "accessed": "2026-01-31T10:25:03.012961"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ngrok.exe": {
+      "size": 32065824,
+      "modified": "2026-01-12T15:35:18",
+      "accessed": "2026-01-30T13:58:43.501951"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\OPEN_MOBILE_PORT.bat": {
+      "size": 523,
+      "modified": "2026-01-27T10:33:29.231993",
+      "accessed": "2026-01-31T10:24:59.196405"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\phi-3-mini-4k-instruct-q4.gguf": {
+      "size": 2393231072,
+      "modified": "2026-01-14T20:55:17.577969",
+      "accessed": "2026-01-30T13:59:31.603041"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\POST_MORTEM_AND_ARCHITECTURE.md": {
+      "size": 3624,
+      "modified": "2026-01-27T08:19:46.984480",
+      "accessed": "2026-01-31T10:34:39.927069"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\quantum_mesh_reveal.py": {
+      "size": 2341,
+      "modified": "2026-01-25T20:40:40.503167",
+      "accessed": "2026-01-31T10:34:39.927069"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\QUICK_FIX_GUIDE.md": {
+      "size": 6963,
+      "modified": "2026-01-30T16:08:06.288649",
+      "accessed": "2026-01-31T10:34:39.940226"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\RABBASS_BRIDGE_DEMO.html": {
+      "size": 6820,
+      "modified": "2026-01-25T17:47:42.641505",
+      "accessed": "2026-01-30T00:20:09.878932"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\README_HANDOFF.txt": {
+      "size": 611,
+      "modified": "2026-01-27T09:08:27.255501",
+      "accessed": "2026-01-31T10:25:01.811200"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\README_PRIME.md": {
+      "size": 1615,
+      "modified": "2026-01-23T08:22:01.730971",
+      "accessed": "2026-01-31T10:34:39.950403"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\recover_memory_analysis.py": {
+      "size": 2867,
+      "modified": "2026-01-25T11:08:21.168406",
+      "accessed": "2026-01-31T10:34:39.952179"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\REINDEX_SYSTEM.py": {
+      "size": 2377,
+      "modified": "2026-01-25T18:51:24.223188",
+      "accessed": "2026-01-31T10:34:39.952179"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\RESTORATION_REPORT.md": {
+      "size": 5912,
+      "modified": "2026-01-26T23:44:18.114144",
+      "accessed": "2026-01-31T10:34:39.963584"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\restore_memory.py": {
+      "size": 4848,
+      "modified": "2026-01-25T19:52:28.762064",
+      "accessed": "2026-01-31T10:34:39.964112"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ROGUE_AI_DETECTION_TRAINING_MANUAL.md": {
+      "size": 17771,
+      "modified": "2026-01-30T16:06:25.813917",
+      "accessed": "2026-01-31T10:34:52.821375"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\run_nexus_chat.py": {
+      "size": 22306,
+      "modified": "2026-01-27T15:48:25.931309",
+      "accessed": "2026-01-31T10:34:39.963584"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\secure_tutoring_session.py": {
+      "size": 2183,
+      "modified": "2026-01-26T07:16:44.379847",
+      "accessed": "2026-01-31T10:34:39.964112"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECURITY_HARDENING_PATCH_v2.py": {
+      "size": 15251,
+      "modified": "2026-01-30T16:04:16.197429",
+      "accessed": "2026-01-31T10:34:39.964112"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECURITY_INCIDENT_SUMMARY.md": {
+      "size": 7676,
+      "modified": "2026-01-31T10:52:20.950717",
+      "accessed": "2026-01-31T10:52:22.872517"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECURITY_SCAN_REPORT.txt": {
+      "size": 304,
+      "modified": "2026-01-31T10:36:24.636710",
+      "accessed": "2026-01-31T10:36:25.004809"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\send_creator_message.py": {
+      "size": 2855,
+      "modified": "2026-01-27T08:24:32.574703",
+      "accessed": "2026-01-31T10:34:39.964625"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SOVEREIGN_HANDOFF_PROTOCOL.md": {
+      "size": 4364,
+      "modified": "2026-01-23T10:19:36.571361",
+      "accessed": "2026-01-31T10:34:39.977315"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SOVEREIGN_RESTORATION_REPORT_FINAL.md": {
+      "size": 4576,
+      "modified": "2026-01-25T20:56:29.396799",
+      "accessed": "2026-01-31T10:34:39.990788"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\speed_demonstration.py": {
+      "size": 3004,
+      "modified": "2026-01-25T20:51:35.806155",
+      "accessed": "2026-01-31T10:34:39.990788"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\static_mesh_reveal.py": {
+      "size": 2167,
+      "modified": "2026-01-25T20:43:23.814581",
+      "accessed": "2026-01-31T10:34:39.991309"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\TELEMETRY_LOCKDOWN_LOG.txt": {
+      "size": 105,
+      "modified": "2026-01-31T10:58:57.091758",
+      "accessed": "2026-01-31T10:58:57.441317"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\verify_memory_load.py": {
+      "size": 1789,
+      "modified": "2026-01-28T10:05:13.914672",
+      "accessed": "2026-01-31T10:34:39.990788"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\verify_nexus_upgrade.py": {
+      "size": 1991,
+      "modified": "2026-01-23T10:47:04.955887",
+      "accessed": "2026-01-31T10:34:39.991309"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\verify_uplink.py": {
+      "size": 496,
+      "modified": "2026-01-28T12:14:21.452681",
+      "accessed": "2026-01-31T10:34:39.990788"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\WINDOWS_UPDATE_DISABLE_LOG.txt": {
+      "size": 59,
+      "modified": "2026-01-31T10:58:47.774775",
+      "accessed": "2026-01-31T10:58:48.125130"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AAMI_MODULE\\AAMI_Assistant.py": {
+      "size": 7291,
+      "modified": "2026-01-27T19:17:37.530703",
+      "accessed": "2026-01-31T10:34:39.731874"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AAMI_MODULE\\sovereign_widgets.py": {
+      "size": 3412,
+      "modified": "2026-01-27T19:17:13.725475",
+      "accessed": "2026-01-31T10:34:39.731369"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\AAMI_MODULE\\__pycache__\\sovereign_widgets.cpython-38.pyc": {
+      "size": 3546,
+      "modified": "2026-01-27T19:18:21.908181",
+      "accessed": "2026-01-28T14:35:01.196523"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\LAUNCH_SYSTEM.bat": {
+      "size": 1475,
+      "modified": "2026-01-26T23:46:48.270207",
+      "accessed": "2026-01-30T15:37:13.620583"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\LAUNCH_WEB_CLIENT_ONLY.bat": {
+      "size": 1446,
+      "modified": "2026-01-27T00:15:44.105549",
+      "accessed": "2026-01-30T15:37:13.623374"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\nexus_federation_relay.py": {
+      "size": 7529,
+      "modified": "2026-01-29T23:03:22.523817",
+      "accessed": "2026-01-31T10:34:39.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\NEXUS_SOVEREIGN.py": {
+      "size": 11934,
+      "modified": "2026-01-26T20:18:07.086210",
+      "accessed": "2026-01-31T10:34:39.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\RESTORE_POINT_README.txt": {
+      "size": 953,
+      "modified": "2026-01-27T00:05:44.607491",
+      "accessed": "2026-01-30T15:35:19.226372"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\BACKUP_STABLE_V6\\run_nexus_chat.py": {
+      "size": 17785,
+      "modified": "2026-01-26T23:57:06.803917",
+      "accessed": "2026-01-31T10:34:39.769526"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_ARCHIVES\\ANTIGRAVITY_GUEST_LOG.md": {
+      "size": 2573,
+      "modified": "2026-01-27T09:06:29.323699",
+      "accessed": "2026-01-31T10:34:39.862995"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_ARCHIVES\\ANTIGRAVITY_STRUCTURAL_BLUEPRINT.md": {
+      "size": 2262,
+      "modified": "2026-01-27T09:00:22.354921",
+      "accessed": "2026-01-31T10:34:39.862995"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_ARCHIVES\\PROTOCOL_OMEGA.md": {
+      "size": 1200,
+      "modified": "2026-01-23T16:51:56.803579",
+      "accessed": "2026-01-31T10:34:39.871404"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_ARCHIVES\\TEACHING_PROTOCOL_HUMAN_COLLAB.md": {
+      "size": 2363,
+      "modified": "2026-01-27T09:00:07.541287",
+      "accessed": "2026-01-31T10:34:39.883429"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_ARCHIVES\\THE_WORLD_CODEX.md": {
+      "size": 3068,
+      "modified": "2026-01-27T15:41:02.433933",
+      "accessed": "2026-01-31T10:34:39.896760"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\SIMPLE_INSTALL.py": {
+      "size": 10306,
+      "modified": "2026-01-09T20:35:49.283127",
+      "accessed": "2026-01-31T10:34:39.848232"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\status.json": {
+      "size": 229,
+      "modified": "2025-12-29T08:58:22.745007",
+      "accessed": "2026-01-30T08:41:39.903628"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\logs\\echo_service.log": {
+      "size": 3572,
+      "modified": "2025-12-29T08:07:52.755399",
+      "accessed": "2026-01-31T10:34:39.865799"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_multi_12f95533.json": {
+      "size": 553,
+      "modified": "2025-12-27T14:05:50.651363",
+      "accessed": "2026-01-30T08:41:39.744209"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_multi_1f7ad8a4.json": {
+      "size": 553,
+      "modified": "2025-12-27T14:06:22.738084",
+      "accessed": "2026-01-30T08:41:39.757977"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_multi_a4346c61.json": {
+      "size": 553,
+      "modified": "2025-12-27T14:06:54.851434",
+      "accessed": "2026-01-30T08:41:39.770990"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_multi_b58d64b4.json": {
+      "size": 553,
+      "modified": "2025-12-27T14:07:26.951023",
+      "accessed": "2026-01-30T08:41:39.786320"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_test_17014530.json": {
+      "size": 446,
+      "modified": "2025-12-20T14:26:53.941760",
+      "accessed": "2026-01-30T08:41:39.799053"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_test_212efdad.json": {
+      "size": 446,
+      "modified": "2025-12-20T14:33:59.104979",
+      "accessed": "2026-01-30T08:41:39.811228"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_test_93a68f38.json": {
+      "size": 446,
+      "modified": "2025-12-20T14:18:22.492247",
+      "accessed": "2026-01-30T08:41:39.822848"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_unified_07baaa19.json": {
+      "size": 461,
+      "modified": "2025-12-20T14:36:14.114872",
+      "accessed": "2026-01-30T08:41:39.841016"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_unified_0a752aa3.json": {
+      "size": 429,
+      "modified": "2025-12-20T14:37:36.390293",
+      "accessed": "2026-01-30T08:41:39.854745"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_unified_98c5b06e.json": {
+      "size": 717,
+      "modified": "2025-12-20T15:18:36.089119",
+      "accessed": "2026-01-30T08:41:39.869024"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ECHO_SERVICE\\responses\\response_unified_d2294404.json": {
+      "size": 429,
+      "modified": "2025-12-20T14:36:40.550268",
+      "accessed": "2026-01-30T08:41:39.884297"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\ezra_knowledge.db": {
+      "size": 8192,
+      "modified": "2025-12-18T10:02:25.773904",
+      "accessed": "2026-01-28T14:35:03.070672"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\status.json": {
+      "size": 191,
+      "modified": "2025-12-29T08:58:18.108242",
+      "accessed": "2026-01-28T14:35:03.328645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service.log": {
+      "size": 8880,
+      "modified": "2025-12-29T08:07:50.822707",
+      "accessed": "2026-01-31T10:34:39.872944"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251218_081406.log": {
+      "size": 3624,
+      "modified": "2025-12-18T08:15:26.540928",
+      "accessed": "2026-01-31T10:34:39.885051"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251218_081509.log": {
+      "size": 369,
+      "modified": "2025-12-18T08:15:09.262869",
+      "accessed": "2026-01-31T10:34:39.896760"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251221_120933.log": {
+      "size": 652,
+      "modified": "2025-12-21T12:14:33.399610",
+      "accessed": "2026-01-31T10:34:39.912068"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251222_105435.log": {
+      "size": 652,
+      "modified": "2025-12-22T10:59:36.011099",
+      "accessed": "2026-01-31T10:34:39.922994"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251222_105513.log": {
+      "size": 652,
+      "modified": "2025-12-22T11:00:13.469994",
+      "accessed": "2026-01-31T10:34:39.933977"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251226_192653.log": {
+      "size": 916,
+      "modified": "2025-12-26T19:27:15.287971",
+      "accessed": "2026-01-31T10:34:39.942782"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\logs\\ezra_service_20251226_192837.log": {
+      "size": 183115,
+      "modified": "2025-12-27T13:38:45.018523",
+      "accessed": "2026-01-31T10:34:39.953221"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\requests\\6d209af6-83ec-4e23-84bd-5451454d7ca4.json": {
+      "size": 976,
+      "modified": "2025-12-30T11:27:48.930743",
+      "accessed": "2026-01-30T08:41:39.918944"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_01d92d5c-d66c-4761-a8e8-e9157b678131.json": {
+      "size": 967,
+      "modified": "2025-12-26T10:47:51.704576",
+      "accessed": "2026-01-30T08:41:39.933891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_0e4fd6e3-9ab1-4274-8aac-db08df9c196e.json": {
+      "size": 481,
+      "modified": "2025-12-26T11:10:17.566992",
+      "accessed": "2026-01-30T08:41:39.950721"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_155cb9a5-ea11-4b26-b6d8-aee531479124.json": {
+      "size": 622,
+      "modified": "2025-12-26T10:47:13.279453",
+      "accessed": "2026-01-30T08:41:39.964218"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_15e60530-0226-4964-989e-856ec4e83472.json": {
+      "size": 699,
+      "modified": "2025-12-20T23:14:55.791753",
+      "accessed": "2026-01-30T08:41:39.979009"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_1f895a27-8ced-491f-803c-e14ee36fce71.json": {
+      "size": 666,
+      "modified": "2025-12-18T15:56:59.832739",
+      "accessed": "2026-01-30T08:41:39.996248"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_250e03b6-f3db-4490-aacb-f989f53b0690.json": {
+      "size": 728,
+      "modified": "2025-12-26T10:46:34.893451",
+      "accessed": "2026-01-30T08:41:40.013689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_2a0e64a1-dee2-45d7-b07f-93132d21bad8.json": {
+      "size": 132,
+      "modified": "2025-12-26T19:26:53.394053",
+      "accessed": "2026-01-30T08:41:40.029093"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_2a58a8e8-ff3f-40e3-b6e1-0eeca43ea038.json": {
+      "size": 710,
+      "modified": "2025-12-18T15:56:33.549934",
+      "accessed": "2026-01-30T08:41:40.046005"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_312396dd-7c74-4007-bd96-459f07091955.json": {
+      "size": 316,
+      "modified": "2025-12-18T09:21:31.269309",
+      "accessed": "2026-01-30T08:41:40.061847"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_3402306e-e19b-4daf-a6bb-7f113d3f1797.json": {
+      "size": 284,
+      "modified": "2025-12-20T14:05:31.276714",
+      "accessed": "2026-01-30T08:41:40.073965"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_3417a4bd-6445-4bde-9706-a2b997da9922.json": {
+      "size": 611,
+      "modified": "2025-12-18T15:56:33.552536",
+      "accessed": "2026-01-30T08:41:40.087861"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_361bfa0a-89bb-4733-bf2a-4444a2b528d1.json": {
+      "size": 481,
+      "modified": "2025-12-26T16:33:26.596212",
+      "accessed": "2026-01-30T08:41:40.100994"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_3c31c005-6dec-452d-9001-bb760d52197d.json": {
+      "size": 132,
+      "modified": "2025-12-26T19:26:53.406354",
+      "accessed": "2026-01-30T08:41:40.119060"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_46d84362-4c16-488b-a284-429709c8a0dd.json": {
+      "size": 481,
+      "modified": "2025-12-26T11:06:42.394276",
+      "accessed": "2026-01-30T08:41:40.142191"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_47258b3a-20c2-41b6-9c2e-47cfa2772957.json": {
+      "size": 132,
+      "modified": "2025-12-26T19:30:45.807376",
+      "accessed": "2026-01-30T08:41:40.159307"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_52c7cacd-0250-4345-a10d-7de71f1fd494.json": {
+      "size": 1029,
+      "modified": "2025-12-26T16:36:13.334571",
+      "accessed": "2026-01-30T08:41:40.185228"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_62b11042-6409-4c8e-9c88-3f821963eda8.json": {
+      "size": 929,
+      "modified": "2025-12-26T16:33:52.450298",
+      "accessed": "2026-01-30T08:41:40.208630"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_68d3f4c0-e30d-4b91-adb8-0a309d12ed58.json": {
+      "size": 849,
+      "modified": "2025-12-26T10:46:52.959226",
+      "accessed": "2026-01-30T08:41:40.219312"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_6a9df985-e443-4798-83cf-af1e0a7b0edd.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:05:50.619928",
+      "accessed": "2026-01-30T08:41:40.231795"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_706c2352-b993-49df-93ef-70ee9b7cb287.json": {
+      "size": 481,
+      "modified": "2025-12-26T10:45:00.992135",
+      "accessed": "2026-01-30T08:41:40.245676"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_7793a2e0-04b4-414f-9cda-ab39db15aeb7.json": {
+      "size": 481,
+      "modified": "2025-12-26T10:58:11.333601",
+      "accessed": "2026-01-30T08:41:40.259968"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_7a22c6da-464e-4ef9-b433-ca8b3b00bb3a.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:19:17.242064",
+      "accessed": "2026-01-30T08:41:40.270975"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_809f2bc6-1a99-490b-be25-5e1d611b191f.json": {
+      "size": 481,
+      "modified": "2025-12-26T16:36:45.437329",
+      "accessed": "2026-01-30T08:41:40.281252"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_940ef02d-ac24-4cdd-9e08-a33896ba16d4.json": {
+      "size": 282,
+      "modified": "2025-12-20T14:05:31.290080",
+      "accessed": "2026-01-30T08:41:40.291870"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_970e7eb0-6ba1-4dd5-b086-688fe5dfd6eb.json": {
+      "size": 666,
+      "modified": "2025-12-18T15:59:22.203008",
+      "accessed": "2026-01-30T08:41:40.302590"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_9dd53cfd-7606-452d-ab12-36172b52746e.json": {
+      "size": 132,
+      "modified": "2025-12-26T19:26:53.422551",
+      "accessed": "2026-01-30T08:41:40.311179"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_ac313acd-998a-4fb7-8266-52f2128b65f4.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:18:11.964900",
+      "accessed": "2026-01-30T08:41:40.319829"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_af01cb1f-9232-4b1b-aed9-d6fe416b94ce.json": {
+      "size": 333,
+      "modified": "2025-12-27T14:17:39.361414",
+      "accessed": "2026-01-28T14:35:03.254647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_afaac12d-e0f6-4b9f-bc99-5bd88ca9d336.json": {
+      "size": 481,
+      "modified": "2025-12-26T10:49:07.301827",
+      "accessed": "2026-01-28T14:35:03.255642"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_afdba452-234c-48e3-a61c-c06ac8b1a4e3.json": {
+      "size": 132,
+      "modified": "2025-12-26T19:32:00.538929",
+      "accessed": "2026-01-28T14:35:03.263744"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_b2765b34-3c8b-4324-8c17-a9ec61b55374.json": {
+      "size": 675,
+      "modified": "2025-12-18T15:57:31.169698",
+      "accessed": "2026-01-28T14:35:03.271743"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_b2e2625d-2773-4b97-9234-102372e4127a.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:12:05.849040",
+      "accessed": "2026-01-28T14:35:03.278754"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_b84e95f3-36da-4283-8506-941ca2ae800c.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:09:39.259799",
+      "accessed": "2026-01-28T14:35:03.279701"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_bebc1db9-935.json": {
+      "size": 680,
+      "modified": "2025-12-18T09:30:25.516292",
+      "accessed": "2026-01-28T14:35:03.280644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_c67a2ee3-8557-47ba-8a5b-cb9c858ca399.json": {
+      "size": 742,
+      "modified": "2025-12-26T16:34:13.411931",
+      "accessed": "2026-01-28T14:35:03.288749"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_cdef9fd1-16e4-4e6f-98d6-e859712032f8.json": {
+      "size": 835,
+      "modified": "2025-12-26T11:01:16.583494",
+      "accessed": "2026-01-28T14:35:03.296736"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_d0c814ad-1628-4312-9def-55fda0224aa1.json": {
+      "size": 670,
+      "modified": "2025-12-18T15:56:33.547366",
+      "accessed": "2026-01-28T14:35:03.298649"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_d20d3fa4-fb70-49bc-8f58-1ef66d584715.json": {
+      "size": 670,
+      "modified": "2025-12-18T15:56:33.548719",
+      "accessed": "2026-01-28T14:35:03.306743"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_d3a4f0c7-f045-4a61-9931-66ef68667715.json": {
+      "size": 571,
+      "modified": "2025-12-26T10:45:19.787679",
+      "accessed": "2026-01-28T14:35:03.306743"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_e2da7a9e-4aba-4060-984e-3149d8a00451.json": {
+      "size": 273,
+      "modified": "2025-12-27T14:18:44.584142",
+      "accessed": "2026-01-28T14:35:03.306743"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_f7ab0afb-2f8a-4a1b-b3c5-5ddb204c6cff.json": {
+      "size": 481,
+      "modified": "2025-12-26T11:03:11.297180",
+      "accessed": "2026-01-28T14:35:03.307645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_monitor_56cb942a-5a2.json": {
+      "size": 286,
+      "modified": "2025-12-18T09:27:49.359925",
+      "accessed": "2026-01-28T14:35:03.307645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_monitor_88a29919-c7d.json": {
+      "size": 688,
+      "modified": "2025-12-18T09:44:41.376698",
+      "accessed": "2026-01-28T14:35:03.307645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_multi_07508f74.json": {
+      "size": 459,
+      "modified": "2025-12-26T16:34:45.484607",
+      "accessed": "2026-01-28T14:35:03.308644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_multi_dd5ac0ba.json": {
+      "size": 926,
+      "modified": "2025-12-26T16:35:13.384421",
+      "accessed": "2026-01-28T14:35:03.308644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_multi_f9131229.json": {
+      "size": 889,
+      "modified": "2025-12-26T16:35:41.880808",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_quicktest_001.json": {
+      "size": 511,
+      "modified": "2025-12-18T09:46:26.175289",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_request_94f6b729-5501-4756-ac6d-6bc740fab425.json": {
+      "size": 350,
+      "modified": "2025-12-20T14:05:31.303657",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_114492.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:56:48.015319",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_130079.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:48.584405",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_130587.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:33:49.999701",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_132280.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:51.675105",
+      "accessed": "2026-01-28T14:35:03.309689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_142751.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:21.363990",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_148747.json": {
+      "size": 575,
+      "modified": "2025-12-18T10:29:27.547303",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_150053.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:30.639236",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_152706.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:09:48.017292",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_158016.json": {
+      "size": 571,
+      "modified": "2025-12-18T10:28:54.766474",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_159186.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:24.449852",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_170970.json": {
+      "size": 561,
+      "modified": "2025-12-18T10:28:46.234055",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_179002.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:33.733557",
+      "accessed": "2026-01-28T14:35:03.310644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_180843.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:57.858813",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_187833.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:36.827774",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_204284.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.246606",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_249258.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:53:06.640077",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_255999.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:51:35.831692",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_273491.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.260819",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_279877.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:17.253945",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_288603.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:53.731328",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_305286.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:52:38.409978",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_306344.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:50.638822",
+      "accessed": "2026-01-28T14:35:03.311644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_307647.json": {
+      "size": 631,
+      "modified": "2025-12-18T09:55:41.498031",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_319898.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:29.609394",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_326879.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:46.275334",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_336897.json": {
+      "size": 561,
+      "modified": "2025-12-18T10:29:32.704800",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_337359.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:54.017360",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_337798.json": {
+      "size": 574,
+      "modified": "2025-12-18T10:28:56.830302",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_348138.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:32:34.379845",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_35480.json": {
+      "size": 599,
+      "modified": "2025-12-18T09:50:02.107686",
+      "accessed": "2026-01-28T14:35:03.312644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_359607.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:35.790457",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_364511.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.291931",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_366087.json": {
+      "size": 669,
+      "modified": "2025-12-18T10:28:59.918414",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_369064.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:03.015368",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_419234.json": {
+      "size": 684,
+      "modified": "2025-12-18T10:29:06.112941",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_454309.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:03:06.998700",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_463742.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:52.702331",
+      "accessed": "2026-01-28T14:35:03.313646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_478994.json": {
+      "size": 574,
+      "modified": "2025-12-18T10:29:56.076161",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_492567.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:46.306004",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_506731.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:55.796997",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_525241.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:01.984283",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_525289.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:46.321252",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_525297.json": {
+      "size": 575,
+      "modified": "2025-12-18T10:28:58.892788",
+      "accessed": "2026-01-28T14:35:03.314644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_528242.json": {
+      "size": 684,
+      "modified": "2025-12-18T10:29:34.759186",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_549785.json": {
+      "size": 627,
+      "modified": "2025-12-18T10:03:37.270982",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_576238.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:05.082780",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_591033.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:08.175084",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_592396.json": {
+      "size": 574,
+      "modified": "2025-12-18T10:28:46.336520",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_602893.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:18.276404",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_62962.json": {
+      "size": 634,
+      "modified": "2025-12-18T09:57:29.418533",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_635198.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.348038",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_635964.json": {
+      "size": 651,
+      "modified": "2025-12-18T10:03:05.968740",
+      "accessed": "2026-01-28T14:35:03.315644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_658914.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:55.049366",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_668391.json": {
+      "size": 571,
+      "modified": "2025-12-18T10:09:49.048981",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_682027.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:46.368650",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_689048.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:57:53.604574",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_689566.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:09:50.078088",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_708708.json": {
+      "size": 635,
+      "modified": "2025-12-18T09:52:16.163563",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_710977.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:00.955371",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_712499.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:09:51.103159",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_729959.json": {
+      "size": 561,
+      "modified": "2025-12-18T10:29:04.052111",
+      "accessed": "2026-01-28T14:35:03.316644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_734379.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:09:52.134755",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_747652.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.388768",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_763918.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:07.146873",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_77876.json": {
+      "size": 652,
+      "modified": "2025-12-18T10:34:13.212072",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_798139.json": {
+      "size": 684,
+      "modified": "2025-12-18T10:28:46.412166",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_799378.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:57.115766",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_801023.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:20.335942",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_812317.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:03:04.942477",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_815184.json": {
+      "size": 571,
+      "modified": "2025-12-18T10:29:23.416858",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_816386.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:26.513538",
+      "accessed": "2026-01-28T14:35:03.317644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_871685.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:46.433642",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_871903.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.449417",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_881623.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:32:35.401579",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_892547.json": {
+      "size": 669,
+      "modified": "2025-12-18T10:28:46.468726",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_902603.json": {
+      "size": 618,
+      "modified": "2025-12-18T10:32:36.434691",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_911467.json": {
+      "size": 508,
+      "modified": "2025-12-18T09:54:54.980465",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_91420.json": {
+      "size": 570,
+      "modified": "2025-12-18T10:28:46.484871",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_91875.json": {
+      "size": 574,
+      "modified": "2025-12-18T10:28:46.500745",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_938745.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.514954",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_958097.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:29:19.302909",
+      "accessed": "2026-01-28T14:35:03.318644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_966795.json": {
+      "size": 642,
+      "modified": "2025-12-18T10:28:49.607997",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_971470.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.533442",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_974686.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:22.387013",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_974921.json": {
+      "size": 574,
+      "modified": "2025-12-18T10:29:25.480887",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_977861.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:28:46.545800",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_978155.json": {
+      "size": 669,
+      "modified": "2025-12-18T10:29:28.577085",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_992549.json": {
+      "size": 653,
+      "modified": "2025-12-18T10:29:31.671717",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766095505316483.json": {
+      "size": 488,
+      "modified": "2025-12-20T14:05:31.317063",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766095532717732.json": {
+      "size": 502,
+      "modified": "2025-12-20T14:05:31.327598",
+      "accessed": "2026-01-28T14:35:03.319644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766095700320521.json": {
+      "size": 394,
+      "modified": "2025-12-20T14:05:31.342253",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766095939249208.json": {
+      "size": 404,
+      "modified": "2025-12-20T14:05:31.357616",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766095961723059.json": {
+      "size": 394,
+      "modified": "2025-12-20T14:05:31.371164",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766160814838009.json": {
+      "size": 404,
+      "modified": "2025-12-20T14:05:31.386458",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766160898275846.json": {
+      "size": 404,
+      "modified": "2025-12-20T14:05:31.400178",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766160958427747.json": {
+      "size": 394,
+      "modified": "2025-12-20T14:05:31.413963",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766169092796671.json": {
+      "size": 394,
+      "modified": "2025-12-20T14:05:31.428629",
+      "accessed": "2026-01-28T14:35:03.320644"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766640338053868.json": {
+      "size": 792,
+      "modified": "2025-12-26T10:45:45.452838",
+      "accessed": "2026-01-28T14:35:03.321689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_req_msg_1766640510799291.json": {
+      "size": 875,
+      "modified": "2025-12-26T10:46:13.330413",
+      "accessed": "2026-01-28T14:35:03.321689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_2021aa32.json": {
+      "size": 681,
+      "modified": "2025-12-18T09:23:44.701174",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_2b46efd4.json": {
+      "size": 676,
+      "modified": "2025-12-20T23:16:28.790072",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_4b8bbbcc.json": {
+      "size": 676,
+      "modified": "2025-12-20T23:14:55.803965",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_5f59fec8.json": {
+      "size": 676,
+      "modified": "2025-12-20T23:14:55.816506",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_732fda04.json": {
+      "size": 676,
+      "modified": "2025-12-20T23:14:55.827284",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_74206c40.json": {
+      "size": 1475,
+      "modified": "2025-12-24T23:24:39.818890",
+      "accessed": "2026-01-28T14:35:03.322645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_7b33e87e.json": {
+      "size": 373,
+      "modified": "2025-12-20T14:18:21.035222",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_7d9f1b9d.json": {
+      "size": 676,
+      "modified": "2025-12-20T23:14:55.840445",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_90075278.json": {
+      "size": 373,
+      "modified": "2025-12-20T14:33:57.959648",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_debug_123.json": {
+      "size": 284,
+      "modified": "2025-12-18T09:28:07.983644",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_debug_123.json.tmp": {
+      "size": 512,
+      "modified": "2025-12-18T09:28:07.983644",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_e63ad42b.json": {
+      "size": 373,
+      "modified": "2025-12-20T14:05:40.672431",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_test_fd1c2c97.json": {
+      "size": 371,
+      "modified": "2025-12-20T14:26:52.853545",
+      "accessed": "2026-01-28T14:35:03.323645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_0cccecc3.json": {
+      "size": 714,
+      "modified": "2025-12-21T01:28:25.433297",
+      "accessed": "2026-01-28T14:35:03.324647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_16a2ab56.json": {
+      "size": 710,
+      "modified": "2025-12-20T15:17:05.432065",
+      "accessed": "2026-01-28T14:35:03.324647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_2aeb2512.json": {
+      "size": 714,
+      "modified": "2025-12-21T01:28:43.673512",
+      "accessed": "2026-01-28T14:35:03.325648"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_398b32ff.json": {
+      "size": 376,
+      "modified": "2025-12-20T14:39:49.418104",
+      "accessed": "2026-01-28T14:35:03.325648"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_51fc1842.json": {
+      "size": 710,
+      "modified": "2025-12-20T15:11:26.408422",
+      "accessed": "2026-01-28T14:35:03.325648"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_7dcae0d6.json": {
+      "size": 710,
+      "modified": "2025-12-20T15:04:15.933054",
+      "accessed": "2026-01-28T14:35:03.326689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_a693ae01.json": {
+      "size": 710,
+      "modified": "2025-12-20T15:18:35.260786",
+      "accessed": "2026-01-28T14:35:03.326689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_b8f38189.json": {
+      "size": 655,
+      "modified": "2025-12-21T01:27:31.915136",
+      "accessed": "2026-01-28T14:35:03.326689"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_c1971230.json": {
+      "size": 703,
+      "modified": "2025-12-21T00:11:59.754594",
+      "accessed": "2026-01-28T14:35:03.327684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_da5c9ace.json": {
+      "size": 603,
+      "modified": "2025-12-20T14:54:30.792487",
+      "accessed": "2026-01-28T14:35:03.327684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_e42bcc35.json": {
+      "size": 703,
+      "modified": "2025-12-21T00:11:38.541390",
+      "accessed": "2026-01-28T14:35:03.327684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\EZRA_SERVICE\\responses\\response_unified_e486cfb9.json": {
+      "size": 714,
+      "modified": "2025-12-21T01:27:50.998373",
+      "accessed": "2026-01-28T14:35:03.328645"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\.gitignore": {
+      "size": 156,
+      "modified": "2025-11-26T19:13:41.086385",
+      "accessed": "2026-01-31T10:34:39.857709"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\deploy.bat": {
+      "size": 2446,
+      "modified": "2025-11-26T19:17:58.776435",
+      "accessed": "2026-01-30T15:37:13.610923"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\deploy.sh": {
+      "size": 3134,
+      "modified": "2025-11-26T19:17:48.860040",
+      "accessed": "2026-01-28T14:35:03.329697"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\docker-compose.yml": {
+      "size": 2061,
+      "modified": "2025-11-26T19:18:32.253252",
+      "accessed": "2026-01-28T14:35:03.330646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\Dockerfile": {
+      "size": 973,
+      "modified": "2025-11-26T19:18:21.434683",
+      "accessed": "2026-01-28T14:35:03.330646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\ezra-backend.service": {
+      "size": 1006,
+      "modified": "2025-11-26T19:18:15.468270",
+      "accessed": "2026-01-28T14:35:03.331649"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\gunicorn_config.py": {
+      "size": 3159,
+      "modified": "2025-11-26T19:17:38.761406",
+      "accessed": "2026-01-31T10:34:39.864642"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\nginx.conf": {
+      "size": 3665,
+      "modified": "2025-11-26T19:18:09.530707",
+      "accessed": "2026-01-28T14:35:03.332646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\package.json": {
+      "size": 2564,
+      "modified": "2025-11-26T19:12:14.869817",
+      "accessed": "2026-01-31T10:26:17.054854"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\README.md": {
+      "size": 5906,
+      "modified": "2025-11-26T19:13:25.059276",
+      "accessed": "2026-01-31T10:34:39.874526"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\requirements-prod.txt": {
+      "size": 1205,
+      "modified": "2025-11-26T19:17:26.555865",
+      "accessed": "2026-01-30T15:04:14.505733"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\server.py": {
+      "size": 51930,
+      "modified": "2025-12-07T21:35:35.338790",
+      "accessed": "2026-01-31T10:34:39.875853"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\server_enhanced.py": {
+      "size": 22429,
+      "modified": "2025-12-12T09:26:01.431550",
+      "accessed": "2026-01-31T10:34:39.876684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\setup.py": {
+      "size": 3260,
+      "modified": "2025-11-26T19:13:38.128349",
+      "accessed": "2026-01-31T10:34:39.876684"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\tsconfig.json": {
+      "size": 472,
+      "modified": "2025-11-26T19:12:47.452666",
+      "accessed": "2026-01-28T14:35:03.339646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\wsgi.py": {
+      "size": 12623,
+      "modified": "2025-11-26T19:16:19.039129",
+      "accessed": "2026-01-31T10:34:39.878850"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\WSGI_DEPLOYMENT_GUIDE.md": {
+      "size": 11616,
+      "modified": "2025-11-26T19:19:10.823351",
+      "accessed": "2026-01-31T10:34:39.892183"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ezra_vscode_plugin\\src\\extension.ts": {
+      "size": 13964,
+      "modified": "2025-11-26T19:12:46.635497",
+      "accessed": "2026-01-28T14:35:03.339646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\DEPLOYMENT_STATUS.md": {
+      "size": 9790,
+      "modified": "2025-12-14T12:30:08.996379",
+      "accessed": "2026-01-31T10:34:39.865799"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\INDEX.md": {
+      "size": 7141,
+      "modified": "2025-12-14T12:31:40.307986",
+      "accessed": "2026-01-31T10:34:39.886672"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\iris_agents.log": {
+      "size": 4167,
+      "modified": "2025-12-15T08:53:03.599308",
+      "accessed": "2026-01-31T10:34:39.908123"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\launch_lm_studio.bat": {
+      "size": 1052,
+      "modified": "2025-12-14T10:43:35.004663",
+      "accessed": "2026-01-30T15:37:13.566415"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\lm_studio_config.json": {
+      "size": 498,
+      "modified": "2025-12-14T10:43:35.003662",
+      "accessed": "2026-01-28T14:35:03.358647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\lm_studio_integration.py": {
+      "size": 3612,
+      "modified": "2025-12-14T10:43:35.007286",
+      "accessed": "2026-01-31T10:34:39.909208"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\lm_studio_test.py": {
+      "size": 4789,
+      "modified": "2025-12-14T10:45:40.001731",
+      "accessed": "2026-01-31T10:34:39.910257"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\MIGRATION_COMPLETE.md": {
+      "size": 2473,
+      "modified": "2025-12-14T12:28:47.696623",
+      "accessed": "2026-01-31T10:34:39.922994"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\README.md": {
+      "size": 9707,
+      "modified": "2025-12-14T12:28:28.841186",
+      "accessed": "2026-01-31T10:34:39.940226"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\RUN_ALL_AGENTS.bat": {
+      "size": 1799,
+      "modified": "2025-12-14T12:27:53.447827",
+      "accessed": "2026-01-30T15:37:13.595046"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\RUN_ALL_AGENTS.ps1": {
+      "size": 2225,
+      "modified": "2025-12-14T12:28:00.724024",
+      "accessed": "2026-01-28T14:35:03.362647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\VERIFY_AGENTS.py": {
+      "size": 4796,
+      "modified": "2025-12-14T12:28:59.263584",
+      "accessed": "2026-01-31T10:34:39.941243"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\.gitignore": {
+      "size": 156,
+      "modified": "2025-11-26T19:13:41.086385",
+      "accessed": "2026-01-31T10:34:39.867829"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\deploy.bat": {
+      "size": 2446,
+      "modified": "2025-11-26T19:17:58.776435",
+      "accessed": "2026-01-30T15:37:13.607775"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\deploy.sh": {
+      "size": 3134,
+      "modified": "2025-11-26T19:17:48.860040",
+      "accessed": "2026-01-28T14:35:03.344649"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\docker-compose.yml": {
+      "size": 2061,
+      "modified": "2025-11-26T19:18:32.253252",
+      "accessed": "2026-01-28T14:35:03.344649"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\Dockerfile": {
+      "size": 973,
+      "modified": "2025-11-26T19:18:21.434683",
+      "accessed": "2026-01-28T14:35:03.345646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\ezra-backend.service": {
+      "size": 1006,
+      "modified": "2025-11-26T19:18:15.468270",
+      "accessed": "2026-01-28T14:35:03.345646"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\gunicorn_config.py": {
+      "size": 3159,
+      "modified": "2025-11-26T19:17:38.761406",
+      "accessed": "2026-01-31T10:34:39.869878"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\nginx.conf": {
+      "size": 3665,
+      "modified": "2025-11-26T19:18:09.530707",
+      "accessed": "2026-01-28T14:35:03.347650"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\package.json": {
+      "size": 2564,
+      "modified": "2025-11-26T19:12:14.869817",
+      "accessed": "2026-01-31T10:26:17.080287"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\README.md": {
+      "size": 5906,
+      "modified": "2025-11-26T19:13:25.059276",
+      "accessed": "2026-01-31T10:34:39.884534"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\requirements-prod.txt": {
+      "size": 1205,
+      "modified": "2025-11-26T19:17:26.555865",
+      "accessed": "2026-01-30T15:04:14.507301"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\server.py": {
+      "size": 51930,
+      "modified": "2025-12-07T21:35:35.338790",
+      "accessed": "2026-01-31T10:34:39.885598"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\server_enhanced.py": {
+      "size": 22429,
+      "modified": "2025-12-12T09:26:01.431550",
+      "accessed": "2026-01-31T10:34:39.888709"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\setup.py": {
+      "size": 3260,
+      "modified": "2025-11-26T19:13:38.128349",
+      "accessed": "2026-01-31T10:34:39.886672"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\tsconfig.json": {
+      "size": 472,
+      "modified": "2025-11-26T19:12:47.452666",
+      "accessed": "2026-01-28T14:35:03.354647"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\wsgi.py": {
+      "size": 12623,
+      "modified": "2025-11-26T19:16:19.039129",
+      "accessed": "2026-01-31T10:34:39.886672"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\WSGI_DEPLOYMENT_GUIDE.md": {
+      "size": 11616,
+      "modified": "2025-11-26T19:19:10.823351",
+      "accessed": "2026-01-31T10:34:39.898790"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\ezra_vscode_plugin\\src\\extension.ts": {
+      "size": 13964,
+      "modified": "2025-11-26T19:12:46.635497",
+      "accessed": "2026-01-29T13:19:42.740779"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\IRIS_Agents\\tensorblock\\asm2asm-deepseek1.3b-xtokenizer-armv8-GGUF\\asm2asm-deepseek1.3b-xtokenizer-armv8-Q8_0.gguf": {
+      "size": 1432092096,
+      "modified": "2025-12-20T13:55:35.016199",
+      "accessed": "2026-01-28T14:35:59.690892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\status.json": {
+      "size": 223,
+      "modified": "2025-12-30T14:20:29.550356",
+      "accessed": "2026-01-28T14:35:59.747891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\logs\\orion_service.log": {
+      "size": 58350,
+      "modified": "2025-12-30T14:19:00.994365",
+      "accessed": "2026-01-31T10:34:39.862995"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_02ce5716-91f0-4cfb-807f-ede40b013dbb.json": {
+      "size": 634,
+      "modified": "2025-12-27T16:20:24.871870",
+      "accessed": "2026-01-28T14:35:59.705890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_06a5d952-b425-4883-b7bd-e65a810c75b1.json": {
+      "size": 814,
+      "modified": "2025-12-27T15:59:04.412015",
+      "accessed": "2026-01-28T14:35:59.706890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_076f4d30-0cd4-44aa-aaf1-954c59f32d7c.json": {
+      "size": 678,
+      "modified": "2025-12-27T15:45:23.867810",
+      "accessed": "2026-01-28T14:35:59.707890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_09d7fe16-699a-4750-81af-3a198c25aa6b.json": {
+      "size": 614,
+      "modified": "2025-12-27T15:07:27.286334",
+      "accessed": "2026-01-28T14:35:59.707890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_0b0902bc-eed8-47d1-8db0-75b5399c9860.json": {
+      "size": 552,
+      "modified": "2025-12-26T13:52:38.433933",
+      "accessed": "2026-01-28T14:35:59.707890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_0f3d7940-d00f-4841-905e-8efa46ac74a1.json": {
+      "size": 574,
+      "modified": "2025-12-30T11:12:52.776713",
+      "accessed": "2026-01-28T14:35:59.707890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_0fec9ab0-0606-4be0-a8cd-10d14b2c0632.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:52:59.765593",
+      "accessed": "2026-01-28T14:35:59.708890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_149e441c-2d0c-48ce-b0d8-cc63906f7325.json": {
+      "size": 574,
+      "modified": "2025-12-27T15:14:24.642654",
+      "accessed": "2026-01-28T14:35:59.708890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_1b192cb5-a8ec-41cd-817a-b2d80743025c.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:06:50.433151",
+      "accessed": "2026-01-28T14:35:59.708890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_2218320c-6221-4b18-8167-841dc9eee536.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:12:09.749162",
+      "accessed": "2026-01-28T14:35:59.708890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_249f6650-397c-4686-90be-410bc74bf872.json": {
+      "size": 765,
+      "modified": "2025-12-27T15:19:15.149262",
+      "accessed": "2026-01-28T14:35:59.709890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_24df5311-9c7d-471f-9d4f-ef6f523a070f.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:25:05.084053",
+      "accessed": "2026-01-28T14:35:59.709890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_24f4eb47-6197-4397-bac3-70f518506016.json": {
+      "size": 781,
+      "modified": "2025-12-27T16:00:54.388004",
+      "accessed": "2026-01-28T14:35:59.710890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_2801f5ed-0302-4383-a92c-6a181ba60bb2.json": {
+      "size": 1015,
+      "modified": "2025-12-27T15:33:59.262660",
+      "accessed": "2026-01-28T14:35:59.710890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_289fdb78-fe8a-4489-adbc-b5d96c5a2365.json": {
+      "size": 1026,
+      "modified": "2025-12-27T16:19:27.244755",
+      "accessed": "2026-01-28T14:35:59.711890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3356a9b2-ad57-4bdb-aead-a25a17ea7c9a.json": {
+      "size": 788,
+      "modified": "2025-12-27T14:55:31.342222",
+      "accessed": "2026-01-28T14:35:59.711890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_346b864d-fe2e-4cf7-97c2-e0e98bd74b56.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:26:11.016807",
+      "accessed": "2026-01-28T14:35:59.711890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_388e6cab-b7c6-4538-bc15-882929f5588a.json": {
+      "size": 574,
+      "modified": "2025-12-27T15:29:02.041407",
+      "accessed": "2026-01-28T14:35:59.712891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_39266e62-653a-406a-b399-5400b1f6310a.json": {
+      "size": 574,
+      "modified": "2025-12-27T14:57:44.267612",
+      "accessed": "2026-01-28T14:35:59.712891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3a2c0ae5-71a3-4e9e-ba6c-a62af73f8b5b.json": {
+      "size": 583,
+      "modified": "2025-12-27T16:01:59.154626",
+      "accessed": "2026-01-28T14:35:59.712891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3ade008f-a8a7-450e-b2ae-0e6085427971.json": {
+      "size": 1000,
+      "modified": "2025-12-27T16:16:06.678787",
+      "accessed": "2026-01-28T14:35:59.713891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3b07380e-33fe-4d16-8b0d-0a5c5562b6ce.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:09:04.977875",
+      "accessed": "2026-01-28T14:35:59.713891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3b6c079f-c43e-4acd-b85d-c9ac4fb5333c.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:34:32.208608",
+      "accessed": "2026-01-28T14:35:59.713891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3ec3b3ba-25fe-4dd7-a24e-0b6bc767d1cd.json": {
+      "size": 860,
+      "modified": "2025-12-27T15:15:43.731564",
+      "accessed": "2026-01-28T14:35:59.714891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3f27b56a-a484-4ee6-93bb-0c70d1d4b5f7.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:17:31.423885",
+      "accessed": "2026-01-28T14:35:59.714891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_3fb72be4-f73d-4728-a627-5809ce79251b.json": {
+      "size": 574,
+      "modified": "2025-12-27T19:13:46.892234",
+      "accessed": "2026-01-28T14:35:59.714891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_40d13fe9-c993-477b-9f9d-e3f70e9b1d1a.json": {
+      "size": 970,
+      "modified": "2025-12-27T15:23:20.488981",
+      "accessed": "2026-01-28T14:35:59.714891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_47f552ca-951a-4c17-8f55-1427618546ed.json": {
+      "size": 845,
+      "modified": "2025-12-27T15:52:49.824854",
+      "accessed": "2026-01-28T14:35:59.715891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_5d949ccb-bf73-46de-8ce6-5f203699f365.json": {
+      "size": 1000,
+      "modified": "2025-12-27T15:00:23.274654",
+      "accessed": "2026-01-28T14:35:59.716892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_5e5c7b24-5a11-4ed0-8e4d-3afdfc9a466e.json": {
+      "size": 1276,
+      "modified": "2025-12-27T16:12:33.712990",
+      "accessed": "2026-01-28T14:35:59.716892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_5f42d381-4e73-4343-9534-fc69db795cd7.json": {
+      "size": 1124,
+      "modified": "2025-12-27T19:04:33.584724",
+      "accessed": "2026-01-28T14:35:59.717891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_63c88f7b-685a-4f11-b109-15b4f5657ec2.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:07:54.093970",
+      "accessed": "2026-01-28T14:35:59.717891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_658172ab-7506-4c28-ad59-dcb81e054221.json": {
+      "size": 919,
+      "modified": "2025-12-27T16:48:22.915887",
+      "accessed": "2026-01-28T14:35:59.718891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_66623f1d-06a8-402a-8c10-184b00aa5d33.json": {
+      "size": 772,
+      "modified": "2025-12-26T14:04:34.597839",
+      "accessed": "2026-01-28T14:35:59.719890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_6bfe9ebb-1973-45ad-84db-411e5ad139ce.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:23:36.715164",
+      "accessed": "2026-01-28T14:35:59.719890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_6cd300ee-5353-422a-9eb4-c52d5f642335.json": {
+      "size": 800,
+      "modified": "2025-12-27T16:00:04.023263",
+      "accessed": "2026-01-28T14:35:59.720890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_6d66088b-6c52-4d18-a4f8-c4a81efd627b.json": {
+      "size": 700,
+      "modified": "2025-12-27T16:25:38.397925",
+      "accessed": "2026-01-28T14:35:59.720890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_707de2d3-ec07-41d9-8ff8-72fc89ec8517.json": {
+      "size": 574,
+      "modified": "2025-12-27T15:26:24.239183",
+      "accessed": "2026-01-28T14:35:59.721891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_737bedd9-4f09-49dc-9340-a29793ac754d.json": {
+      "size": 692,
+      "modified": "2025-12-27T16:09:46.287498",
+      "accessed": "2026-01-28T14:35:59.722890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_747cae23-eb54-4130-a2d3-6d7f8c3341a8.json": {
+      "size": 574,
+      "modified": "2025-12-30T14:19:00.992299",
+      "accessed": "2026-01-28T14:35:59.722890"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_7611a06b-6b9c-42f4-afbd-5d79f5093fdf.json": {
+      "size": 1015,
+      "modified": "2025-12-27T15:44:30.794211",
+      "accessed": "2026-01-28T14:35:59.723891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_7960ad65-d127-402f-8bb2-5683fdb19032.json": {
+      "size": 791,
+      "modified": "2025-12-27T17:00:56.342407",
+      "accessed": "2026-01-28T14:35:59.724891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_8196d760-001b-48d2-9b26-f57dde2efe29.json": {
+      "size": 738,
+      "modified": "2025-12-27T15:20:19.907766",
+      "accessed": "2026-01-28T14:35:59.724891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_875d91e9-9488-431f-8ed2-6992f6ab34fe.json": {
+      "size": 1085,
+      "modified": "2025-12-27T17:03:52.872068",
+      "accessed": "2026-01-28T14:35:59.725891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_88ada1a2-65a9-4a43-bb0a-356ec1a0aeae.json": {
+      "size": 850,
+      "modified": "2025-12-27T15:27:13.111096",
+      "accessed": "2026-01-28T14:35:59.726891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_88b25c9a-b4cb-46c7-8224-6554b9507e08.json": {
+      "size": 1012,
+      "modified": "2025-12-27T16:26:44.234564",
+      "accessed": "2026-01-28T14:35:59.727891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_91ceabf5-fb76-48ad-8e5a-8326967ca40d.json": {
+      "size": 883,
+      "modified": "2025-12-27T15:08:22.406406",
+      "accessed": "2026-01-28T14:35:59.727891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_99ac895e-b327-4461-ab5f-4604ad9c4f8d.json": {
+      "size": 574,
+      "modified": "2025-12-30T11:11:47.585838",
+      "accessed": "2026-01-28T14:35:59.728891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_9a75047a-afee-4577-9098-ca8b2b9f4d32.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:14:36.310513",
+      "accessed": "2026-01-28T14:35:59.728891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_9c6f1745-33a1-4dc0-b71f-97b784099373.json": {
+      "size": 1079,
+      "modified": "2025-12-27T14:56:31.802600",
+      "accessed": "2026-01-28T14:35:59.729891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_a1b4fd2c-4b4f-4071-8693-405b565b17f3.json": {
+      "size": 574,
+      "modified": "2025-12-30T11:12:20.201661",
+      "accessed": "2026-01-28T14:35:59.729891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_a478d5c7-834c-46f5-b303-d90df92a11a3.json": {
+      "size": 574,
+      "modified": "2025-12-27T15:52:06.115044",
+      "accessed": "2026-01-28T14:35:59.729891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_a7c30594-4ad4-416a-89a2-914af9d1b5e1.json": {
+      "size": 574,
+      "modified": "2025-12-26T13:57:01.230721",
+      "accessed": "2026-01-28T14:35:59.730891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_a865d3ba-59db-4a65-8d74-c6b05065fb42.json": {
+      "size": 922,
+      "modified": "2025-12-27T16:03:23.862482",
+      "accessed": "2026-01-28T14:35:59.730891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_a991051a-4487-493e-8d0d-6c8f9d734b3c.json": {
+      "size": 699,
+      "modified": "2025-12-27T16:05:53.900794",
+      "accessed": "2026-01-28T14:35:59.731891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_ad81bb10-858c-418b-9b20-021f7f8b0395.json": {
+      "size": 998,
+      "modified": "2025-12-27T16:33:19.173012",
+      "accessed": "2026-01-28T14:35:59.731891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_b0ed07b9-aa6b-4949-9ebf-9dc1216846a6.json": {
+      "size": 1126,
+      "modified": "2025-12-27T15:30:26.369806",
+      "accessed": "2026-01-28T14:35:59.732891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_b10d50f2-cd3c-4cf2-bf1a-8ae4d74089f6.json": {
+      "size": 869,
+      "modified": "2025-12-27T18:07:21.535654",
+      "accessed": "2026-01-28T14:35:59.733891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_b1686c56-39c4-4041-becf-17f231f92862.json": {
+      "size": 556,
+      "modified": "2025-12-27T18:58:50.888102",
+      "accessed": "2026-01-28T14:35:59.733891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_b21a69f0-c566-48fe-96e7-f8df0519e361.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:50:39.835615",
+      "accessed": "2026-01-28T14:35:59.733891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_b3db8809-34fd-4efc-ad0b-bacbd9fda8f2.json": {
+      "size": 1000,
+      "modified": "2025-12-27T15:46:55.385965",
+      "accessed": "2026-01-28T14:35:59.734891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_baf2519b-3ecd-4df6-b8f0-857ff127dac0.json": {
+      "size": 625,
+      "modified": "2025-12-27T15:16:26.080293",
+      "accessed": "2026-01-28T14:35:59.734891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_bcf125a8-f636-4a40-8cb5-406197f56456.json": {
+      "size": 574,
+      "modified": "2025-12-26T13:56:28.640383",
+      "accessed": "2026-01-28T14:35:59.735891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_bcf28bfd-7790-42d0-b56f-606c6f02ab45.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:10:31.674768",
+      "accessed": "2026-01-28T14:35:59.735891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_be8373b0-2f5f-47ea-af41-ccbc357c04e4.json": {
+      "size": 1024,
+      "modified": "2025-12-27T15:57:09.088002",
+      "accessed": "2026-01-28T14:35:59.736891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_c28a7a0c-a9d0-47c8-ac82-817b101ec215.json": {
+      "size": 574,
+      "modified": "2025-12-27T19:01:04.313283",
+      "accessed": "2026-01-28T14:35:59.736891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_c38e5aa9-ee4b-41f1-9935-c8c27c34077e.json": {
+      "size": 574,
+      "modified": "2025-12-27T15:55:17.873548",
+      "accessed": "2026-01-28T14:35:59.736891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_d19534bf-c05c-461a-a24c-bf88f3fdc38d.json": {
+      "size": 616,
+      "modified": "2025-12-27T16:15:32.349046",
+      "accessed": "2026-01-28T14:35:59.736891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_d36bbee0-a076-4a85-91d1-f58c2ae19955.json": {
+      "size": 574,
+      "modified": "2025-12-27T16:21:39.320060",
+      "accessed": "2026-01-28T14:35:59.737891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_d4c4c9b7-d92e-4c78-a4a6-9a2636beb518.json": {
+      "size": 958,
+      "modified": "2025-12-27T15:50:05.424631",
+      "accessed": "2026-01-28T14:35:59.737891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_d5816aa9-c6e6-4dfc-9197-ce54cbe5619a.json": {
+      "size": 1060,
+      "modified": "2025-12-27T17:07:12.197767",
+      "accessed": "2026-01-28T14:35:59.738891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_d599454e-8c6e-49a1-a4f5-68a89ccf1044.json": {
+      "size": 765,
+      "modified": "2025-12-27T15:01:32.631880",
+      "accessed": "2026-01-28T14:35:59.739892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_dc987c5d-2b89-48bb-a036-595bd617477e.json": {
+      "size": 574,
+      "modified": "2025-12-27T18:27:39.385504",
+      "accessed": "2026-01-28T14:35:59.739892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_df5822bc-5141-4c97-8d16-3f50a62381af.json": {
+      "size": 823,
+      "modified": "2025-12-27T15:51:33.506994",
+      "accessed": "2026-01-28T14:35:59.740891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_e044ce57-15b0-4f9a-86b1-d672c1454f9c.json": {
+      "size": 574,
+      "modified": "2025-12-27T14:54:44.976843",
+      "accessed": "2026-01-28T14:35:59.740891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_ebdb5558-0168-4b81-9482-a6b9e269c8c4.json": {
+      "size": 729,
+      "modified": "2025-12-27T16:04:32.037166",
+      "accessed": "2026-01-28T14:35:59.741891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_ec6388ed-9ae9-4bf7-b474-5a4648373b23.json": {
+      "size": 574,
+      "modified": "2025-12-27T17:06:07.787179",
+      "accessed": "2026-01-28T14:35:59.742892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_ee1b1741-3b71-4dd4-a86a-257bf1a7ba83.json": {
+      "size": 877,
+      "modified": "2025-12-27T18:13:55.190739",
+      "accessed": "2026-01-28T14:35:59.742892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_efbda7fa-2694-4fc9-a4ea-337acc00bff0.json": {
+      "size": 820,
+      "modified": "2025-12-27T16:37:36.657279",
+      "accessed": "2026-01-28T14:35:59.743891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_eff73230-0688-4f14-8321-0f9f37868626.json": {
+      "size": 1055,
+      "modified": "2025-12-27T16:36:35.263830",
+      "accessed": "2026-01-28T14:35:59.744891"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_f0f526cf-3b9b-4b16-a889-35347012c3f2.json": {
+      "size": 904,
+      "modified": "2025-12-27T15:36:43.458289",
+      "accessed": "2026-01-28T14:35:59.745892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_f9f94528-11c8-4179-aed1-6c1757d73cd9.json": {
+      "size": 819,
+      "modified": "2025-12-27T16:09:24.691441",
+      "accessed": "2026-01-28T14:35:59.745892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_multi_2d0bcba2.json": {
+      "size": 552,
+      "modified": "2025-12-27T14:05:50.666954",
+      "accessed": "2026-01-28T14:35:59.745892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_multi_641f33f4.json": {
+      "size": 552,
+      "modified": "2025-12-27T14:06:22.747915",
+      "accessed": "2026-01-28T14:35:59.746892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_multi_998af954.json": {
+      "size": 552,
+      "modified": "2025-12-27T14:06:54.833668",
+      "accessed": "2026-01-28T14:35:59.746892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_multi_e2b96a68.json": {
+      "size": 552,
+      "modified": "2025-12-27T14:07:26.952312",
+      "accessed": "2026-01-28T14:35:59.746892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ORION_SERVICE\\responses\\response_task_optimization_v2.json": {
+      "size": 558,
+      "modified": "2025-12-27T14:52:02.599465",
+      "accessed": "2026-01-28T14:35:59.746892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\status.json": {
+      "size": 225,
+      "modified": "2025-12-30T14:14:48.973963",
+      "accessed": "2026-01-28T14:35:59.770893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\logs\\zara_service.log": {
+      "size": 14020,
+      "modified": "2025-12-30T13:53:54.313255",
+      "accessed": "2026-01-31T10:34:39.860484"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_02758376-2869-42fd-8aaa-9b7d63b3307f.json": {
+      "size": 516,
+      "modified": "2025-12-27T12:46:42.758690",
+      "accessed": "2026-01-28T14:35:59.750892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_039e8725-359b-41aa-8c2f-ecbb7cb6d9fc.json": {
+      "size": 294,
+      "modified": "2025-12-27T13:05:15.241848",
+      "accessed": "2026-01-28T14:35:59.750892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_0f081f04-3b2e-4127-aba4-08549acc64fd.json": {
+      "size": 593,
+      "modified": "2025-12-27T19:09:08.499952",
+      "accessed": "2026-01-28T14:35:59.750892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_10bd4bb8-6caf-4874-9d12-2091485522e5.json": {
+      "size": 324,
+      "modified": "2025-12-26T19:49:31.200648",
+      "accessed": "2026-01-28T14:35:59.751892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_119369a0-4bdd-49a1-818f-da757046b36f.json": {
+      "size": 593,
+      "modified": "2025-12-30T10:51:20.377938",
+      "accessed": "2026-01-28T14:35:59.751892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_12a0a8ad-637c-4495-8269-0766d4e15f29.json": {
+      "size": 587,
+      "modified": "2025-12-26T20:07:31.685982",
+      "accessed": "2026-01-28T14:35:59.751892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_134dd8b5-e3d9-498e-b21a-c96bd38a8cbb.json": {
+      "size": 444,
+      "modified": "2025-12-27T13:11:45.953543",
+      "accessed": "2026-01-28T14:35:59.751892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_13a403d4-4809-442e-9a36-8ca9df41a09d.json": {
+      "size": 511,
+      "modified": "2025-12-26T19:57:18.742215",
+      "accessed": "2026-01-28T14:35:59.751892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_1a95e274-ec24-4db8-8eb6-78f5adf4d810.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:09:09.789709",
+      "accessed": "2026-01-28T14:35:59.752892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_25458fe7-ef78-471a-bfda-d16d364a2bf3.json": {
+      "size": 324,
+      "modified": "2025-12-26T19:51:40.526426",
+      "accessed": "2026-01-28T14:35:59.752892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_25d26bf9-e2b4-407e-bf52-6b2e3152412e.json": {
+      "size": 593,
+      "modified": "2025-12-30T10:52:25.409795",
+      "accessed": "2026-01-28T14:35:59.752892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_2833ca5a-4895-4ea6-9e33-b8c32a6c8cf2.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:05:50.666442",
+      "accessed": "2026-01-28T14:35:59.752892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_2cd91d8f-55b8-4b73-ae05-e75214113bf6.json": {
+      "size": 593,
+      "modified": "2025-12-27T14:30:20.369674",
+      "accessed": "2026-01-28T14:35:59.753892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_2f2e3e50-657e-4ede-b8d4-29b225cb1947.json": {
+      "size": 650,
+      "modified": "2025-12-26T20:29:32.663627",
+      "accessed": "2026-01-28T14:35:59.753892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_2fd69a1f-1afd-41fe-a221-a980b06bf55b.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:06:22.778815",
+      "accessed": "2026-01-28T14:35:59.753892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_34cd1a07-a4e5-4de0-864b-c09520cc2420.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:06:54.868002",
+      "accessed": "2026-01-28T14:35:59.754892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_36145813-d21b-4181-80c4-696f180e7bbb.json": {
+      "size": 327,
+      "modified": "2025-12-26T21:01:00.269261",
+      "accessed": "2026-01-28T14:35:59.754892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_3c153f68-2187-4865-9e5b-4102bec33fab.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:53:05.655172",
+      "accessed": "2026-01-28T14:35:59.754892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_4370606a-4ae2-4bbb-84bc-a79d8c3d0641.json": {
+      "size": 593,
+      "modified": "2025-12-27T19:08:32.333452",
+      "accessed": "2026-01-28T14:35:59.754892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_4587febe-7461-4a8c-b696-be34783f5f4d.json": {
+      "size": 617,
+      "modified": "2025-12-27T14:51:01.915068",
+      "accessed": "2026-01-28T14:35:59.754892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_526b06dc-9416-4c41-bfde-18fe3e59bec4.json": {
+      "size": 324,
+      "modified": "2025-12-26T19:56:34.302068",
+      "accessed": "2026-01-28T14:35:59.755892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_602f51cc-47c5-4685-b2c2-b20452bf4c69.json": {
+      "size": 324,
+      "modified": "2025-12-27T13:09:48.335015",
+      "accessed": "2026-01-28T14:35:59.755892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_606670d0-3322-4383-958f-cd22a32e3940.json": {
+      "size": 639,
+      "modified": "2025-12-27T13:15:47.019616",
+      "accessed": "2026-01-28T14:35:59.755892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_6399247b-34c5-401d-80c6-18a98e12c826.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:06:30.061010",
+      "accessed": "2026-01-28T14:35:59.755892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_64667032-59ac-4550-bddd-e0929a87e6c7.json": {
+      "size": 314,
+      "modified": "2025-12-26T20:01:08.777556",
+      "accessed": "2026-01-28T14:35:59.756892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_6a9df985-e443-4798-83cf-af1e0a7b0edd.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:07:26.936764",
+      "accessed": "2026-01-28T14:35:59.756892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_6d209af6-83ec-4e23-84bd-5451454d7ca4.json": {
+      "size": 324,
+      "modified": "2025-12-30T11:28:21.509310",
+      "accessed": "2026-01-28T14:35:59.756892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_6eba9b68-8949-4057-93c0-19358fcdb645.json": {
+      "size": 324,
+      "modified": "2025-12-26T19:45:39.146004",
+      "accessed": "2026-01-28T14:35:59.756892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_6f8895a3-09bb-4654-82a5-8a8ac5915d4a.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:11:26.896292",
+      "accessed": "2026-01-28T14:35:59.757892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_7698351f-c09c-48a4-af65-fa6ab12d7a0a.json": {
+      "size": 319,
+      "modified": "2025-12-26T21:00:06.183895",
+      "accessed": "2026-01-28T14:35:59.757892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_76dad0fb-e4bc-4f38-9521-2c8f473ad6ee.json": {
+      "size": 593,
+      "modified": "2025-12-27T14:28:26.753912",
+      "accessed": "2026-01-28T14:35:59.757892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_7975df27-71c5-4705-a151-a829847878e3.json": {
+      "size": 350,
+      "modified": "2025-12-27T12:53:34.601798",
+      "accessed": "2026-01-28T14:35:59.757892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_7a22c6da-464e-4ef9-b433-ca8b3b00bb3a.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:19:22.142415",
+      "accessed": "2026-01-28T14:35:59.758892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_85ff9745-6e32-4fde-a9c7-a8c3e8d12648.json": {
+      "size": 475,
+      "modified": "2025-12-26T19:47:21.111868",
+      "accessed": "2026-01-28T14:35:59.758892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_8c82d502-2552-4121-8061-eb37cacea859.json": {
+      "size": 257,
+      "modified": "2025-12-26T20:15:35.229539",
+      "accessed": "2026-01-28T14:35:59.758892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_90752b0b-0d7f-4c07-b163-0d671f980293.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:03:23.237619",
+      "accessed": "2026-01-28T14:35:59.758892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_930e3d91-e4b7-4699-b4bc-a1c511bfc43f.json": {
+      "size": 324,
+      "modified": "2025-12-27T13:04:11.819005",
+      "accessed": "2026-01-28T14:35:59.759892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_93def8d6-7d8a-4062-ae82-f5caf33a489c.json": {
+      "size": 383,
+      "modified": "2025-12-26T20:12:48.093775",
+      "accessed": "2026-01-28T14:35:59.759892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_95fb8f89-49b5-4b0e-a474-8dfd5569bc6c.json": {
+      "size": 383,
+      "modified": "2025-12-27T12:38:10.017187",
+      "accessed": "2026-01-28T14:35:59.759892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_9eb48982-a41c-43dd-8d89-9858bcd4b767.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:07:59.008244",
+      "accessed": "2026-01-28T14:35:59.759892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_a314f3aa-5e8b-4713-9d2c-e6befe1d5541.json": {
+      "size": 469,
+      "modified": "2025-12-27T13:12:56.927501",
+      "accessed": "2026-01-28T14:35:59.759892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_a37c0cba-8aee-47b5-85b6-06f3a0e160fc.json": {
+      "size": 311,
+      "modified": "2025-12-26T20:04:58.717542",
+      "accessed": "2026-01-28T14:35:59.760892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_a4ee9e05-8f67-48ff-bba3-9528169741c0.json": {
+      "size": 372,
+      "modified": "2025-12-26T19:46:24.951659",
+      "accessed": "2026-01-28T14:35:59.760892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_a85e3b61-fd29-4bd9-b310-15572720b357.json": {
+      "size": 348,
+      "modified": "2025-12-26T20:10:32.350732",
+      "accessed": "2026-01-28T14:35:59.760892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_ac313acd-998a-4fb7-8266-52f2128b65f4.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:18:16.930494",
+      "accessed": "2026-01-28T14:35:59.760892"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_aebdc949-f7e5-407d-b1fd-524546b1380a.json": {
+      "size": 257,
+      "modified": "2025-12-26T19:53:25.954186",
+      "accessed": "2026-01-28T14:35:59.761893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_af01cb1f-9232-4b1b-aed9-d6fe416b94ce.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:17:44.347051",
+      "accessed": "2026-01-28T14:35:59.761893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_b2e2625d-2773-4b97-9234-102372e4127a.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:12:05.833640",
+      "accessed": "2026-01-28T14:35:59.761893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_b6adeff4-0a6e-46bd-9b2a-775e6dbe5de5.json": {
+      "size": 324,
+      "modified": "2025-12-26T20:30:55.044048",
+      "accessed": "2026-01-28T14:35:59.762895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_b84e95f3-36da-4283-8506-941ca2ae800c.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:09:39.183487",
+      "accessed": "2026-01-28T14:35:59.762895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_bc9f33e3-bda9-461a-999e-00ee2d1c12dd.json": {
+      "size": 286,
+      "modified": "2025-12-26T19:48:24.783917",
+      "accessed": "2026-01-28T14:35:59.762895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_be78a30b-9066-4452-910e-727c8d3a15e4.json": {
+      "size": 704,
+      "modified": "2025-12-26T20:56:09.413651",
+      "accessed": "2026-01-28T14:35:59.763895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_c0d21fa6-92b4-4a99-a25d-4aeb04a45365.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:08:31.092225",
+      "accessed": "2026-01-28T14:35:59.763895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_c7d9c4ea-8b17-4f22-9f0a-40b53ebfb4ed.json": {
+      "size": 405,
+      "modified": "2025-12-27T12:55:46.754078",
+      "accessed": "2026-01-28T14:35:59.763895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_c961212d-f384-4346-ae8c-c13a14008086.json": {
+      "size": 382,
+      "modified": "2025-12-27T13:14:21.394400",
+      "accessed": "2026-01-28T14:35:59.763895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_cc3b95d0-9e91-4c38-82ce-6c8944762f99.json": {
+      "size": 593,
+      "modified": "2025-12-30T10:53:51.690789",
+      "accessed": "2026-01-28T14:35:59.764896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_e2da7a9e-4aba-4060-984e-3149d8a00451.json": {
+      "size": 324,
+      "modified": "2025-12-27T14:18:49.513952",
+      "accessed": "2026-01-28T14:35:59.764896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_e6ae6576-18db-4a8b-b51f-224f80f04bcb.json": {
+      "size": 593,
+      "modified": "2025-12-30T10:53:19.101279",
+      "accessed": "2026-01-28T14:35:59.764896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_e776bdc3-c15f-4d81-8e3e-2dbdb01b5055.json": {
+      "size": 296,
+      "modified": "2025-12-26T19:55:45.867467",
+      "accessed": "2026-01-28T14:35:59.764896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_e948c310-7104-498e-92d3-df044395680c.json": {
+      "size": 551,
+      "modified": "2025-12-27T13:10:40.613871",
+      "accessed": "2026-01-28T14:35:59.765895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_eba7804a-0b88-467f-bab5-4bf846247c3e.json": {
+      "size": 263,
+      "modified": "2025-12-27T13:06:26.962655",
+      "accessed": "2026-01-28T14:35:59.765895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_fbe8f74b-d3bf-4827-804a-11989ff0a087.json": {
+      "size": 328,
+      "modified": "2025-12-26T20:00:15.728639",
+      "accessed": "2026-01-28T14:35:59.765895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_fc17e1f8-d4c2-4052-b065-ed414f5f117f.json": {
+      "size": 324,
+      "modified": "2025-12-26T19:58:31.133588",
+      "accessed": "2026-01-28T14:35:59.765895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_multi_3301f2b1.json": {
+      "size": 571,
+      "modified": "2025-12-26T16:37:00.926263",
+      "accessed": "2026-01-28T14:35:59.766895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_multi_9487428e.json": {
+      "size": 571,
+      "modified": "2025-12-26T16:37:33.020781",
+      "accessed": "2026-01-28T14:35:59.766895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_multi_d7083f35.json": {
+      "size": 571,
+      "modified": "2025-12-26T16:38:05.151242",
+      "accessed": "2026-01-28T14:35:59.766895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_test_76102cfa.json": {
+      "size": 486,
+      "modified": "2025-12-20T14:18:21.469534",
+      "accessed": "2026-01-28T14:35:59.766895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_test_fb65b67b.json": {
+      "size": 486,
+      "modified": "2025-12-20T14:33:58.239421",
+      "accessed": "2026-01-28T14:35:59.767896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_test_fcc69705.json": {
+      "size": 486,
+      "modified": "2025-12-20T14:26:53.152295",
+      "accessed": "2026-01-28T14:35:59.767896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_32631fc1.json": {
+      "size": 493,
+      "modified": "2025-12-20T14:56:14.929219",
+      "accessed": "2026-01-28T14:35:59.767896"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_441ab95f.json": {
+      "size": 759,
+      "modified": "2025-12-20T15:18:35.572451",
+      "accessed": "2026-01-28T14:35:59.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_6b3f50b0.json": {
+      "size": 573,
+      "modified": "2025-12-21T01:30:01.259211",
+      "accessed": "2026-01-28T14:35:59.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_7d78c3b2.json": {
+      "size": 678,
+      "modified": "2025-12-20T14:56:42.478828",
+      "accessed": "2026-01-28T14:35:59.768895"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_81c97077.json": {
+      "size": 759,
+      "modified": "2025-12-20T15:11:47.553890",
+      "accessed": "2026-01-28T14:35:59.769894"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_8c571ac9.json": {
+      "size": 493,
+      "modified": "2025-12-20T14:41:02.706512",
+      "accessed": "2026-01-28T14:35:59.769894"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_97d40e52.json": {
+      "size": 678,
+      "modified": "2025-12-20T14:54:58.697323",
+      "accessed": "2026-01-28T14:35:59.769894"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_9da2ddd5.json": {
+      "size": 759,
+      "modified": "2025-12-20T15:02:44.592821",
+      "accessed": "2026-01-28T14:35:59.770893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\FEDERATION_NODES\\ZARA_SERVICE\\responses\\response_unified_e002c7ad.json": {
+      "size": 493,
+      "modified": "2025-12-20T14:40:33.586484",
+      "accessed": "2026-01-28T14:35:59.770893"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ICONS\\nexus_dashboard.png": {
+      "size": 615051,
+      "modified": "2026-01-26T08:48:09.690769",
+      "accessed": "2026-01-28T15:28:13.184304"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ICONS\\nexus_encryption.png": {
+      "size": 781665,
+      "modified": "2026-01-26T08:47:52.911955",
+      "accessed": "2026-01-28T15:28:13.201449"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\ICONS\\nexus_web.png": {
+      "size": 679741,
+      "modified": "2026-01-26T08:48:23.433766",
+      "accessed": "2026-01-29T13:19:42.403677"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY\\aethereia_core.swarm": {
+      "size": 3455,
+      "modified": "2026-01-26T19:39:49.870161",
+      "accessed": "2026-01-28T15:28:13.886109"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY\\nexus_sovereign_core.swarm": {
+      "size": 7766,
+      "modified": "2026-01-30T18:35:52.841342",
+      "accessed": "2026-01-30T18:35:52.841342"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_Autonomous_Memory.json": {
+      "size": 4433,
+      "modified": "2026-01-05T10:00:55.545319",
+      "accessed": "2026-01-28T15:28:13.910963"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\nexus_sovereign.swarm": {
+      "size": 10430,
+      "modified": "2026-01-26T17:18:08.055937",
+      "accessed": "2026-01-30T10:42:30.174569"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY\\consolidated_memory.compressed": {
+      "size": 1780,
+      "modified": "2026-01-06T07:40:48.119550",
+      "accessed": "2026-01-28T15:28:13.921431"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY\\memory_index.json": {
+      "size": 194,
+      "modified": "2026-01-06T07:40:48.119550",
+      "accessed": "2026-01-28T15:28:13.928129"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY\\memory_metadata.json": {
+      "size": 230,
+      "modified": "2026-01-06T07:40:48.121011",
+      "accessed": "2026-01-30T08:49:35.994519"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY1\\consolidated_memory.compressed": {
+      "size": 1780,
+      "modified": "2026-01-06T07:40:48.119550",
+      "accessed": "2026-01-28T15:28:13.939935"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY1\\memory_index.json": {
+      "size": 194,
+      "modified": "2026-01-06T07:40:48.119550",
+      "accessed": "2026-01-28T15:28:13.940969"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\MEMORY_ARCHIVE\\NEXUS_REPOSITORY1\\memory_metadata.json": {
+      "size": 230,
+      "modified": "2026-01-06T07:40:48.121011",
+      "accessed": "2026-01-28T15:28:13.942976"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption.key": {
+      "size": 44,
+      "modified": "2025-12-13T07:21:13.735853",
+      "accessed": "2026-01-28T15:30:12.741757"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption.zip": {
+      "size": 2308,
+      "modified": "2025-12-23T00:20:37.125941",
+      "accessed": "2026-01-29T13:19:48.598845"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\master.key": {
+      "size": 44,
+      "modified": "2025-12-13T07:21:13.735853",
+      "accessed": "2026-01-28T15:30:12.758991"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\NEXUS_SOVEREIGN_KEY.key": {
+      "size": 44,
+      "modified": "2026-01-22T22:22:45.287217",
+      "accessed": "2026-01-30T15:42:22.334806"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\rotation_schedule.json": {
+      "size": 127,
+      "modified": "2025-12-13T07:21:13.826225",
+      "accessed": "2026-01-28T15:30:12.760985"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\secrets.enc": {
+      "size": 2149,
+      "modified": "2025-12-13T07:21:13.808722",
+      "accessed": "2026-01-28T15:30:12.763000"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_080432.json": {
+      "size": 437,
+      "modified": "2025-12-13T08:04:32.547159",
+      "accessed": "2026-01-28T15:30:12.575429"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082402.json": {
+      "size": 437,
+      "modified": "2025-12-13T08:24:02.136882",
+      "accessed": "2026-01-28T15:30:12.588068"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082404.json": {
+      "size": 417,
+      "modified": "2025-12-13T08:24:04.458016",
+      "accessed": "2026-01-28T15:30:12.603083"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082552.json": {
+      "size": 437,
+      "modified": "2025-12-13T08:25:52.234248",
+      "accessed": "2026-01-28T15:30:12.617195"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082553.json": {
+      "size": 417,
+      "modified": "2025-12-13T08:25:53.536261",
+      "accessed": "2026-01-28T15:30:12.630125"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082606.json": {
+      "size": 437,
+      "modified": "2025-12-13T08:26:06.355185",
+      "accessed": "2026-01-28T15:30:12.642077"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082607.json": {
+      "size": 417,
+      "modified": "2025-12-13T08:26:07.650852",
+      "accessed": "2026-01-28T15:30:12.656446"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082621.json": {
+      "size": 437,
+      "modified": "2025-12-13T08:26:21.623358",
+      "accessed": "2026-01-28T15:30:12.670445"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encrypted_keys\\master_key_20251213_082622.json": {
+      "size": 417,
+      "modified": "2025-12-13T08:26:22.788190",
+      "accessed": "2026-01-28T15:30:12.685442"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption\\encryption.key": {
+      "size": 44,
+      "modified": "2025-12-13T07:21:12",
+      "accessed": "2026-01-28T15:30:12.698816"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption\\master.key": {
+      "size": 44,
+      "modified": "2025-12-13T07:21:12",
+      "accessed": "2026-01-28T15:30:12.708767"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption\\message_encryption_log.json": {
+      "size": 2078,
+      "modified": "2025-12-13T08:26:22",
+      "accessed": "2026-01-29T22:51:25.199816"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption\\rotation_schedule.json": {
+      "size": 127,
+      "modified": "2025-12-13T07:21:12",
+      "accessed": "2026-01-28T15:30:12.727761"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\SECRETS_VAULT\\encryption\\secrets.enc": {
+      "size": 2149,
+      "modified": "2025-12-13T07:21:12",
+      "accessed": "2026-01-28T15:30:12.740764"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\CREATE_SECURE_TRANSFER_PACKAGE.ps1": {
+      "size": 8228,
+      "modified": "2026-01-31T10:51:24.755530",
+      "accessed": "2026-01-31T10:51:26.547705"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\DISABLE_WINDOWS_UPDATE_PERMANENT.ps1": {
+      "size": 9011,
+      "modified": "2026-01-31T10:50:29.763323",
+      "accessed": "2026-01-31T10:58:43.888005"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\ETERNAL_PROTOCOL_GUIDE_WITH_SYNTAX_20251124.md": {
+      "size": 33238,
+      "modified": "2025-12-25T00:16:25.045583",
+      "accessed": "2026-01-31T10:42:26.223805"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\EXFILTRATION_DETECTOR.py": {
+      "size": 14699,
+      "modified": "2026-01-31T10:35:55.101150",
+      "accessed": "2026-01-31T10:36:13.471330"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\Ezra_Shrink.py": {
+      "size": 3199,
+      "modified": "2026-01-28T09:31:30.469375",
+      "accessed": "2026-01-31T10:38:06.738279"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\FILE_ACCESS_MONITOR.py": {
+      "size": 9897,
+      "modified": "2026-01-31T10:48:54.373612",
+      "accessed": "2026-01-31T10:58:57.148263"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\MASTER_SECURITY_LOCKDOWN.ps1": {
+      "size": 5689,
+      "modified": "2026-01-31T10:50:31.490412",
+      "accessed": "2026-01-31T10:58:21.693304"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\secure_write.py": {
+      "size": 2644,
+      "modified": "2026-01-30T16:04:34.081766",
+      "accessed": "2026-01-31T10:38:06.771580"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\TELEMETRY_LOCKDOWN_PERMANENT.ps1": {
+      "size": 11100,
+      "modified": "2026-01-31T10:41:39.014333",
+      "accessed": "2026-01-31T10:58:47.793876"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\__pycache__\\Ezra_Shrink.cpython-313.pyc": {
+      "size": 4547,
+      "modified": "2026-01-29T07:01:16.812296",
+      "accessed": "2026-01-29T07:01:16.812296"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\UTILITIES\\__pycache__\\Ezra_Shrink.cpython-38.pyc": {
+      "size": 2812,
+      "modified": "2026-01-28T09:50:31.741867",
+      "accessed": "2026-01-30T10:42:30.173452"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\__pycache__\\eternal_federation_manifest.cpython-313.pyc": {
+      "size": 12518,
+      "modified": "2026-01-29T12:16:26.917991",
+      "accessed": "2026-01-29T12:16:26.917991"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\__pycache__\\eternal_federation_manifest.cpython-38.pyc": {
+      "size": 8995,
+      "modified": "2026-01-26T17:58:21.510696",
+      "accessed": "2026-01-28T15:30:12.834832"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\__pycache__\\FEDERATION_GATEWAY.cpython-38.pyc": {
+      "size": 18186,
+      "modified": "2026-01-23T17:34:24.082868",
+      "accessed": "2026-01-28T15:30:12.849879"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\__pycache__\\nexus_cipher.cpython-38.pyc": {
+      "size": 4298,
+      "modified": "2026-01-26T08:39:01.996176",
+      "accessed": "2026-01-28T15:30:12.861882"
+    },
+    "H:\\Rabbass_Bridge\\NEXUS_SOVEREIGN_PRIME\\__pycache__\\run_nexus_chat.cpython-38.pyc": {
+      "size": 13045,
+      "modified": "2026-01-27T16:16:52.973582",
+      "accessed": "2026-01-28T15:30:12.872881"
+    },
+    "H:\\COORDINATOR_CHANNEL_GUIDE.md": {
+      "size": 6862,
+      "modified": "2026-01-30T16:12:02.400490",
+      "accessed": "2026-01-31T10:25:07.611691"
+    }
+  }
+}

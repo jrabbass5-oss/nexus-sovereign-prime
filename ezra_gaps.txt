@@ -1,0 +1,24 @@
+﻿  Taught: Python decorators are functions that wrap other functions to...
+  Taught: REST API design follows resource-oriented URLs. Use nouns no...
+  Taught: Error handling differs across languages. Python uses try/exc...
+  Taught: Functional programming treats computation as evaluation of m...
+
+Testing recall on weak areas...
+
+[84ms] "How do Python decorators work?"
+  -> Happy to dig into this. When a system works perfectly, nobody notices.
+
+[5081ms] "What are the SOLID principles?"
+  -> Systems up. Working on a response ù mesh is active.
+
+[164ms] "How does error handling work in Rust vs Python?"
+  -> 40 specialized agents work as one unified entity. Practically speaking, if deploying requires courage, your pipeline needs work Operationally, The biggest performance wins usually come from removing work, not from doing work faster.
+
+[88ms] "What is functional programming?"
+  -> Functional programming treats computation as evaluation of mathematical functions.
+
+[69ms] "How should REST APIs be designed?"
+  -> Happy to dig into this. The database is scanning every row when it should be jumping to the answer.
+
+[109ms] "What is Big O of binary search?"
+  -> Scalability isn't about being big ù it's about being ready to grow without rebuilding.

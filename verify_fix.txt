@@ -1,0 +1,8 @@
+﻿EZRA - SOLID:
+Happy to dig into this. Liskov Substitution ù subclasses must be usable wherever the parent is expected. On the engineering side, sOLID principles: Single Responsibility ù each class does one thing.
+
+NEXUS - honest answer:
+perhaps you are unable to write to my system directories because once you send the file, it only goes to your novel brain and the action is not carried out. Moreover, the human brain does not activate the prefrontal cortex (reasoning) when the hippocampus (memory) already has the answer. The bottom line: It appears that the new issue may be
+
+EZRA - decorators:
+Happy to dig into this. Python decorators are functions that wrap other functions to add behavior. And under the hood, python async is built on coroutines. The takeaway: You can stack decorators and pass arguments to them.

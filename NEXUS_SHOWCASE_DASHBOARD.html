@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NEXUS MISSION CONTROL</title>
+    <style>
+        body {
+            margin: 0;
+            background: #000;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            font-family: 'Consolas', monospace;
+        }
+
+        header {
+            height: 40px;
+            background: #111;
+            border-bottom: 2px solid #00ff9f;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            color: #00ff9f;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        #main-stage {
+            flex: 1;
+            display: flex;
+            height: calc(100vh - 40px);
+        }
+
+        #left-panel {
+            flex: 1;
+            border-right: 2px solid #222;
+            position: relative;
+        }
+
+        #right-panel {
+            width: 450px;
+            background: #0a0a0f;
+            display: flex;
+            flex-direction: column;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .overlay-label {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 5px 10px;
+            border: 1px solid #444;
+            font-size: 10px;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <span>NEXUS SOVEREIGN // MISSION CONTROL</span>
+        <span style="font-size:12px; color:#666;">FEDERATION STATUS: <span style="color:#00ff9f">ONLINE</span></span>
+    </header>
+
+    <div id="main-stage">
+        <!-- VISUALIZER (human demo) -->
+        <div id="left-panel">
+            <div class="overlay-label">NEURO MESH VISUALIZER (REAL-TIME)</div>
+            <iframe src="NEXUS_MESH_VIEWER.html"></iframe>
+        </div>
+
+        <!-- CHAT INTERFACE (interaction) -->
+        <div id="right-panel">
+            <div
+                style="background:#111; padding:5px; color:#888; font-size:10px; text-align:center; border-bottom:1px solid #333;">
+                SECURE UPLINK [PORT 7777]
+            </div>
+            <iframe src="http://127.0.0.1:7777"></iframe>
+        </div>
+    </div>
+
+</body>
+
+</html>

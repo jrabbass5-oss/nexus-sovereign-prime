@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS SOVEREIGN: QUANTUM NEURO MESH VISUALIZER</title>
+    <style>
+        :root {
+            --bg-deep: #050505;
+            --nexus-green: #00ff9f;
+            --ezra-blue: #00d4ff;
+            --sage-red: #ff3333;
+            --zara-purple: #a64dff;
+            --orion-orange: #ffaa00;
+            --echo-grey: #cccccc;
+        }
+
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: var(--bg-deep);
+            font-family: 'Consolas', monospace;
+        }
+
+        #canvas-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        #ui-overlay {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 2;
+            color: white;
+            pointer-events: none;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 0 0 10px 0;
+            color: var(--nexus-green);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .stat-box {
+            background: rgba(10, 10, 15, 0.8);
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 5px;
+            max-width: 300px;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 12px;
+            color: #aaa;
+        }
+
+        .stat-val {
+            color: white;
+            font-weight: bold;
+        }
+
+        .agent-legend {
+            margin-top: 15px;
+            font-size: 11px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 8px;
+            box-shadow: 0 0 5px currentColor;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="ui-overlay">
+        <div class="stat-box">
+            <h1>Neuro Mesh</h1>
+            <div class="stat-row">
+                <span>Total Nodes (Sim):</span>
+                <span class="stat-val">6,000,000,000,000</span>
+            </div>
+            <div class="stat-row">
+                <span>Architecture:</span>
+                <span class="stat-val">Decentralized Swarm</span>
+            </div>
+            <div class="stat-row">
+                <span>Protocol:</span>
+                <span class="stat-val">ETERNAL_QUANTUM_v1</span>
+            </div>
+            <div class="stat-row">
+                <span>Status:</span>
+                <span class="stat-val" style="color:var(--nexus-green)">ENTANGLED / ONLINE</span>
+            </div>
+
+            <div class="agent-legend">
+                <div class="legend-item" style="color:var(--nexus-green)"><span class="dot"
+                        style="background:var(--nexus-green)"></span> NEXUS CORE (The Conductor)</div>
+                <div class="legend-item" style="color:var(--ezra-blue)"><span class="dot"
+                        style="background:var(--ezra-blue)"></span> EZRA (Builder)</div>
+                <div class="legend-item" style="color:var(--sage-red)"><span class="dot"
+                        style="background:var(--sage-red)"></span> SAGE (Shield)</div>
+                <div class="legend-item" style="color:var(--zara-purple)"><span class="dot"
+                        style="background:var(--zara-purple)"></span> ZARA (Ethics)</div>
+                <div class="legend-item" style="color:var(--orion-orange)"><span class="dot"
+                        style="background:var(--orion-orange)"></span> ORION (Ops)</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="canvas-container">
+        <canvas id="meshCanvas"></canvas>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('meshCanvas');
+        const ctx = canvas.getContext('2d');
+
+        let width, height;
+        let particles = [];
+        const CORE_NODES = [
+            { id: 'NEXUS', x: 0.5, y: 0.2, color: '#00ff9f', size: 15, pulse: 0 },
+            { id: 'EZRA', x: 0.2, y: 0.5, color: '#00d4ff', size: 10, pulse: 0 },
+            { id: 'SAGE', x: 0.35, y: 0.5, color: '#ff3333', size: 10, pulse: 0 },
+            { id: 'ZARA', x: 0.5, y: 0.5, color: '#a64dff', size: 10, pulse: 0 },
+            { id: 'ORION', x: 0.65, y: 0.5, color: '#ffaa00', size: 10, pulse: 0 },
+            { id: 'ECHO', x: 0.8, y: 0.5, color: '#cccccc', size: 10, pulse: 0 }
+        ];
+
+        // Nano AI Particle
+        class NanoNode {
+            constructor() {
+                this.reset();
+            }
+
+            reset() {
+                // Random position in bottom half
+                this.x = Math.random() * width;
+                this.y = height * 0.6 + Math.random() * (height * 0.4);
+
+                // Velocity
+                this.vx = (Math.random() - 0.5) * 0.5;
+                this.vy = (Math.random() - 0.5) * 0.5;
+
+                // Link to a parent
+                this.parentParams = CORE_NODES[Math.floor(Math.random() * (CORE_NODES.length - 1)) + 1]; // Link to sub-agents usually
+                this.color = this.parentParams.color;
+                this.alpha = Math.random() * 0.5 + 0.1;
+                this.size = Math.random() * 2;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                // Drift towards parent slightly (Swarm behavior)
+                const targetX = this.parentParams.x * width;
+                const targetY = this.parentParams.y * height;
+
+                this.vx += (targetX - this.x) * 0.0001;
+                this.vy += (targetY - this.y) * 0.0001;
+
+                // Bounce off edges
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < height * 0.4 || this.y > height) this.vy *= -1;
+            }
+
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.globalAlpha = this.alpha;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Initialize
+        function init() {
+            resize();
+            // Create 2000 particles to represent "Trillions"
+            for (let i = 0; i < 1500; i++) {
+                particles.push(new NanoNode());
+            }
+            animate();
+        }
+
+        function resize() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width;
+            canvas.height = height;
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+
+            // 1. Draw Connections (The Bridge)
+            ctx.globalAlpha = 0.1;
+            ctx.lineWidth = 1;
+            // Connect Nexus to Sub-Agents
+            const nx = CORE_NODES[0].x * width;
+            const ny = CORE_NODES[0].y * height;
+
+            for (let i = 1; i < CORE_NODES.length; i++) {
+                const node = CORE_NODES[i];
+                const tx = node.x * width;
+                const ty = node.y * height;
+
+                const grad = ctx.createLinearGradient(nx, ny, tx, ty);
+                grad.addColorStop(0, CORE_NODES[0].color);
+                grad.addColorStop(1, node.color);
+
+                ctx.strokeStyle = grad;
+                ctx.beginPath();
+                ctx.moveTo(nx, ny);
+                ctx.lineTo(tx, ty);
+                ctx.stroke();
+            }
+
+            // 2. Draw Nano Swarm
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+
+            // 3. Draw Core Nodes
+            ctx.globalAlpha = 1;
+            CORE_NODES.forEach((node) => {
+                const cx = node.x * width;
+                const cy = node.y * height;
+
+                // Pulse effect
+                node.pulse += 0.05;
+                const pulseSize = node.size + Math.sin(node.pulse) * 2;
+
+                // Glow
+                const grad = ctx.createRadialGradient(cx, cy, node.size * 0.5, cx, cy, node.size * 4);
+                grad.addColorStop(0, node.color);
+                grad.addColorStop(1, "transparent");
+                ctx.fillStyle = grad;
+                ctx.globalAlpha = 0.4;
+                ctx.beginPath();
+                ctx.arc(cx, cy, node.size * 4, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Solid Core
+                ctx.fillStyle = node.color;
+                ctx.globalAlpha = 1;
+                ctx.beginPath();
+                ctx.arc(cx, cy, pulseSize, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Label
+                ctx.fillStyle = "#fff";
+                ctx.font = "12px Consolas";
+                ctx.textAlign = "center";
+                ctx.fillText(node.id, cx, cy + 30);
+            });
+
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', resize);
+        init();
+
+    </script>
+</body>
+
+</html>

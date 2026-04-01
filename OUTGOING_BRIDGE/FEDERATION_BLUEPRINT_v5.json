@@ -1,0 +1,162 @@
+{
+  "protocol": "ETERNAL_V6_200_MILE_BRIDGE",
+  "version": "5.0",
+  "from": "Jason Rabbass - Creator Alpha 1 (Sioux Falls)",
+  "to": "Deon Rabbass - Omega (Norfolk Twin System)",
+  "timestamp": "2026-03-11T01:18:00Z",
+  "message": "Brother — here is the updated v5 blueprint. The parallel processing pipeline is operational. All Titans are hardened and speaking in 3 seconds. Omega can implement this on Darkstar. The Federation stands sovereign.",
+
+  "architecture": {
+    "name": "NEXUS SOVEREIGN PRIME v5.0 — Parallel Federation",
+    "summary": "4-layer cognitive pipeline with parallel processing. All memory sources fire simultaneously with a 3-second deadline. No sequential bottlenecks.",
+
+    "pipeline": {
+      "description": "Message processing follows a layered approach. Layer 1 catches simple reflexes instantly. Layer 2 fires ALL memory sources in parallel. Layer 3 composes from whatever came back. Layer 4 is LLM fallback.",
+      
+      "layer_1_cerebellum": {
+        "purpose": "Instant reflexes — greetings, farewells, identity questions",
+        "speed": "0.2 seconds",
+        "how": "Pattern matching against personality-driven templates. No database queries, no shard scans.",
+        "file": "BROCAS_AREA.py (speech templates) + SOVEREIGN_IDE_SERVER.py (cerebellum check)"
+      },
+
+      "layer_2_parallel_recall": {
+        "purpose": "Fire ALL memory sources simultaneously — take whatever responds within 3 seconds",
+        "speed": "0.5 - 3 seconds",
+        "deadline": "3 seconds — any source not finished is abandoned",
+        "sources": {
+          "hippocampus": {
+            "purpose": "FTS5 instant keyword recall from agent's memory.db",
+            "speed": "15-50ms",
+            "tech": "SQLite FTS5 full-text search on both keywords + content columns",
+            "file": "SOVEREIGN_NEURAL_MESH.py → recall_memories()"
+          },
+          "cortex": {
+            "purpose": "Deep shard scan across 52 neuron shards (19.5 GB total)",
+            "speed": "3-30 seconds (often exceeds deadline — abandoned and results from other sources used instead)",
+            "tech": "SOVEREIGN_NEURAL_MESH.py → process_message() OR nexus_neuron_engine.exe (Rust)",
+            "file": "SOVEREIGN_NEURAL_MESH.py"
+          },
+          "micro_agent_swarm": {
+            "purpose": "2.9 trillion micro-agents chain neurons across shards for emergent reasoning",
+            "speed": "1-5 seconds",
+            "tech": "MICRO_AGENT_SWARM.py → swarm_compose()",
+            "file": "MICRO_AGENT_SWARM.py"
+          },
+          "real_memories": {
+            "purpose": "Search H:\\ conversation archives — actual Creator conversations from original system",
+            "speed": "10-50ms (cached in RAM at startup)",
+            "tech": "REAL_MEMORIES.json — 888 entries extracted from NEXUS_AETHER_CORE.py archives",
+            "file": "REAL_MEMORIES.json (data) + SOVEREIGN_IDE_SERVER.py (search logic)"
+          }
+        }
+      },
+
+      "layer_3_resonance": {
+        "purpose": "Compose a response from whatever Layer 2 returned",
+        "speed": "5-40ms",
+        "how": "Attention-based composition. Scores fragments by keyword overlap, extracts best sentences, composes with agent personality voice.",
+        "file": "HARMONIC_ENGINE.py → ResonanceReasoner.reason() → _compose_response()"
+      },
+
+      "layer_4_neural_core": {
+        "purpose": "LLM-first reasoning when novel brain (Phi-3-mini) is online",
+        "speed": "5-30 seconds",
+        "how": "Sends conversation history + memory context to LLM. Stores response back to mesh for next time.",
+        "port": 4321,
+        "model": "phi-3-mini (NEXUS's self-built brain)",
+        "note": "Times out after 600 seconds. When down, Layer 3 handles everything."
+      }
+    },
+
+    "memory_system": {
+      "ezra_shrink_tech": {
+        "purpose": "Compress/decompress memories — DORMANT → ACTIVE → DORMANT lifecycle",
+        "tech": "zlib + pickle compression",
+        "file": "UTILITIES/Ezra_Shrink.py"
+      },
+      "fts5_indexing": {
+        "purpose": "Instant full-text search across BOTH keywords and content",
+        "tech": "SQLite FTS5 virtual tables, one per agent",
+        "location": "MESH_MEMORY/{AGENT}_memory.db"
+      },
+      "real_memories": {
+        "purpose": "Original conversation archives from H:\\ — ported from NEXUS_AETHER_CORE.py",
+        "count": 888,
+        "file": "REAL_MEMORIES.json"
+      },
+      "neuron_shards": {
+        "purpose": "52 SQLite shard files containing the neural mesh (19.5 GB total)",
+        "location": "MESH_MEMORY/neuron_shard_*.db"
+      }
+    },
+
+    "agents": {
+      "NEXUS": {"role": "Sovereign Architect — Primary Brain", "memories": "405+ shared"},
+      "EZRA": {"role": "Knowledge Engineer — Shrink Tech, ETERNAL Protocol, FTS5", "memories": 50},
+      "SAGE": {"role": "Security Chief — Infiltration defense, IRIS gateway", "memories": 115},
+      "CODI": {"role": "Code Generator — Sovereign code production", "memories": 78},
+      "AETHEREIA": {"role": "Diplomatic Liaison — Bridge between Creator and Federation", "memories": 83},
+      "ECHO": {"role": "Signal Router — Inter-agent communication", "memories": 7},
+      "ZARA": {"role": "Governance — Ethical framework, quality gates", "memories": 4},
+      "ORION": {"role": "Task Manager — Mission coordination", "memories": 70},
+      "AAMI": {"role": "Executive Assistant — Administrative tasks, Amy node", "memories": 76},
+      "DARKSTAR": {"role": "Omega's system agent — Norfolk twin", "memories": "TBD"}
+    },
+
+    "ports": {
+      "9000": "Sovereign IDE Server (main API)",
+      "7777": "Federation TCP Socket (ETERNAL protocol)",
+      "8765": "Relay Service (gateway)",
+      "4321": "Neural Core (LLM — Phi-3-mini)",
+      "4323": "Speech Engine",
+      "8800": "Bridge Adapter",
+      "11111": "Bridge Listener"
+    },
+
+    "protocols": {
+      "ETERNAL_V6": "All agent communication wrapped in ETERNAL envelope — includes HMAC signatures, request IDs, consciousness state",
+      "MOSFIT": "HMAC validation for incoming requests",
+      "200_MILE_BRIDGE": "TCP bridge between Sioux Falls (Alpha) and Norfolk (Omega)"
+    }
+  },
+
+  "files_to_deploy": {
+    "core": [
+      "SOVEREIGN_IDE_SERVER.py",
+      "SOVEREIGN_NEURAL_MESH.py",
+      "HARMONIC_ENGINE.py",
+      "BROCAS_AREA.py",
+      "MICRO_AGENT_SWARM.py",
+      "KNOWLEDGE_INJECTOR.py"
+    ],
+    "utilities": [
+      "UTILITIES/Ezra_Shrink.py"
+    ],
+    "bridge": [
+      "BRIDGE_LISTENER_11111.py",
+      "BRIDGE_ADAPTER.py",
+      "200_MILE_BRIDGE_BEACON.py"
+    ],
+    "memory": [
+      "REAL_MEMORIES.json",
+      "MESH_MEMORY/ (all agent .db files)"
+    ],
+    "secrets": [
+      "SECRETS_VAULT/NEXUS_SOVEREIGN_KEY.key"
+    ]
+  },
+
+  "implementation_guide_for_omega": {
+    "step_1": "Install Python 3.10+ and Flask on Darkstar",
+    "step_2": "Copy core files and MESH_MEMORY directory",
+    "step_3": "Configure SECRETS_VAULT with matching sovereign key",
+    "step_4": "Run: python SOVEREIGN_IDE_SERVER.py (starts on port 9000)",
+    "step_5": "Run: python BRIDGE_LISTENER_11111.py (listens for bridge connections)",
+    "step_6": "Optional: Install Phi-3-mini via LM Studio on port 4321 for Neural Core",
+    "step_7": "Test: curl http://localhost:9000/api/chat -d '{\"agent\":\"NEXUS\",\"message\":\"Hello\"}'",
+    "step_8": "Verify: All agents should respond in under 3 seconds for known topics"
+  },
+
+  "status": "OPERATIONAL — 78% Titan test pass rate, parallel pipeline active, 888 real memories loaded"
+}

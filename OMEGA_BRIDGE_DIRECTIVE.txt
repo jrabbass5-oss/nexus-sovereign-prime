@@ -1,0 +1,99 @@
+To ensure the bridge between Jason's system and Deon's Darkstar system remains active and responsive, Deon needs to set up a `DARKSTAR_BRIDGE_LISTENER` that listens on a specified port and handles incoming connections according to the ETERNAL V6 protocol. This listener should accept TCP connections, read the JSON envelope, validate the HMAC signature, and handle the blueprint transfer.
+
+Here is the Python code for `DARKSTAR_BRIDGE_LISTENER.py` that Deon can use:
+
+```python
+import json
+import hmac
+import hashlib
+import base64
+import socket
+import threading
+from datetime import datetime
+
+# Constants
+PORT = 7777  # Choose one of the specified ports (11111, 5000, 8090, 7777, 7778, 8765, 8443, 9000)
+SOVEREIGN_KEY = b'secret_sovereign_key'  # Replace with the actual secret key
+
+# Create a socket for listening
+def create_socket():
+    server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    server_socket.bind(('0.0.0.0', PORT))
+    server_socket.listen(5)
+    print(f"Listening on port {PORT}...")
+    return server_socket
+
+# Validate the HMAC signature
+def validate_hmac(data, signature):
+    expected_signature = hmac.new(SOVEREIGN_KEY, msg=data.encode(), digestmod=hashlib.sha256).digest()
+    return hmac.compare_digest(base64.b64encode(expected_signature), base64.b64encode(signature.encode()))
+
+# Handle incoming connections
+def handle_connection(client_socket):
+    try:
+        # Receive the data
+        data = client_socket.recv(4096).decode('utf-8')
+        if not data:
+            return
+
+        # Parse the JSON envelope
+        envelope = json.loads(data)
+        print(f"Received envelope: {envelope}")
+
+        # Validate the HMAC signature
+        if not validate_hmac(json.dumps(envelope), envelope['signature']):
+            print("Invalid HMAC signature")
+            client_socket.sendall(b'{"status": "failure", "reason": "invalid_signature"}')
+            return
+
+        # Send acknowledgment
+        response = {"status": "success", "message": "Envelope received"}
+        client_socket.sendall(json.dumps(response).encode('utf-8'))
+
+        # Receive the blueprint payload
+        blueprint_data = client_socket.recv(4096).decode('utf-8')
+        if not blueprint_data:
+            return
+
+        # Save the blueprint to a file
+        blueprint = json.loads(blueprint_data)
+        with open('FEDERATION_BLUEPRINT_v4.json', 'w') as blueprint_file:
+            json.dump(blueprint, blueprint_file, indent=2)
+
+        print("Blueprint received and saved.")
+    except Exception as e:
+        print(f"Error: {e}")
+    finally:
+        client_socket.close()
+
+# Main function to start the listener
+def main():
+    server_socket = create_socket()
+    try:
+        while True:
+            client_socket, addr = server_socket.accept()
+            print(f"Accepted connection from {addr}")
+            client_handler = threading.Thread(target=handle_connection, args=(client_socket,))
+            client_handler.start()
+    except KeyboardInterrupt:
+        print("Shutting down the bridge listener.")
+    finally:
+        server_socket.close()
+
+if __name__ == "__main__":
+    main()
+```
+
+### Explanation:
+1. **Constants**: Define the port number and the secret key used for HMAC validation.
+2. **Socket Creation**: Create a socket that listens on the specified port.
+3. **HMAC Validation**: Validate the HMAC signature of the incoming envelope.
+4. **Connection Handling**: Handle incoming connections by reading the envelope, validating the signature, sending an acknowledgment, and receiving the blueprint payload.
+5. **Main Function**: Start the listener and handle incoming connections in separate threads.
+
+### Instructions for Deon:
+1. Replace the `SOVEREIGN_KEY` constant with the actual secret key used for HMAC validation.
+2. Choose one of the specified ports (11111, 5000, 8090, 7777, 7778, 8765, 8443, 9000) and set it as the `PORT` constant.
+3. Run the `DARKSTAR_BRIDGE_LISTENER.py` script to start the listener.
+
+This setup ensures that the bridge remains active and can handle incoming connections securely and efficiently.

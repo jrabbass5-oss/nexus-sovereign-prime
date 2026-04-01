@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-20T14:39:49.418103",
+  "request_id": "unified_398b32ff",
+  "status": "success",
+  "response": "I hear you about: '...' - Tell me more so I can assist better.",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "I hear you about: '...' - Tell me more so I can assist better."
+  }
+}

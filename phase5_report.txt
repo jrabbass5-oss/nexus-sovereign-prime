@@ -1,0 +1,35 @@
+﻿=== SAGE INVESTIGATION ===
+Total memories: 43
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 10
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 8
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 6
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 6
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 4
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 3
+  knowledge: 2
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS: 2
+
+Importance distribution:
+  0.9: 40
+  0.7: 3
+
+'defense in depth' matches: 1
+  [0] imp=0.7: ```python
+SEMANTIC_CLUSTERS = {
+    "brain": ["neural", "neuron", "mesh", "cortex", "cerebellum", "m
+
+LM Studio refs: 0, Conversation echoes: 0
+
+Top 5 SAGE memories:
+  [0] imp=0.9: Supply chain attacks target the code you didn't write but still trust. A compromised dependency becomes part of your app
+  [1] imp=0.9: A threat model is a map of how you might be attacked. Identify assets, threats, and controls ù then find the gaps.
+  [2] imp=0.9: The most sophisticated attack vector is a convincing email. Social engineering bypasses every technical control by targe
+  [3] imp=0.9: A hash is a fingerprint for data ù change one bit, and the entire hash changes. SHA-256 gives you 256 bits of certainty.
+  [4] imp=0.9: An air-gapped system is disconnected by design. No network means no remote attack surface. It's the strongest security p
+
+=== SAGE SPEECH NEURON LEAKS ===
+Total speech neurons: 133
+  'Security assessment:' found in 1 speech neurons
+
+=== SPEECH NEURON PREFIX LEAK SCAN (ALL AGENTS) ===
+  SAGE: 12/133 speech neurons contain system prefixes

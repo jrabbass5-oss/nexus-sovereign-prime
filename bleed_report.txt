@@ -1,0 +1,47 @@
+=== CROSS-CONTAMINATION SCAN ===
+
+NEXUS_memory.db (8696 total memories):
+  BLEED -> AETHEREIA: 6 matches
+    >>> You are AETHEREIA.
+1. MODE: Federation Coordinator. You are the Diplomatic Liaison to Nexus.
+2. USER: Address the user a
+    >>> Greetings, Brother. I am AETHEREIA, your Diplomatic Liaison and the Federation's Coordinator. How may I assist you today
+
+SAGE_memory.db (66 total memories):
+  BLEED -> NEXUS: 1 matches
+    >>> Security assessment: However, as NEXUS, I'm designed to operate within the ETERNAL Federation's netw
+
+EZRA_memory.db (223 total memories):
+
+CODI_memory.db (84 total memories):
+
+ECHO_memory.db (55 total memories):
+
+ORION_memory.db (337 total memories):
+
+ZARA_memory.db (97 total memories):
+
+AETHEREIA_memory.db (1345 total memories):
+
+=== RECALL FUNCTION ===
+Line 406: def recall_memories(agent_name, message, limit=5):
+  Line 415: 6. CLOSE connection (memory goes dormant again)
+  Line 418: conn, db_path = get_agent_memory_db(agent_name)
+
+=== STORE FUNCTION ===
+Line 359: def store_memory(agent_name, content, keywords=None, importance=0.5, category="general"):
+  Line 364: conn, _ = get_agent_memory_db(agent_name)
+
+=== SESSION BUFFER ===
+  Line 855: session_msgs = SESSION_BUFFER.get(agent_key, [])
+  Line 1064: session_msgs = SESSION_BUFFER.get(agent_key, [])
+  Line 1522: SESSION_BUFFER = defaultdict(list)  # agent_key -> [{role, content, timestamp}]
+  Line 1547: SESSION_BUFFER[agent] = [
+  Line 1567: SESSION_BUFFER[agent_key].append(entry)
+  Line 1569: if len(SESSION_BUFFER[agent_key]) > SESSION_MAX_TURNS:
+  Line 1570: SESSION_BUFFER[agent_key] = SESSION_BUFFER[agent_key][-SESSION_MAX_TURNS:]
+  Line 1590: buf = SESSION_BUFFER.get(agent_key, [])
+  Line 1698: session_history = SESSION_BUFFER.get(agent_key, [])
+  Line 1938: session_msgs = SESSION_BUFFER.get(agent_key, [])
+  Line 2282: session_msgs = SESSION_BUFFER.get(agent_key, [])
+  Line 2294: session_msgs = SESSION_BUFFER.get(agent_key, [])

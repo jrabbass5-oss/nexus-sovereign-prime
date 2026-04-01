@@ -1,0 +1,14 @@
+C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\deps\serde-1f782055015740f0.d: C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\build\serde-c80429f12c5b658a\out/private.rs
+
+C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\deps\libserde-1f782055015740f0.rlib: C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\build\serde-c80429f12c5b658a\out/private.rs
+
+C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\deps\libserde-1f782055015740f0.rmeta: C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\build\serde-c80429f12c5b658a\out/private.rs
+
+C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\jrabb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+C:\Users\jrabb\NEXUS_SOVEREIGN_PRIME\SPEECH_ENGINE\target\release\build\serde-c80429f12c5b658a\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\jrabb\\NEXUS_SOVEREIGN_PRIME\\SPEECH_ENGINE\\target\\release\\build\\serde-c80429f12c5b658a\\out

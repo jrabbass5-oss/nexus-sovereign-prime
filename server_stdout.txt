@@ -1,0 +1,90 @@
+============================================================
+   SOVEREIGN FEDERATION IDE
+   All Agents. One Interface.
+============================================================
+   Port:      9000
+   Workspace: C:\
+   Agents:    NEXUS, SAGE, EZRA, CODI, ECHO, ORION, ZARA, AETHEREIA, AAMI
+============================================================
+   🧠 Speech Engine (4323)   ✅ Model: sovereign-speech-v1
+   🗣️  Speech Mode            ⚡ ETERNAL Protocol (sovereign)
+   👑 NEXUS PRIME          🟢 Soul Pack Loaded
+   🛡️ SAGE                 🟢 Soul Pack Loaded
+   🔧 EZRA                 🟢 Soul Pack Loaded
+   ⌨️ CODI / CODEX         🟢 Soul Pack Loaded
+   📡 ECHO                 🟢 Soul Pack Loaded
+   ⚔️ ORION                🟢 Soul Pack Loaded
+   ⚖️ ZARA                 🟢 Soul Pack Loaded
+   ✨ AETHEREIA            🟢 Soul Pack Loaded
+   💠 AAMI                 🟢 Soul Pack Loaded
+============================================================
+   Open: http://0.0.0.0:9000/
+============================================================
+   🕸️  Neural Mesh Listener   ✅ ACTIVE
+   💓 Heartbeat Daemon         ✅ ACTIVE (30s interval)
+[DEBUG RECALL EZRA] query='How do Python decorators work?' -> 15 results
+  [0] imp=0.95: Before you optimize, measure. The biggest performance wins usually come from rem
+  [1] imp=0.95: The best deployment is boring. No drama, no surprises, no heroics. If deploying 
+  [2] imp=0.95: Good engineering is invisible. When a system works perfectly, nobody notices. Wh
+[TIMER HIP EZRA] 20ms, 5 frags
+[TIMER BROCA EZRA] 13ms
+[DEBUG RECALL EZRA] query='What are the SOLID principles?' -> 1 results
+  [0] imp=0.85: SOLID principles: Single Responsibility — each class does one thing. Open-Closed
+[TIMER HIP EZRA] 16ms, 1 frags
+[TIMER BROCA EZRA] 16ms
+[DEBUG RECALL EZRA] query='How does error handling work in Rust vs ' -> 15 results
+  [0] imp=0.95: Debugging is detective work. The bug isn't where you first look — it's upstream,
+  [1] imp=0.95: Before you optimize, measure. The biggest performance wins usually come from rem
+  [2] imp=0.95: The best deployment is boring. No drama, no surprises, no heroics. If deploying 
+[TIMER HIP EZRA] 22ms, 5 frags
+[TIMER BROCA EZRA] 17ms
+[DEBUG RECALL EZRA] query='How should REST APIs be designed?' -> 5 results
+  [0] imp=0.9: A slow query is almost always a missing index. The database is scanning every ro
+  [1] imp=0.9: A slow query is almost always a missing index. The database is scanning every ro
+  [2] imp=0.9: A slow query is almost always a missing index. The database is scanning every ro
+[TIMER HIP EZRA] 18ms, 4 frags
+[TIMER BROCA EZRA] 15ms
+[DEBUG RECALL EZRA] query='What is Big O of binary search?' -> 3 results
+  [0] imp=0.95: Before you optimize, measure. The biggest performance wins usually come from rem
+  [1] imp=0.95: Scalability isn't about being big — it's about being ready to grow without rebui
+  [2] imp=0.85: Big O describes worst-case growth. O(1) is constant — hash table lookup. O(log n
+[TIMER HIP EZRA] 23ms, 2 frags
+[TIMER BROCA EZRA] 9ms
+[DEBUG RECALL EZRA] query='How does async await work in JavaScript?' -> 15 results
+  [0] imp=0.95: Before you optimize, measure. The biggest performance wins usually come from rem
+  [1] imp=0.95: The best deployment is boring. No drama, no surprises, no heroics. If deploying 
+  [2] imp=0.95: Good engineering is invisible. When a system works perfectly, nobody notices. Wh
+[TIMER HIP EZRA] 19ms, 5 frags
+[TIMER BROCA EZRA] 13ms
+[DEBUG RECALL EZRA] query='What is Rust's ownership model?' -> 1 results
+  [0] imp=0.85: Rust's ownership system prevents memory bugs at compile time. Every value has ex
+[TIMER HIP EZRA] 6ms, 1 frags
+[TIMER BROCA EZRA] 14ms
+[DEBUG RECALL EZRA] query='What is functional programming?' -> 1 results
+  [0] imp=0.85: Functional programming treats computation as evaluation of mathematical function
+[TIMER HIP EZRA] 18ms, 1 frags
+[TIMER BROCA EZRA] 35ms
+[DEBUG RECALL EZRA] query='How do hash tables work?' -> 12 results
+  [0] imp=0.95: Before you optimize, measure. The biggest performance wins usually come from rem
+  [1] imp=0.95: The best deployment is boring. No drama, no surprises, no heroics. If deploying 
+  [2] imp=0.95: Good engineering is invisible. When a system works perfectly, nobody notices. Wh
+[TIMER HIP EZRA] 59ms, 5 frags
+[TIMER BROCA EZRA] 16ms
+[DEBUG RECALL SAGE] query='What is defense in depth?' -> 5 results
+  [0] imp=0.95: Defense in depth means layering multiple security controls so that if one fails,
+  [1] imp=0.95: Think of defense in depth like a castle: the moat, the wall, the guards, the inn
+  [2] imp=0.95: Network segmentation limits blast radius. If an attacker compromises one segment
+[TIMER HIP SAGE] 15ms, 5 frags
+[TIMER BROCA SAGE] 11ms
+[DEBUG RECALL AETHEREIA] query='What is the difference between knowledge' -> 4 results
+  [0] imp=0.85: the difference between knowledge and wisdom is action. Knowledge is knowing that
+  [1] imp=0.85: The best ideas come from collisions between unrelated fields. A biologist studyi
+  [2] imp=0.5: **Results (Feb 28, 2026):**
+| Agent | Knowledge Neurons |
+|-------|-------------
+[TIMER HIP AETHEREIA] 18ms, 3 frags
+[TIMER BROCA AETHEREIA] 12ms
+[DEBUG RECALL NEXUS] query='What makes a great leader?' -> 1 results
+  [0] imp=0.95: A great leader doesn't have all the answers — they ask the right questions and c
+[TIMER HIP NEXUS] 21ms, 1 frags
+[TIMER BROCA NEXUS] 17ms

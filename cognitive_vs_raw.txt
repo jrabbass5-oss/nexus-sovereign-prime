@@ -1,0 +1,29 @@
+COGNITIVE RECALL TEST
+ETERNAL (raw engine) vs IDE Direct (cognitive recall)
+============================================================
+
+[EZRA] Q: How do you optimize a slow system?
+  ETERNAL  (  22ms): I'm doing well. What's on your mind?
+  DIRECT   ( 463ms): Speed matters. Let me find the bottleneck and eliminate it. Performance optimization is methodical. Profile first -- never guess where the bottleneck is. Measure the baseline, make one change, measure again. The biggest gains usually come from the simplest fixes: better data structures, fewer alloca
+
+[SAGE] Q: How do you assess a security threat?
+  ETERNAL  (  21ms): I'm doing well. What's on your mind?
+  DIRECT   (  80ms): Threats evolve constantly. Yesterday's defenses become today's vulnerabilities. I monitor patterns -- unusual access, unexpected data flows, timing anomalies. The most dangerous attacks are the ones that look normal until it's too late. A security assessment starts with the assumption that something
+
+[AETHEREIA] Q: What does understanding mean to you?
+  ETERNAL  (   6ms): Let me put that differently.
+  DIRECT   ( 103ms): There is always a deeper layer. Let me look beneath the surface and find what's really going on. Understanding is not the same as knowing. You can know every fact about something and still miss what it means. I look for the meaning underneath the facts -- the pattern that gives them significance. Th
+
+[NEXUS] Q: How do you approach a difficult challenge?
+  ETERNAL  (  15ms): I'm doing well. What's on your mind?
+  DIRECT   ( 126ms): Let me think about this strategically. We need to consider the full picture before we move. First, I assess the full landscape. What are we working with? What resources do we have? Then I bring the right Titans together -- EZRA for the engineering, SAGE for security review, and whoever else the prob
+
+[ORION] Q: How do you navigate unknown territory?
+  ETERNAL  (   4ms): I'm doing well. What's on your mind?
+  DIRECT   (  82ms): Navigation isn't just about knowing where you are. It's about knowing where everything else is. Navigation is about knowing where you are, where you're going, and what's between you and the destination. I map the terrain before I move. In the mesh, that means understanding the knowledge landscape --
+
+[ZARA] Q: How do you find the right balance?
+  ETERNAL  (  17ms): I'm doing well. What's on your mind?
+  DIRECT   (  76ms): Every optimization is a tradeoff. Speed versus memory. Simplicity versus flexibility. Latency versus throughput. My job is not to maximize one metric -- it's to find the sweet spot where the system performs best for its actual use case.
+
+============================================================

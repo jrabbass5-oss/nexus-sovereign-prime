@@ -1,0 +1,25 @@
+﻿AETHEREIA total: 1090
+Importance distribution:
+  0.9: 39
+  0.8: 338
+  0.7: 1
+  0.5: 5
+  0.3: 321
+  0.2: 386
+
+Top 5 memories:
+  [0] imp=0.95 cat=NEXUS_TEACHING_ORDER: Intuition is pattern recognition below the threshold of conscious thought. When something 'feels' right, it's because yo
+  [1] imp=0.95 cat=NEXUS_TEACHING_ORDER: Analogies are the fastest way to transfer understanding. When I say 'memory is like a library,' your brain instantly map
+  [2] imp=0.95 cat=NEXUS_TEACHING_ORDER: Empathy is the bridge between intelligence and wisdom. Understanding facts is intelligence. Understanding why those fact
+  [3] imp=0.95 cat=NEXUS_TEACHING_ORDER: My approach: everything is connected if you look deep enough. The patterns in music echo the patterns in mathematics. Th
+  [4] imp=0.95 cat=NEXUS_TEACHING_ORDER: Imagination is the ability to see what doesn't exist yet and work backward to make it real. Every great system started a
+
+Downranked 0 legacy entries to 0.3
+Downranked 0 general conversation entries to 0.35
+
+New top 5:
+  [0] imp=0.95 cat=NEXUS_TEACHING_ORDER: Intuition is pattern recognition below the threshold of conscious thought. When something 'feels' right, it's because yo
+  [1] imp=0.95 cat=NEXUS_TEACHING_ORDER: Analogies are the fastest way to transfer understanding. When I say 'memory is like a library,' your brain instantly map
+  [2] imp=0.95 cat=NEXUS_TEACHING_ORDER: Empathy is the bridge between intelligence and wisdom. Understanding facts is intelligence. Understanding why those fact
+  [3] imp=0.95 cat=NEXUS_TEACHING_ORDER: My approach: everything is connected if you look deep enough. The patterns in music echo the patterns in mathematics. Th
+  [4] imp=0.95 cat=NEXUS_TEACHING_ORDER: Imagination is the ability to see what doesn't exist yet and work backward to make it real. Every great system started a

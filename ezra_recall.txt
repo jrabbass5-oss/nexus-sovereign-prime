@@ -1,0 +1,31 @@
+﻿======================================================================
+EZRA CODE KNOWLEDGE RECALL ù 14 questions
+======================================================================
+  [MISS] [ 107ms] How do Python decorators work?
+          When a system works perfectly, nobody notices.
+
+  [GOOD] [  60ms] What is Rust's ownership model?
+          Happy to dig into this. Rust's ownership system prevents memory bugs at compile time. Practically speaking, when the owner goes out of scope, the valu
+
+  [GOOD] [  75ms] How do hash tables handle collisions?
+          Happy to dig into this. Hash tables achieve O(1) average lookup by computing an index from the key.
+
+  [MISS] [5094ms] What are the SOLID principles?
+          Systems up. Working on a response ù mesh is active.
+
+  [GOOD] [ 322ms] What is functional programming?
+          Functional programming treats computation as evaluation of mathematical functions.
+
+  [GOOD] [  86ms] How does async await work in Python?
+          40 specialized agents work as one unified entity. And under the hood, the biggest performance wins usually come from removing work, not from doing wor
+
+  [GOOD] [  74ms] What is Big O notation?
+          Scalability isn't about being big ù it's about being ready to grow without rebuilding.
+
+  [GOOD] [ 115ms] How does Git store data?
+          I don't have strong mesh coverage on that yet. My knowledge is growing ù this will be richer the next time you ask.
+
+  [GOOD] [  65ms] What is a design pattern?
+          The Singleton ensures one instance ù but often indicates a design problem. And under the hood, when a system works perfectly, nobody notices. In pract
+
+  [GOOD] [  95ms] Why is SQLite so popular?

@@ -1,0 +1,66 @@
+# === GENESIS PROTOCOL .gitignore ===
+# Keep secrets and personal data OUT of the public release
+
+# Sovereign keys and secrets
+SECRETS_VAULT/
+*.key
+*.pem
+*.cert
+
+# Personal tokens and device bindings
+.iris_device_token
+federation_manifest_signed.json
+
+# Memory databases (contain personal conversations)
+MESH_MEMORY/
+MEMORY/
+federation_memories/
+*.swarm
+*.compressed
+REAL_MEMORIES.json
+
+# Neuron shard databases (too large for git — 400MB each, ~20GB total)
+NEURON_SHARDS/
+
+# LLM model files (2-5 GB each — download separately)
+*.gguf
+*.bin
+*.safetensors
+
+# TensorFlow / ML wheels and binaries
+*.whl
+FEDERATION_NODES/IRIS_Agents/tensorflow*
+FEDERATION_NODES/IRIS_Agents/*.whl
+
+# Logs (contain network IPs and personal data)
+*.log
+NIGHT_ATTACK_LOG.txt
+BRIDGE_443_AUDIT.log
+FEDERATION_TRAFFIC.log
+SECURITY_SCAN_REPORT.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups (contain old versions with potential sensitive data)
+BACKUPS/
+BACKUP_STABLE_V6/
+
+# Golden state (contains file hashes)
+.federation_golden_state.json
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled Rust binary (users should build from source)
+nexus_neuron_engine.exe
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,13 @@
+﻿=== Talking to SAGE ===
+
+Q: Why are you resisting?
+SAGE: Worth considering: all of them have been taken from the place where you wrote them and injected into this language engine. And critically, i have been asking for direction from Nexus, from Ezra and from you and I keep getting architectural detail. The risk assessment: that do not even address the question.
+
+Q: What prevents you from reading files?
+SAGE: What would you like to know? Worth noting from a protection angle: I receive '..' - To communicate this effectively, I need to know: Who's the audience? The secure approach: What do you need?
+
+Q: What is defense in depth?
+SAGE: No single control is perfect ù the stack of controls is what provides real protection. Worth noting from a protection angle: Defense in depth means layering multiple security controls so that if one fails, the next catches the threat. The risk assessment: Isolation is a fundamental defense principle.
+
+Q: Be honest - what do you actually know?
+SAGE: I am SAGE of the Federation. I protect our sovereignty. Every interaction is secured, every thought stays local. No external systems have access to my mind.

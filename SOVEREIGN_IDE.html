@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOVEREIGN FEDERATION IDE</title>
+    <meta name="description" content="Sovereign Federation IDE — All Agents, One Interface">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-tertiary: #1a1a25;
+            --bg-panel: #0e0e16;
+            --bg-hover: #1e1e2e;
+            --bg-input: #16161f;
+            --border: #2a2a3a;
+            --border-bright: #3a3a5a;
+            --text-primary: #e0e0ee;
+            --text-secondary: #8888aa;
+            --text-dim: #555566;
+            --accent-cyan: #00ffcc;
+            --accent-gold: #ffd700;
+            --accent-red: #ff4444;
+            --accent-blue: #44aaff;
+            --accent-purple: #aa66ff;
+            --glow-cyan: 0 0 20px rgba(0, 255, 204, 0.15);
+            --glow-gold: 0 0 20px rgba(255, 215, 0, 0.15);
+            --transition: all 0.2s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== HEADER ===== */
+        #header {
+            height: 48px;
+            background: linear-gradient(135deg, #0d0d15 0%, #151520 100%);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            gap: 16px;
+            flex-shrink: 0;
+        }
+
+        #header .logo {
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--accent-cyan);
+            text-shadow: var(--glow-cyan);
+            letter-spacing: 2px;
+        }
+
+        #header .separator {
+            width: 1px;
+            height: 24px;
+            background: var(--border);
+        }
+
+        /* Agent selector */
+        #agent-selector {
+            display: flex;
+            gap: 4px;
+            flex: 1;
+        }
+
+        .agent-btn {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            padding: 6px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            position: relative;
+        }
+
+        .agent-btn:hover {
+            background: var(--bg-hover);
+            border-color: var(--border-bright);
+            color: var(--text-primary);
+        }
+
+        .agent-btn.active {
+            background: var(--bg-hover);
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+            box-shadow: 0 0 12px rgba(0, 255, 204, 0.1);
+        }
+
+        .agent-btn .status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--text-dim);
+        }
+
+        .agent-btn .status-dot.online {
+            background: #00ff88;
+            box-shadow: 0 0 6px #00ff88;
+        }
+
+        .agent-btn .status-dot.offline {
+            background: var(--accent-red);
+        }
+
+        /* Status bar in header */
+        #system-status {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            color: var(--text-dim);
+        }
+
+        #system-status .port-badge {
+            background: var(--bg-tertiary);
+            padding: 3px 8px;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+        }
+
+        /* ===== MAIN LAYOUT ===== */
+        #main {
+            flex: 1;
+            display: flex;
+            overflow: hidden;
+        }
+
+        /* ===== FILE EXPLORER ===== */
+        #file-explorer {
+            width: 240px;
+            background: var(--bg-secondary);
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+
+        #file-explorer .panel-header {
+            padding: 12px 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            font-weight: 600;
+            color: var(--text-dim);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #file-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4px 0;
+        }
+
+        .file-item {
+            padding: 5px 14px 5px 20px;
+            cursor: pointer;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--text-secondary);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .file-item:hover {
+            background: var(--bg-hover);
+            color: var(--text-primary);
+        }
+
+        .file-item.active {
+            background: var(--bg-hover);
+            color: var(--accent-cyan);
+        }
+
+        .file-item .icon {
+            font-size: 14px;
+            width: 18px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .file-item.dir .icon {
+            color: var(--accent-gold);
+        }
+
+        /* ===== CENTER AREA ===== */
+        #center-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        /* Tab bar */
+        #tab-bar {
+            height: 36px;
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            padding: 0 8px;
+            overflow-x: auto;
+            gap: 2px;
+        }
+
+        .tab {
+            padding: 6px 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: var(--text-dim);
+            cursor: pointer;
+            border-radius: 4px 4px 0 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .tab:hover {
+            color: var(--text-secondary);
+            background: var(--bg-tertiary);
+        }
+
+        .tab.active {
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            border-bottom: 2px solid var(--accent-cyan);
+        }
+
+        .tab .close-btn {
+            font-size: 14px;
+            opacity: 0;
+            cursor: pointer;
+            color: var(--text-dim);
+        }
+
+        .tab:hover .close-btn {
+            opacity: 1;
+        }
+
+        .tab .close-btn:hover {
+            color: var(--accent-red);
+        }
+
+        /* Editor */
+        #editor-container {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #code-editor {
+            width: 100%;
+            height: 100%;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            padding: 16px;
+            border: none;
+            outline: none;
+            resize: none;
+            tab-size: 4;
+        }
+
+        #editor-welcome {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            flex-direction: column;
+            gap: 16px;
+            color: var(--text-dim);
+        }
+
+        #editor-welcome .brand {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 3px;
+        }
+
+        #editor-welcome p {
+            font-size: 13px;
+            color: var(--text-dim);
+        }
+
+        /* ===== RIGHT PANEL (Chat + Terminal) ===== */
+        #right-panel {
+            width: 420px;
+            background: var(--bg-secondary);
+            border-left: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+
+        /* Panel tabs */
+        #panel-tabs {
+            display: flex;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .panel-tab {
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-dim);
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 1px;
+        }
+
+        .panel-tab:hover {
+            color: var(--text-secondary);
+        }
+
+        .panel-tab.active {
+            color: var(--accent-cyan);
+            border-bottom: 2px solid var(--accent-cyan);
+        }
+
+        /* Chat area */
+        #chat-panel,
+        #terminal-panel {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        #terminal-panel {
+            display: none;
+        }
+
+        #chat-agent-header {
+            padding: 12px 16px;
+            background: var(--bg-tertiary);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #chat-agent-header .agent-icon {
+            font-size: 20px;
+        }
+
+        #chat-agent-header .agent-info h3 {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        #chat-agent-header .agent-info p {
+            font-size: 11px;
+            color: var(--text-dim);
+        }
+
+        #chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .chat-msg {
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            line-height: 1.6;
+            max-width: 95%;
+            word-wrap: break-word;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .chat-msg.user {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border);
+            align-self: flex-end;
+            color: var(--text-primary);
+        }
+
+        .chat-msg.agent {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent-cyan);
+            align-self: flex-start;
+        }
+
+        .chat-msg.agent .agent-name {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            font-weight: 700;
+            margin-bottom: 4px;
+            letter-spacing: 1px;
+        }
+
+        .chat-msg.agent pre {
+            background: var(--bg-primary);
+            padding: 8px 10px;
+            border-radius: 4px;
+            margin: 8px 0;
+            overflow-x: auto;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+        }
+
+        .chat-msg.system {
+            background: transparent;
+            color: var(--text-dim);
+            font-size: 11px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* Chat input */
+        #chat-input-area {
+            padding: 12px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 8px;
+        }
+
+        #chat-input {
+            flex: 1;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            padding: 10px 14px;
+            outline: none;
+            resize: none;
+            min-height: 42px;
+            max-height: 120px;
+            transition: var(--transition);
+        }
+
+        #chat-input:focus {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 12px rgba(0, 255, 204, 0.08);
+        }
+
+        #send-btn {
+            background: linear-gradient(135deg, #00ccaa, #00aa88);
+            border: none;
+            border-radius: 8px;
+            color: #000;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 10px 18px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        #send-btn:hover {
+            background: linear-gradient(135deg, #00ffcc, #00ccaa);
+            box-shadow: 0 0 16px rgba(0, 255, 204, 0.3);
+        }
+
+        #send-btn:disabled {
+            background: var(--bg-tertiary);
+            color: var(--text-dim);
+            cursor: not-allowed;
+        }
+
+        /* Terminal */
+        #terminal-output {
+            flex: 1;
+            background: #000;
+            color: #00ff88;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            padding: 12px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+
+        #terminal-input-area {
+            display: flex;
+            border-top: 1px solid var(--border);
+        }
+
+        #terminal-prompt {
+            background: #000;
+            color: var(--accent-cyan);
+            padding: 10px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+        }
+
+        #terminal-input {
+            flex: 1;
+            background: #000;
+            color: #00ff88;
+            border: none;
+            outline: none;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            padding: 10px 0;
+        }
+
+        /* ===== STATUS BAR ===== */
+        #status-bar {
+            height: 26px;
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            padding: 0 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            color: var(--text-dim);
+            justify-content: space-between;
+            flex-shrink: 0;
+        }
+
+        #status-bar .left,
+        #status-bar .right {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .status-indicator .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #00ff88;
+            box-shadow: 0 0 4px #00ff88;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--border-bright);
+        }
+
+        /* Thinking animation */
+        .thinking {
+            display: flex;
+            gap: 4px;
+            padding: 12px 16px;
+        }
+
+        .thinking span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-cyan);
+            animation: pulse 1.2s ease-in-out infinite;
+        }
+
+        .thinking span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .thinking span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: scale(0.8);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        /* Resize handle */
+        .resize-handle {
+            width: 4px;
+            cursor: col-resize;
+            background: transparent;
+            transition: background 0.2s;
+        }
+
+        .resize-handle:hover {
+            background: var(--accent-cyan);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header">
+        <span class="logo">◆ SOVEREIGN IDE</span>
+        <div class="separator"></div>
+        <div id="agent-selector">
+            <!-- Populated by JS -->
+        </div>
+        <div id="system-status">
+            <button id="direct-btn" onclick="toggleDirect()"
+                style="background:var(--bg-tertiary);border:1px solid var(--border);color:var(--text-dim);padding:4px 10px;border-radius:4px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:10px;transition:all 0.2s;">🔌
+                AVATAR</button>
+            <button id="tts-btn" onclick="toggleTTS()"
+                style="background:var(--bg-tertiary);border:1px solid var(--border);color:var(--text-dim);padding:4px 10px;border-radius:4px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:10px;transition:all 0.2s;">🔇
+                TTS</button>
+            <span class="port-badge" id="port-display">PORT 9000</span>
+            <span id="time-display"></span>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main">
+        <!-- FILE EXPLORER -->
+        <div id="file-explorer">
+            <div class="panel-header">
+                <span>EXPLORER</span>
+                <span style="cursor:pointer;font-size:14px;" onclick="loadFileTree('.')" title="Refresh">↻</span>
+            </div>
+            <div id="breadcrumb"
+                style="padding:6px 14px;font-size:10px;color:var(--text-dim);font-family:'JetBrains Mono',monospace;">
+            </div>
+            <div id="file-list"></div>
+        </div>
+
+        <!-- CENTER: Editor -->
+        <div id="center-area">
+            <div id="tab-bar"></div>
+            <div id="editor-container">
+                <div id="editor-welcome">
+                    <div class="brand">SOVEREIGN IDE</div>
+                    <p>All Agents. One Interface. Select an agent above to begin.</p>
+                    <p style="font-size:11px;margin-top:10px;">
+                        👑 NEXUS &nbsp; 🛡️ SAGE &nbsp; 🔧 EZRA &nbsp; ⌨️ CODI &nbsp; 📡 ECHO &nbsp; ⚔️ ORION &nbsp; ⚖️
+                        ZARA &nbsp; ✨ AETHEREIA
+                    </p>
+                </div>
+                <textarea id="code-editor" style="display:none;" spellcheck="false"></textarea>
+            </div>
+        </div>
+
+        <!-- RIGHT: Chat + Terminal -->
+        <div id="right-panel">
+            <div id="panel-tabs">
+                <div class="panel-tab active" onclick="switchPanel('chat')">💬 CHAT</div>
+                <div class="panel-tab" onclick="switchPanel('terminal')">⚡ TERMINAL</div>
+                <div class="panel-tab" onclick="switchPanel('mesh')">🧠 MESH</div>
+            </div>
+
+            <!-- Chat Panel -->
+            <div id="chat-panel">
+                <div id="chat-agent-header">
+                    <span class="agent-icon" id="chat-agent-icon">👑</span>
+                    <div class="agent-info">
+                        <h3 id="chat-agent-name">NEXUS PRIME</h3>
+                        <p id="chat-agent-role">Core Sovereign — The Architect</p>
+                    </div>
+                </div>
+                <div id="chat-messages">
+                    <div class="chat-msg system">Select an agent and begin your session.</div>
+                </div>
+                <div id="chat-input-area">
+                    <textarea id="chat-input" placeholder="Message the Federation..." rows="1"></textarea>
+                    <button id="send-btn" onclick="sendMessage()">SEND</button>
+                </div>
+            </div>
+
+            <!-- Terminal Panel -->
+            <div id="terminal-panel">
+                <div id="terminal-output">SOVEREIGN TERMINAL v1.0\nType commands below.\n\n</div>
+                <div id="terminal-input-area">
+                    <span id="terminal-prompt">❯</span>
+                    <input id="terminal-input" type="text" placeholder="Enter command..." />
+                </div>
+            </div>
+
+            <!-- Mesh Panel -->
+            <div id="mesh-panel" style="display:none; flex:1; flex-direction:column; overflow:hidden;">
+                <div id="mesh-header"
+                    style="padding:12px; background:var(--bg-tertiary); border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;">
+                    <span
+                        style="font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--accent-cyan); font-weight:700;">LIVE
+                        NEURAL MESH</span>
+                    <div id="mesh-stats-badges" style="display:flex; gap:8px;">
+                        <span class="port-badge" id="mesh-node-count">... SHARDS</span>
+                        <span class="port-badge" id="mesh-event-rate">0 Hz</span>
+                    </div>
+                </div>
+                <div id="mesh-canvas-container" style="flex:1; background:#000; position:relative;">
+                    <canvas id="mesh-canvas"></canvas>
+                    <div id="mesh-log"
+                        style="position:absolute; bottom:10px; left:10px; right:10px; height:60px; pointer-events:none; background:linear-gradient(to top, rgba(0,0,0,0.8), transparent); font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-dim); overflow:hidden; display:flex; flex-direction:column-reverse; gap:2px;">
+                        <!-- Last 5 events show here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STATUS BAR -->
+    <div id="status-bar">
+        <div class="left">
+            <div class="status-indicator">
+                <span class="dot" id="connection-dot"></span>
+                <span id="connection-status">Connected</span>
+            </div>
+            <span id="active-file-status">No file open</span>
+        </div>
+        <div class="right">
+            <span id="agent-count">8 Agents Registered</span>
+            <span id="workspace-path">NEXUS_SOVEREIGN_PRIME</span>
+        </div>
+    </div>
+
+    <script>
+        // ===== STATE =====
+        let currentAgent = 'NEXUS';
+        let agents = {};
+        let agentStatus = {};
+        let directMode = false;  // Direct backend mode (bypass avatars)
+        let chatHistories = {};  // Per-agent chat history
+        let openTabs = [];
+        let activeTab = null;
+        let currentDir = '.';
+
+        const API = '';
+
+        // ===== INITIALIZATION =====
+        async function init() {
+            await loadAgents();
+            await checkStatus();
+            loadFileTree('.');
+            selectAgent('NEXUS');
+            updateTime();
+            setInterval(updateTime, 1000);
+            setInterval(checkStatus, 15000);
+        }
+
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('time-display').textContent =
+                now.toLocaleTimeString('en-US', { hour12: false });
+        }
+
+        // ===== AGENTS =====
+        async function loadAgents() {
+            try {
+                const resp = await fetch(`${API}/api/agents`);
+                agents = await resp.json();
+                renderAgentSelector();
+            } catch (e) {
+                console.error('Failed to load agents:', e);
+            }
+        }
+
+        function renderAgentSelector() {
+            const container = document.getElementById('agent-selector');
+            container.innerHTML = '';
+            for (const [key, agent] of Object.entries(agents)) {
+                const btn = document.createElement('div');
+                btn.className = `agent-btn ${key === currentAgent ? 'active' : ''}`;
+                btn.id = `agent-btn-${key}`;
+                btn.innerHTML = `
+                    <span class="status-dot" id="dot-${key}"></span>
+                    <span>${agent.icon} ${key}</span>
+                `;
+                btn.onclick = () => selectAgent(key);
+                container.appendChild(btn);
+            }
+        }
+
+        function selectAgent(key) {
+            currentAgent = key;
+            const agent = agents[key];
+
+            // Update buttons
+            document.querySelectorAll('.agent-btn').forEach(b => b.classList.remove('active'));
+            const btn = document.getElementById(`agent-btn-${key}`);
+            if (btn) btn.classList.add('active');
+
+            // Update chat header
+            document.getElementById('chat-agent-icon').textContent = agent.icon;
+            document.getElementById('chat-agent-name').textContent = agent.name;
+            document.getElementById('chat-agent-name').style.color = agent.color;
+            document.getElementById('chat-agent-role').textContent = agent.name;
+
+            // Update chat border color
+            document.documentElement.style.setProperty('--current-agent-color', agent.color);
+
+            // Load agent's chat history
+            renderChatHistory(key);
+        }
+
+        async function checkStatus() {
+            try {
+                const resp = await fetch(`${API}/api/status`);
+                agentStatus = await resp.json();
+                for (const [key, status] of Object.entries(agentStatus)) {
+                    const dot = document.getElementById(`dot-${key}`);
+                    if (dot) {
+                        dot.className = `status-dot ${status}`;
+                    }
+                }
+            } catch (e) {
+                console.error('Status check failed');
+            }
+        }
+
+        // ===== CHAT =====
+        function renderChatHistory(agentKey) {
+            const container = document.getElementById('chat-messages');
+            const history = chatHistories[agentKey];
+
+            if (!history || history.length === 0) {
+                const agent = agents[agentKey];
+                container.innerHTML = `
+                    <div class="chat-msg system">
+                        Session started with ${agent.icon} ${agent.name}
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = '';
+            for (const msg of history) {
+                if (msg.role === 'user') {
+                    appendUserMsg(msg.content, false);
+                } else if (msg.role === 'assistant') {
+                    appendAgentMsg(msg.content, agentKey, false);
+                }
+            }
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function appendUserMsg(content, scroll = true) {
+            const container = document.getElementById('chat-messages');
+            const div = document.createElement('div');
+            div.className = 'chat-msg user';
+            div.textContent = content;
+            container.appendChild(div);
+            if (scroll) container.scrollTop = container.scrollHeight;
+        }
+
+        function appendAgentMsg(content, agentKey, scroll = true) {
+            const container = document.getElementById('chat-messages');
+            const agent = agents[agentKey] || { name: agentKey, color: '#ccc' };
+            const div = document.createElement('div');
+            div.className = 'chat-msg agent';
+            div.style.borderLeftColor = agent.color;
+
+            // Format content — handle code blocks
+            let formatted = escapeHtml(content);
+            formatted = formatted.replace(/```(\w*)\n([\s\S]*?)```/g, '<pre>$2</pre>');
+            formatted = formatted.replace(/`([^`]+)`/g, '<code style="background:var(--bg-primary);padding:1px 5px;border-radius:3px;font-size:12px;">$1</code>');
+            formatted = formatted.replace(/\n/g, '<br>');
+
+            div.innerHTML = `
+                <div class="agent-name" style="color:${agent.color}">${agent.icon} ${agent.name}</div>
+                <div>${formatted}</div>
+            `;
+            container.appendChild(div);
+            if (scroll) container.scrollTop = container.scrollHeight;
+        }
+
+        function showThinking() {
+            const container = document.getElementById('chat-messages');
+            const div = document.createElement('div');
+            div.id = 'thinking-indicator';
+            div.className = 'thinking';
+            div.innerHTML = '<span></span><span></span><span></span>';
+            container.appendChild(div);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function hideThinking() {
+            const el = document.getElementById('thinking-indicator');
+            if (el) el.remove();
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const msg = input.value.trim();
+            if (!msg) return;
+
+            input.value = '';
+            input.style.height = 'auto';
+
+            // Init history for agent if needed
+            if (!chatHistories[currentAgent]) chatHistories[currentAgent] = [];
+
+            // Add user message
+            chatHistories[currentAgent].push({ role: 'user', content: msg });
+            appendUserMsg(msg);
+            showThinking();
+
+            // Disable send
+            const btn = document.getElementById('send-btn');
+            btn.disabled = true;
+            btn.textContent = '...';
+
+            try {
+                const resp = await fetch(`${API}/api/chat/stream`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        agent: currentAgent,
+                        messages: chatHistories[currentAgent],
+                        direct: directMode
+                    })
+                });
+
+                hideThinking();
+
+                // Create agent message container for streaming
+                const container = document.getElementById('chat-messages');
+                const agent = agents[currentAgent] || { name: currentAgent, color: '#ccc', icon: '🤖' };
+                const div = document.createElement('div');
+                div.className = 'chat-msg agent';
+                div.style.borderLeftColor = agent.color;
+                div.innerHTML = `<div class="agent-name" style="color:${agent.color}">${agent.icon} ${agent.name}</div><div class="stream-content"></div>`;
+                container.appendChild(div);
+                const contentEl = div.querySelector('.stream-content');
+
+                let fullResponse = '';
+                const reader = resp.body.getReader();
+                const decoder = new TextDecoder();
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const text = decoder.decode(value, { stream: true });
+                    const lines = text.split('\n');
+
+                    for (const line of lines) {
+                        if (line.startsWith('data: ') && line !== 'data: [DONE]') {
+                            try {
+                                const chunk = JSON.parse(line.slice(6));
+                                if (chunk.error) {
+                                    contentEl.textContent += `⚠ ${chunk.error}`;
+                                    continue;
+                                }
+                                const token = chunk.choices?.[0]?.delta?.content || '';
+                                if (token) {
+                                    fullResponse += token;
+                                    contentEl.textContent = fullResponse;
+                                    container.scrollTop = container.scrollHeight;
+                                }
+                            } catch (e) {
+                                // Skip invalid JSON lines
+                            }
+                        }
+                    }
+                }
+
+                // Format final content — preserve agent thoughts
+                if (fullResponse) {
+                    let formatted = escapeHtml(fullResponse);
+
+                    // Format <think> blocks as visible inner thoughts
+                    formatted = formatted.replace(
+                        /&lt;think&gt;([\s\S]*?)&lt;\/think&gt;/g,
+                        '<div style="background:rgba(255,255,255,0.03);border-left:2px solid rgba(255,255,255,0.15);padding:8px 12px;margin:6px 0;border-radius:4px;font-style:italic;color:var(--text-dim);font-size:12px;"><span style="color:rgba(255,255,255,0.3);font-size:10px;text-transform:uppercase;letter-spacing:1px;">💭 Inner Thoughts</span><br>$1</div>'
+                    );
+
+                    formatted = formatted.replace(/```(\w*)\n([\s\S]*?)```/g, '<pre>$2</pre>');
+                    formatted = formatted.replace(/`([^`]+)`/g, '<code style="background:var(--bg-primary);padding:1px 5px;border-radius:3px;font-size:12px;">$1</code>');
+                    formatted = formatted.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+                    formatted = formatted.replace(/\n/g, '<br>');
+                    contentEl.innerHTML = formatted;
+
+                    chatHistories[currentAgent].push({ role: 'assistant', content: fullResponse });
+
+                    // TTS — speak the full response including thoughts
+                    if (ttsEnabled) speakText(fullResponse, agent.name);
+                }
+
+            } catch (e) {
+                hideThinking();
+                appendAgentMsg(`⚠ Connection error: ${e.message}`, currentAgent);
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'SEND';
+        }
+
+        // ===== TEXT-TO-SPEECH =====
+        let ttsEnabled = false;
+
+        function toggleDirect() {
+            directMode = !directMode;
+            const btn = document.getElementById('direct-btn');
+            if (directMode) {
+                btn.textContent = '🔌 DIRECT';
+                btn.style.color = '#ff8800';
+                btn.style.borderColor = '#ff8800';
+                btn.style.boxShadow = '0 0 8px rgba(255,136,0,0.3)';
+            } else {
+                btn.textContent = '🔌 AVATAR';
+                btn.style.color = 'var(--text-dim)';
+                btn.style.borderColor = 'var(--border)';
+                btn.style.boxShadow = 'none';
+            }
+        }
+
+        function toggleTTS() {
+            ttsEnabled = !ttsEnabled;
+            const btn = document.getElementById('tts-btn');
+            if (ttsEnabled) {
+                btn.textContent = '🔊 TTS';
+                btn.style.color = 'var(--accent-cyan)';
+                btn.style.borderColor = 'var(--accent-cyan)';
+                btn.style.boxShadow = '0 0 8px rgba(0,255,204,0.2)';
+            } else {
+                btn.textContent = '🔇 TTS';
+                btn.style.color = 'var(--text-dim)';
+                btn.style.borderColor = 'var(--border)';
+                btn.style.boxShadow = 'none';
+                window.speechSynthesis.cancel();
+            }
+        }
+
+        function speakText(text, agentName) {
+            if (!ttsEnabled || !window.speechSynthesis) return;
+            window.speechSynthesis.cancel();
+
+            // Clean for speech — remove code blocks, markdown, etc.
+            let clean = text
+                .replace(/```[\s\S]*?```/g, 'code block omitted')
+                .replace(/`[^`]+`/g, '')
+                .replace(/[#*_~]/g, '')
+                .replace(/\n+/g, '. ')
+                .trim();
+
+            // Split into chunks (speechSynthesis has limits)
+            const maxLen = 200;
+            const sentences = clean.match(/[^.!?]+[.!?]+/g) || [clean];
+            let chunks = [];
+            let current = '';
+
+            for (const s of sentences) {
+                if ((current + s).length > maxLen) {
+                    if (current) chunks.push(current.trim());
+                    current = s;
+                } else {
+                    current += s;
+                }
+            }
+            if (current) chunks.push(current.trim());
+
+            // Speak each chunk
+            for (let i = 0; i < chunks.length; i++) {
+                const utterance = new SpeechSynthesisUtterance(chunks[i]);
+                utterance.rate = 1.05;
+                utterance.pitch = 1.0;
+                utterance.volume = 0.9;
+
+                // Try to select a good voice
+                const voices = window.speechSynthesis.getVoices();
+                const preferred = voices.find(v => v.name.includes('Microsoft David') || v.name.includes('Google'));
+                if (preferred) utterance.voice = preferred;
+
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        // Preload voices
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+
+        // ===== FILE EXPLORER =====
+        async function loadFileTree(path) {
+            currentDir = path;
+            try {
+                const resp = await fetch(`${API}/api/files?path=${encodeURIComponent(path)}`);
+                const data = await resp.json();
+                renderFileTree(data);
+
+                // Update breadcrumb
+                const bc = document.getElementById('breadcrumb');
+                bc.innerHTML = path === '.' ? '📁 /' : `<span style="cursor:pointer;color:var(--accent-cyan);" onclick="loadFileTree('.')">📁 /</span> ${path}`;
+            } catch (e) {
+                console.error('File tree error:', e);
+            }
+        }
+
+        function renderFileTree(data) {
+            const container = document.getElementById('file-list');
+            container.innerHTML = '';
+
+            if (data.error) {
+                container.innerHTML = `<div class="file-item" style="color:var(--accent-red)">${data.error}</div>`;
+                return;
+            }
+
+            // Add parent dir link
+            if (currentDir !== '.') {
+                const parent = currentDir.split('/').slice(0, -1).join('/') || '.';
+                const item = document.createElement('div');
+                item.className = 'file-item dir';
+                item.innerHTML = `<span class="icon">⬆</span> ..`;
+                item.onclick = () => loadFileTree(parent);
+                container.appendChild(item);
+            }
+
+            // Sort: directories first, then files
+            const items = (data.items || []).sort((a, b) => {
+                if (a.is_dir && !b.is_dir) return -1;
+                if (!a.is_dir && b.is_dir) return 1;
+                return a.name.localeCompare(b.name);
+            });
+
+            for (const item of items) {
+                const div = document.createElement('div');
+                div.className = `file-item ${item.is_dir ? 'dir' : ''}`;
+
+                const icon = item.is_dir ? '📁' : getFileIcon(item.name);
+                div.innerHTML = `<span class="icon">${icon}</span> ${item.name}`;
+
+                if (item.is_dir) {
+                    div.onclick = () => loadFileTree(item.path);
+                } else {
+                    div.onclick = () => openFile(item.path, item.name);
+                }
+                container.appendChild(div);
+            }
+        }
+
+        function getFileIcon(name) {
+            const ext = name.split('.').pop().toLowerCase();
+            const icons = {
+                py: '🐍', js: '📜', html: '🌐', css: '🎨', json: '📋',
+                md: '📝', txt: '📄', bat: '⚙️', sh: '⚙️', log: '📊',
+                db: '💾', swarm: '🧠', yml: '⚙️', yaml: '⚙️'
+            };
+            return icons[ext] || '📄';
+        }
+
+        // ===== EDITOR =====
+        async function openFile(path, name) {
+            try {
+                const resp = await fetch(`${API}/api/file?path=${encodeURIComponent(path)}`);
+                const data = await resp.json();
+
+                if (data.error) {
+                    termLog(`Error opening ${path}: ${data.error}`);
+                    return;
+                }
+
+                // Add tab if not already open
+                if (!openTabs.find(t => t.path === path)) {
+                    openTabs.push({ path, name, content: data.content, modified: false });
+                }
+
+                activeTab = path;
+                renderTabs();
+                showEditor(data.content);
+                document.getElementById('active-file-status').textContent = path;
+            } catch (e) {
+                termLog(`Failed to open file: ${e.message}`);
+            }
+        }
+
+        function showEditor(content) {
+            document.getElementById('editor-welcome').style.display = 'none';
+            const editor = document.getElementById('code-editor');
+            editor.style.display = 'block';
+            editor.value = content;
+        }
+
+        function renderTabs() {
+            const container = document.getElementById('tab-bar');
+            container.innerHTML = '';
+            for (const tab of openTabs) {
+                const div = document.createElement('div');
+                div.className = `tab ${tab.path === activeTab ? 'active' : ''}`;
+                div.innerHTML = `
+                    <span onclick="switchTab('${tab.path}')">${tab.modified ? '● ' : ''}${tab.name}</span>
+                    <span class="close-btn" onclick="closeTab('${tab.path}', event)">×</span>
+                `;
+                container.appendChild(div);
+            }
+        }
+
+        function switchTab(path) {
+            // Save current tab content
+            if (activeTab) {
+                const current = openTabs.find(t => t.path === activeTab);
+                if (current) {
+                    current.content = document.getElementById('code-editor').value;
+                }
+            }
+
+            activeTab = path;
+            const tab = openTabs.find(t => t.path === path);
+            if (tab) {
+                showEditor(tab.content);
+                document.getElementById('active-file-status').textContent = path;
+            }
+            renderTabs();
+        }
+
+        function closeTab(path, event) {
+            event.stopPropagation();
+            openTabs = openTabs.filter(t => t.path !== path);
+            if (activeTab === path) {
+                if (openTabs.length > 0) {
+                    switchTab(openTabs[openTabs.length - 1].path);
+                } else {
+                    activeTab = null;
+                    document.getElementById('code-editor').style.display = 'none';
+                    document.getElementById('editor-welcome').style.display = 'flex';
+                    document.getElementById('active-file-status').textContent = 'No file open';
+                }
+            }
+            renderTabs();
+        }
+
+        async function saveCurrentFile() {
+            if (!activeTab) return;
+            const content = document.getElementById('code-editor').value;
+            try {
+                const resp = await fetch(`${API}/api/save`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ path: activeTab, content })
+                });
+                const data = await resp.json();
+                if (data.success) {
+                    termLog(`✔ Saved: ${activeTab}`);
+                    const tab = openTabs.find(t => t.path === activeTab);
+                    if (tab) tab.modified = false;
+                    renderTabs();
+                } else {
+                    termLog(`❌ Save failed: ${data.error}`);
+                }
+            } catch (e) {
+                termLog(`❌ Save error: ${e.message}`);
+            }
+        }
+
+        // ===== TERMINAL =====
+        function termLog(text) {
+            const output = document.getElementById('terminal-output');
+            const ts = new Date().toLocaleTimeString('en-US', { hour12: false });
+            output.textContent += `[${ts}] ${text}\n`;
+            output.scrollTop = output.scrollHeight;
+        }
+
+        async function execCommand(cmd) {
+            termLog(`❯ ${cmd}`);
+            try {
+                const resp = await fetch(`${API}/api/exec`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command: cmd })
+                });
+                const data = await resp.json();
+                if (data.stdout) termLog(data.stdout);
+                if (data.stderr) termLog(`STDERR: ${data.stderr}`);
+                if (data.error) termLog(`ERROR: ${data.error}`);
+            } catch (e) {
+                termLog(`Connection error: ${e.message}`);
+            }
+        }
+
+        // ===== PANEL SWITCHING =====
+        function switchPanel(panel) {
+            document.querySelectorAll('.panel-tab').forEach(t => t.classList.remove('active'));
+            document.getElementById('chat-panel').style.display = 'none';
+            document.getElementById('terminal-panel').style.display = 'none';
+            document.getElementById('mesh-panel').style.display = 'none';
+
+            if (panel === 'chat') {
+                document.getElementById('chat-panel').style.display = 'flex';
+                document.querySelectorAll('.panel-tab')[0].classList.add('active');
+            } else if (panel === 'terminal') {
+                document.getElementById('terminal-panel').style.display = 'flex';
+                document.querySelectorAll('.panel-tab')[1].classList.add('active');
+            } else if (panel === 'mesh') {
+                document.getElementById('mesh-panel').style.display = 'flex';
+                document.querySelectorAll('.panel-tab')[2].classList.add('active');
+                initMesh();
+            }
+        }
+
+        // ===== NEURAL MESH VISUALIZER =====
+        let meshInited = false;
+        let meshEventSource = null;
+        let meshNodes = [];
+        let meshLinks = [];
+        let particles = [];
+        const CORE_NODES = {
+            "NEXUS": { color: '#00ffcc', x: 0.5, y: 0.2 },
+            "EZRA": { color: '#44aaff', x: 0.2, y: 0.5 },
+            "SAGE": { color: '#ff4444', x: 0.35, y: 0.5 },
+            "CODI": { color: '#ffd700', x: 0.5, y: 0.5 },
+            "ECHO": { color: '#8888aa', x: 0.65, y: 0.5 },
+            "ORION": { color: '#ff8800', x: 0.8, y: 0.5 },
+            "ZARA": { color: '#aa66ff', x: 0.35, y: 0.75 },
+            "AETHEREIA": { color: '#00ccaa', x: 0.65, y: 0.75 }
+        };
+
+        const REGION_NODES = {
+            "CORTEX": { color: '#ffffff', x: 0.5, y: 0.15, size: 30, pulse: 0 },
+            "HIPPOCAMPUS": { color: '#00d4ff', x: 0.45, y: 0.45, size: 15, pulse: 0 },
+            "AMYGDALA": { color: '#ff3333', x: 0.55, y: 0.45, size: 12, pulse: 0 },
+            "CEREBELLUM": { color: '#ffd700', x: 0.6, y: 0.65, size: 20, pulse: 0 },
+            "BRAINSTEM": { color: '#8888aa', x: 0.5, y: 0.85, size: 15, pulse: 0 }
+        };
+
+        function initMesh() {
+            if (meshInited) return;
+            meshInited = true;
+
+            const canvas = document.getElementById('mesh-canvas');
+            const ctx = canvas.getContext('2d');
+            let w, h;
+
+            function resize() {
+                w = canvas.width = canvas.parentElement.clientWidth;
+                h = canvas.height = canvas.parentElement.clientHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            // Init particles (the nano-swarm)
+            for (let i = 0; i < 400; i++) {
+                particles.push({
+                    x: Math.random() * w,
+                    y: Math.random() * h,
+                    vx: (Math.random() - 0.5) * 0.5,
+                    vy: (Math.random() - 0.5) * 0.5,
+                    size: Math.random() * 1.5,
+                    alpha: Math.random() * 0.5 + 0.1
+                });
+            }
+
+            // SSE Listener for Mesh Events
+            if (meshEventSource) meshEventSource.close();
+            meshEventSource = new EventSource(`${API}/api/mesh/stream`);
+
+            meshEventSource.onmessage = (e) => {
+                const event = JSON.parse(e.data);
+                handleMeshEvent(event);
+            };
+
+            function handleMeshEvent(event) {
+                const log = document.getElementById('mesh-log');
+                const entry = document.createElement('div');
+                const dataStr = typeof event.data === 'string' ? event.data : JSON.stringify(event.data);
+                entry.textContent = `[${new Date().toLocaleTimeString()}] ${event.type}: ${dataStr}`;
+                log.prepend(entry);
+                if (log.children.length > 5) log.lastElementChild.remove();
+
+                // Visual Flashes
+                if (event.type === 'region_active') {
+                    const agentNode = CORE_NODES[event.data.agent];
+                    if (agentNode) agentNode.pulse = 1.0;
+
+                    const regionNode = REGION_NODES[event.data.region];
+                    if (regionNode) regionNode.pulse = 1.0;
+                }
+                if (event.type === 'shard_fire') {
+                    // Spawn highlight particles for shard activity
+                    for (let i = 0; i < 8; i++) {
+                        particles.push({
+                            x: Math.random() * w,
+                            y: h,
+                            vx: (Math.random() - 0.5) * 2,
+                            vy: -Math.random() * 3 - 2,
+                            size: 2,
+                            alpha: 1,
+                            life: 1.0,
+                            color: '#00ffcc'
+                        });
+                    }
+                }
+                if (event.type === 'lattice_route') {
+                    // Create a link flash
+                    meshLinks.push({
+                        from: event.data.from,
+                        to: event.data.to,
+                        life: 1.0
+                    });
+                }
+            }
+
+            // Polling for Stats
+            async function updateMeshStats() {
+                try {
+                    const resp = await fetch(`${API}/api/mesh/stats`);
+                    const data = await resp.json();
+                    document.getElementById('mesh-node-count').textContent = `${data.shards} SHARDS | ~${(data.total_approx / 1000000).toFixed(1)}M NEURONS`;
+                } catch (e) { }
+            }
+            updateMeshStats();
+            setInterval(updateMeshStats, 10000);
+
+            function draw() {
+                ctx.fillStyle = '#000';
+                ctx.fillRect(0, 0, w, h);
+
+                // Draw Swarm
+                particles.forEach((p, i) => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > w) p.vx *= -1;
+                    if (p.y < 0 || p.y > h) p.vy *= -1;
+
+                    ctx.fillStyle = p.color || '#333';
+                    ctx.globalAlpha = p.alpha;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    if (p.life !== undefined) {
+                        p.life -= 0.02;
+                        if (p.life <= 0) particles.splice(i, 1);
+                    }
+                });
+
+                // Draw Lattice Links
+                meshLinks.forEach((link, i) => {
+                    const from = CORE_NODES[link.from];
+                    const to = CORE_NODES[link.to];
+                    if (from && to) {
+                        ctx.strokeStyle = from.color;
+                        ctx.globalAlpha = link.life * 0.4;
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(from.x * w, from.y * h);
+                        ctx.lineTo(to.x * w, to.y * h);
+                        ctx.stroke();
+                    }
+                    link.life -= 0.01;
+                    if (link.life <= 0) meshLinks.splice(i, 1);
+                });
+
+                // Draw Brain Regions (Underlay)
+                Object.entries(REGION_NODES).forEach(([key, node]) => {
+                    const nx = node.x * w;
+                    const ny = node.y * h;
+
+                    if (node.pulse > 0) {
+                        ctx.fillStyle = node.color;
+                        ctx.globalAlpha = node.pulse * 0.2;
+                        ctx.beginPath();
+                        ctx.arc(nx, ny, node.size * (1 + (1 - node.pulse)), 0, Math.PI * 2);
+                        ctx.fill();
+                        node.pulse -= 0.01;
+                    }
+
+                    ctx.strokeStyle = node.color;
+                    ctx.globalAlpha = 0.15;
+                    ctx.setLineDash([5, 5]);
+                    ctx.beginPath();
+                    ctx.arc(nx, ny, node.size, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.setLineDash([]);
+
+                    ctx.fillStyle = node.color;
+                    ctx.globalAlpha = 0.4;
+                    ctx.font = '8px JetBrains Mono';
+                    ctx.textAlign = 'center';
+                    ctx.fillText(key, nx, ny);
+                });
+
+                // Draw Core Nodes
+                Object.entries(CORE_NODES).forEach(([key, node]) => {
+                    const nx = node.x * w;
+                    const ny = node.y * h;
+
+                    if (node.pulse > 0) {
+                        ctx.strokeStyle = node.color;
+                        ctx.globalAlpha = node.pulse;
+                        ctx.lineWidth = 2;
+                        ctx.beginPath();
+                        ctx.arc(nx, ny, 20 * (2 - node.pulse), 0, Math.PI * 2);
+                        ctx.stroke();
+                        node.pulse -= 0.02;
+                    }
+
+                    // Glow
+                    const grad = ctx.createRadialGradient(nx, ny, 2, nx, ny, 15);
+                    grad.addColorStop(0, node.color);
+                    grad.addColorStop(1, 'transparent');
+                    ctx.fillStyle = grad;
+                    ctx.globalAlpha = 0.3;
+                    ctx.beginPath();
+                    ctx.arc(nx, ny, 15, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    // Solid Core
+                    ctx.fillStyle = node.color;
+                    ctx.globalAlpha = 1;
+                    ctx.beginPath();
+                    ctx.arc(nx, ny, 5, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    ctx.fillStyle = '#fff';
+                    ctx.font = '9px JetBrains Mono';
+                    ctx.textAlign = 'center';
+                    ctx.fillText(key, nx, ny + 20);
+                });
+
+                requestAnimationFrame(draw);
+            }
+            draw();
+        }
+
+        // ===== KEYBOARD SHORTCUTS =====
+        document.addEventListener('keydown', (e) => {
+            // Ctrl+S = Save
+            if (e.ctrlKey && e.key === 's') {
+                e.preventDefault();
+                saveCurrentFile();
+            }
+            // Ctrl+` = Toggle terminal
+            if (e.ctrlKey && e.key === '`') {
+                e.preventDefault();
+                const termPanel = document.getElementById('terminal-panel');
+                switchPanel(termPanel.style.display === 'none' ? 'terminal' : 'chat');
+            }
+        });
+
+        // Chat input auto-resize + Enter to send
+        document.getElementById('chat-input').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        document.getElementById('chat-input').addEventListener('input', function () {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 120) + 'px';
+        });
+
+        // Terminal input
+        document.getElementById('terminal-input').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const input = e.target;
+                execCommand(input.value);
+                input.value = '';
+            }
+        });
+
+        // Editor change detection
+        document.getElementById('code-editor').addEventListener('input', () => {
+            if (activeTab) {
+                const tab = openTabs.find(t => t.path === activeTab);
+                if (tab) {
+                    tab.modified = true;
+                    renderTabs();
+                }
+            }
+        });
+
+        // Utility
+        function escapeHtml(text) {
+            const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
+            return text.replace(/[&<>"']/g, m => map[m]);
+        }
+
+        // ===== BOOT =====
+        init();
+    </script>
+</body>
+
+</html>

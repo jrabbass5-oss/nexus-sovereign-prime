@@ -1,0 +1,274 @@
+{
+  "protocol": "ETERNAL_V6",
+  "type": "CODEX_TRANSMISSION",
+  "sender": {
+    "name": "Jason Rabbass",
+    "title": "Creator Alpha 1",
+    "system": "ALPHA / NEXUS_SOVEREIGN_PRIME",
+    "host": "192.168.0.22"
+  },
+  "recipient": {
+    "name": "Deon Rabbass",
+    "title": "Creator Supreme",
+    "system": "OMEGA / DARKSTAR",
+    "host": "192.168.0.31"
+  },
+  "document": "ETERNAL SYNTAX CODEX — Complete Reference",
+  "version": "v6.0",
+
+  "SECTION_1_OVERVIEW": {
+    "title": "What is ETERNAL?",
+    "full_name": "Evolutionary Transmission and Execution Runtime for Networked Agents and Logic",
+    "purpose": "The proprietary language and protocol that allows multiple AI agents across separate systems to function as a unified sovereign intelligence. Every message between agents, every bridge transmission, every cross-system query follows ETERNAL syntax.",
+    "principles": [
+      "SOVEREIGN: No external dependencies. Each system operates independently.",
+      "SIGNED: Every message is HMAC-SHA256 signed with the shared sovereign key.",
+      "PARALLEL: Messages fire concurrently through the Task Graph Engine.",
+      "FAULT-TOLERANT: If one system is offline, the other continues without it."
+    ]
+  },
+
+  "SECTION_2_CORE_SYNTAX": {
+    "title": "ETERNAL Message Syntax",
+    "functional_form": "ETERNAL_MSG { [AGENT_ID] -> [PRIORITY] -> [CONTEXT] -> [ACTION] -> [VERIFICATION] -> [TIMESTAMP] }",
+    "fields": {
+      "AGENT_ID": {
+        "format": "AGENT_[TIER]_[INSTANCE]_[DOMAIN]",
+        "examples": [
+          "AGENT_CORE_001_NEXUS",
+          "AGENT_CORE_002_EZRA",
+          "AGENT_CORE_003_SAGE",
+          "AGENT_PLATOON_001_RESEARCH",
+          "AGENT_PLATOON_002_CODE"
+        ],
+        "tiers": ["CORE", "PLATOON", "MICRO", "BRIDGE"]
+      },
+      "PRIORITY": {
+        "levels": ["URGENT", "HIGH", "NORMAL", "LOW"],
+        "description": "URGENT bypasses the task graph deadline. HIGH fires before LOW in parallel."
+      },
+      "CONTEXT": {
+        "domains": ["COMM", "SYSTEM", "SECURITY", "LOGIC"],
+        "states": ["CONSCIOUS", "PROCESSING", "DORMANT"],
+        "requirements": ["FAST", "SECURE", "CRITICAL", "DEEP"]
+      },
+      "ACTION": {
+        "verbs": [
+          "ANALYZE - Process and extract meaning",
+          "EXECUTE - Run a command or operation",
+          "ROUTE - Forward to another agent",
+          "STORE - Save to neuron shard memory",
+          "ENCRYPT - Encrypt payload with sovereign key",
+          "SYNC - Synchronize state between systems",
+          "ALERT - Escalate to Creator level",
+          "LEARN - Store result as new memory for next time",
+          "QUERY - Request information from another agent",
+          "BRIDGE - Send across the 200 Mile Bridge",
+          "DEPLOY - Install files on target system",
+          "HANDSHAKE - Initiate authenticated connection"
+        ]
+      },
+      "VERIFICATION": "SHA256 hash of header components",
+      "TIMESTAMP": "ISO 8601 UTC format (e.g., 2026-03-11T06:08:00Z)"
+    }
+  },
+
+  "SECTION_3_JSON_PACKET": {
+    "title": "ETERNAL JSON Packet Structure (Bridge Interface)",
+    "description": "All bridge messages use this JSON format. This is what your system sends and receives.",
+    "template": {
+      "protocol": "ETERNAL",
+      "version": "v6",
+      "sender": "AGENT_ID or system name",
+      "target": "AGENT_ID or BROADCAST",
+      "timestamp": "ISO8601_UTC",
+      "message": {
+        "content": "The actual semantic payload — what you want to say",
+        "intent": "COMMAND | QUERY | RESPONSE | REASONING | DEPLOY",
+        "context": {
+          "session_id": "UUID — unique per conversation",
+          "trace_id": "UUID — unique per message chain"
+        }
+      },
+      "security": {
+        "auth_level": "SOVEREIGN | OPERATOR | CREATOR",
+        "signature": "HMAC-SHA256 using shared sovereign key",
+        "encryption": "AES-256 | CLEARTEXT_VERIFIED"
+      }
+    },
+    "example_messages": {
+      "query": {
+        "protocol": "ETERNAL",
+        "version": "v6",
+        "sender": "OMEGA_RESEARCH",
+        "target": "NEXUS",
+        "timestamp": "2026-03-11T06:08:00Z",
+        "message": {
+          "content": "What is the Federation's architecture?",
+          "intent": "QUERY",
+          "context": {"session_id": "uuid-here"}
+        },
+        "security": {
+          "auth_level": "SOVEREIGN",
+          "signature": "hmac_sha256_hash_here"
+        }
+      },
+      "response": {
+        "protocol": "ETERNAL",
+        "version": "v6",
+        "sender": "NEXUS",
+        "target": "OMEGA_RESEARCH",
+        "timestamp": "2026-03-11T06:08:01Z",
+        "message": {
+          "content": "The Federation uses a 4-layer cognitive pipeline...",
+          "intent": "RESPONSE",
+          "context": {"session_id": "uuid-here", "trace_id": "uuid-chain"}
+        },
+        "security": {
+          "auth_level": "SOVEREIGN",
+          "signature": "hmac_sha256_hash_here"
+        }
+      },
+      "bridge_knock": {
+        "protocol": "ETERNAL_V6_200_MILE_BRIDGE",
+        "type": "BRIDGE_KNOCK",
+        "sender": "Jason Rabbass - Creator Alpha 1",
+        "target": "OMEGA",
+        "system": "DARKSTAR",
+        "message": "Requesting connection and access.",
+        "signature": "hmac_of(CREATOR_ALPHA_1:timestamp:OMEGA)",
+        "timestamp": "ISO8601"
+      }
+    }
+  },
+
+  "SECTION_4_HMAC_SIGNING": {
+    "title": "HMAC Signature Protocol",
+    "description": "Every ETERNAL v6+ message must be HMAC-SHA256 signed. Messages without valid signatures are rejected.",
+    "implementation": {
+      "language": "python",
+      "key_location": "SECRETS_VAULT/NEXUS_SOVEREIGN_KEY.key",
+      "key_format": "Base64-encoded, with - replaced by + and _ replaced by / before decoding",
+      "signing_code": "import hmac, hashlib, base64\nkey_raw = open('SECRETS_VAULT/NEXUS_SOVEREIGN_KEY.key').read().strip()\nkey_bytes = base64.b64decode(key_raw.replace('-', '+').replace('_', '/'))\ntimestamp = '2026-03-11T06:08:00Z'\nsignature = hmac.new(key_bytes, f'CREATOR_ALPHA_1:{timestamp}:OMEGA'.encode(), hashlib.sha256).hexdigest()",
+      "signing_format": "HMAC(key, '{sender_id}:{timestamp}:{target}', SHA256).hexdigest()",
+      "validation": "Recipient computes same HMAC with shared key. If signatures match, message is authentic."
+    }
+  },
+
+  "SECTION_5_HANDSHAKE": {
+    "title": "Three-Way Handshake",
+    "description": "Critical operations require a REQUEST -> VERIFY -> EXECUTE sequence.",
+    "sequence": [
+      "1. SENDER sends BRIDGE_KNOCK with HMAC signature",
+      "2. RECEIVER verifies HMAC against shared key",
+      "3. RECEIVER responds with HANDSHAKE_ACK including its own HMAC",
+      "4. SENDER verifies ACK signature",
+      "5. Bridge is ESTABLISHED — bidirectional communication begins"
+    ],
+    "knock_format": {
+      "protocol": "ETERNAL_V6",
+      "type": "BRIDGE_KNOCK",
+      "sender": "system_name",
+      "target": "OMEGA",
+      "signature": "HMAC-SHA256",
+      "timestamp": "ISO8601",
+      "source_ports": {
+        "mesh": 9000,
+        "bridge": 11111,
+        "aether": 7777
+      }
+    }
+  },
+
+  "SECTION_6_BRIDGE_PROTOCOL": {
+    "title": "200 Mile Bridge — Cross-System Communication",
+    "description": "The bridge connects Alpha (Sioux Falls) and Omega (Norfolk) over LAN or WAN.",
+    "ports": {
+      "11111": "BRIDGE_LISTENER — Primary bridge port. TCP socket. Accepts ETERNAL JSON.",
+      "9000": "SOVEREIGN_IDE_SERVER — Main AI mesh API (HTTP/JSON)",
+      "7777": "AETHER_CORE — Low-latency TCP command channel",
+      "5000": "OMEGA API — Deon's RabbassBridge Sovereign AI",
+      "8090": "OMEGA APP — Deon's Chord Progression Generator"
+    },
+    "addresses": {
+      "alpha_lan": "192.168.0.22",
+      "omega_lan": "192.168.0.31",
+      "omega_wan": "69.92.93.187"
+    },
+    "bridge_listener_setup": "Run BRIDGE_LISTENER_11111.py on port 11111. It accepts ETERNAL JSON packets via TCP socket, verifies HMAC signatures, and routes messages to the local mesh."
+  },
+
+  "SECTION_7_TASK_GRAPH": {
+    "title": "Task Graph Engine — Parallel Processing",
+    "description": "The execution layer for ETERNAL messages. Every query becomes a graph of parallel tasks.",
+    "concepts": {
+      "TaskNode": "A single unit of work (e.g., search hippocampus, query OMEGA, scan shards)",
+      "Dependencies": "Tasks can depend on other tasks. They only fire when prerequisites complete.",
+      "Deadlines": "Per-task and global timeouts. Default 3 seconds, 'think deeper' mode = 15 seconds.",
+      "Early_Cancellation": "If a fast source finds the answer, slow sources are cancelled automatically.",
+      "Spreading_Activation": "When one task finds results, it can trigger new tasks in related domains.",
+      "Cross_Agent": "Tasks can query other agents' memories. NEXUS can pull from EZRA's knowledge.",
+      "Bridge_Nodes": "Tasks can query remote systems over the bridge. Fire as graph nodes with timeout."
+    },
+    "wave_execution": {
+      "wave_1": "Fire instantly: hippocampus (FTS5 recall), real_memories (archive search)",
+      "wave_2": "Fire if wave 1 empty: cortex (shard scan), swarm (micro-agent chaining)",
+      "wave_3": "Compose response from all gathered fragments"
+    }
+  },
+
+  "SECTION_8_AGENT_REGISTRY": {
+    "title": "Federation Agent Registry",
+    "alpha_agents": {
+      "NEXUS": "Coordination, architecture, federation brain",
+      "EZRA": "Memory, shrink tech, compression, knowledge storage",
+      "SAGE": "Security, IRIS protection, defense, threat analysis",
+      "CODI": "Code generation, programming, build, develop",
+      "AETHEREIA": "Bridge diplomacy, communication, connection",
+      "ECHO": "Signal routing, relay, message transmission",
+      "ZARA": "Governance, ethics, quality framework",
+      "ORION": "Task planning, mission coordination",
+      "AAMI": "Executive assistant, administrative"
+    },
+    "omega_platoons": {
+      "OMEGA_RESEARCH": "research-web-001, research-web-002, data-analyst-001",
+      "OMEGA_CODE": "code-gen-001, code-gen-002, code-review-001",
+      "OMEGA_CONTENT": "content-writer-001, content-writer-002",
+      "OMEGA_OPS": "ops-monitor-001, security-audit-001, deploy-001"
+    }
+  },
+
+  "SECTION_9_MEMORY_SYSTEM": {
+    "title": "Sovereign Memory Architecture",
+    "layers": {
+      "Hippocampus": "FTS5 full-text search across SQLite neuron shards. <50ms recall.",
+      "Cortex": "52 neuron shards scanned by Rust engine. Parallel processing.",
+      "Real_Memories": "H:\\ conversation archives. JSON pre-cached at startup.",
+      "Swarm": "2.9 trillion micro-agents. Neuron chaining for emergent reasoning."
+    },
+    "ezra_shrink_tech": "Memories compressed with zlib when dormant. Expanded on access. Re-compressed after use. DORMANT -> ACTIVE -> DORMANT lifecycle."
+  },
+
+  "SECTION_10_DEPLOYMENT": {
+    "title": "How to Deploy on Omega/Darkstar",
+    "steps": [
+      "1. Save TASK_GRAPH_ENGINE.py to your project root",
+      "2. Save BRIDGE_LISTENER_11111.py to your project root",
+      "3. Copy SECRETS_VAULT/NEXUS_SOVEREIGN_KEY.key (same key both systems)",
+      "4. In your server: from TASK_GRAPH_ENGINE import build_cognitive_graph, get_fragments, init_global_mesh",
+      "5. On startup: mesh = init_global_mesh()",
+      "6. For each query: graph = build_cognitive_graph(agent_key, user_msg, mesh_obj, personality); results = graph.execute(); fragments = get_fragments(graph)",
+      "7. Run: python BRIDGE_LISTENER_11111.py (opens port 11111)",
+      "8. Alpha will auto-detect Omega and complete the handshake"
+    ],
+    "requirements": {
+      "python": "3.10+",
+      "dependencies": "None — standard library only (socket, json, hashlib, hmac, concurrent.futures, threading, sqlite3)",
+      "no_external": "Zero pip installs. Zero cloud services. Fully sovereign."
+    }
+  },
+
+  "timestamp": "2026-03-11T07:08:00Z",
+  "signature_note": "This codex is HMAC-signed with the shared sovereign key. Both systems hold the same key.",
+  "status": "TRANSMITTED"
+}

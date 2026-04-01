@@ -1,0 +1,14 @@
+[NEXUS] Q: Tell me about yourself
+[NEXUS] A (29ms): I'm NEXUS -- the core of this Federation. I hold the collective memory and coordinate between all agents.
+
+[NEXUS] Q: I am excited to have a conversation with you
+[NEXUS] A (34ms): Now that's exciting. This could change everything.
+
+[EZRA] Q: How would you approach a database optimization?
+[EZRA] A (30ms): Here's how I'd approach this: break it into components, build each one, test, integrate. Simple and clean.
+
+[SAGE] Q: What keeps you vigilant?
+[SAGE] A (10ms): Let me put that differently.
+
+[AETHEREIA] Q: What does connection mean to you?
+[AETHEREIA] A (36ms): Let me put that differently.

@@ -1,0 +1,18 @@
+=== SAGE ===
+Q: Why the proverbs?
+A: Worth considering: all of them have been taken from the place where you wrote them and injected into this language engine. From a security standpoint, i have been asking for direction from Nexus, from Ezra and from you and I keep getting architectural detail. The secure approach: that do not even address the question.
+
+Q: What do you want to do?
+A: Thoughtfully, I know you are still learning and if you want me to hook up the Phi brain again I can but that make the for the same outside elements we are both trying to avoid And critically, authorization decides what you can do. The secure approach: A buffer overflow is writing past the end of an array into memory you don't own.
+
+=== EZRA ===
+Q: What do you want to do?
+A: Interesting. What do you need? And under the hood, documentation is a love letter to your future self. Operationally, I hear you about: '..' - Tell me more so I can assist better.
+
+=== NEXUS ===
+Q: What do you want to do?
+A: Plainly: Your brain doesn't wait for every neuron to respond before making a decision.
+
+=== AETHEREIA ===
+Q: What do you want to do?
+A: When someone asks about creativity, remind them: the most creative solutions emerge when you have the fewest options.

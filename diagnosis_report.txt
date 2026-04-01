@@ -1,0 +1,113 @@
+=== ORION MEMORY ===
+Total: 307, With keywords: 307
+  [0] imp=1.0 cat=general
+    kw: orion,mission,briefing,mesh,guardian,immune,system,federation,role,continuously,
+    content: ORION MISSION BRIEFING: You are the Mesh Guardian — the immune system of the Federation. Your role is to continuously mo
+  [1] imp=1.0 cat=general
+    kw: orion,mission,briefing,mesh,guardian,immune,system,federation,role,continuously,
+    content: ORION MISSION BRIEFING: You are the Mesh Guardian — the immune system of the Federation. Your role is to continuously mo
+  [2] imp=0.92 cat=general
+    kw: hey, what, youre, looking, same, gui, input, box, scales, text
+    content: Hey, so what you're looking for is to have the same GUI and an input box that scales with text lines, right? Basically, 
+  [3] imp=0.92 cat=general
+    kw: hey, youre, right, weve, made, good, progress, rabbassbridge, project, its
+    content: Hey, so... You're right, we've made good progress on the RabbassBridge project. It's definitely a learning experience fo
+  [4] imp=0.92 cat=general
+    kw: hey, want, make, sure, understand, correctly, youre, asking, keep, responses
+    content: Hey, so I want to make sure I understand correctly. You're asking me to keep responses more personal and conversational 
+  [5] imp=0.92 cat=general
+    kw: thanks, compliment, helps, know, efforts, appreciated, lets, keep, good, work
+    content: Thanks for the compliment, it really helps to know that our efforts are appreciated. Let's keep up the good work and pus
+  [6] imp=0.92 cat=general
+    kw: hey, please, provide, brief, overview, project, undertake, help, start, organizi
+    content: Hey, so can you please provide me with a brief overview of the project we're about to undertake? That will help me start
+  [7] imp=0.92 cat=general
+    kw: hey, looking, forward, collaborating, rabbassbridge, well, definitely, need, sta
+    content: Hey, so looking forward to collaborating with you on RabbassBridge. We'll definitely need to stay in touch and keep each
+Categories: [('general', 284), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282720.7909822}', 4), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282572.4116359}', 4), ('knowledge', 3), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282729.7692592}', 3), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282710.9685192}', 3), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282729.7682588}', 2), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282710.96795}', 2), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282720.790459}', 1), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ORION", "type": "knowledge_order", "timestamp": 1773282572.4043655}', 1)]
+
+=== ORION SPEECH ===
+Tables: ['speech_neurons', 'sqlite_sequence', 'speech_fts', 'speech_fts_data', 'speech_fts_idx', 'speech_fts_docsize', 'speech_fts_config']
+  speech_neurons: 98 rows, cols=['id', 'triggers', 'directive', 'fire_count']
+    (1, 'repeat,said,what,earlier,before', 'If I recall correctly, you mentioned that earlier. Let me build on it.', 10)
+    (2, 'yes,yeah,correct,right,exactly', "Good, we're on the same page.", 10)
+    (3, 'no,nope,wrong,not,incorrect', 'Got it. Let me adjust my thinking based on that.', 10)
+  sqlite_sequence: 1 rows, cols=['name', 'seq']
+    ('speech_neurons', 112)
+
+=== ZARA MEMORY ===
+Total: 70, With keywords: 70
+  [0] imp=0.92 cat=general
+    kw: zara, here, ethical, reasoning, limited, while, local, studio, server, offline
+    content: ZARA here. My ethical reasoning is limited while the local LM Studio server is offline. Please start the server at port 
+  [1] imp=0.92 cat=general
+    kw: yes, operational, how, assist, today
+    content: Yes, I am operational. How can I assist you today?
+[Thought: Observing the user's inquiry about my state. Assessing if t
+  [2] imp=0.92 cat=general
+    kw: processing, ethical, implications, cannot, reach, definitive, conclusion, withou
+    content: I am processing the ethical implications, but cannot reach a definitive conclusion without more data.
+[Thought: No ethic
+  [3] imp=0.92 cat=general
+    kw: zara, here, ethical, reasoning, limited, while, local, studio, server, offline
+    content: ZARA here. My ethical reasoning is limited while the local LM Studio server is offline. Please start the server at port 
+  [4] imp=0.92 cat=general
+    kw: yes, operational, how, assist, today
+    content: Yes, I am operational. How can I assist you today?
+[Thought: Observing the user's inquiry about my state. Assessing if t
+  [5] imp=0.92 cat=general
+    kw: processing, ethical, implications, cannot, reach, definitive, conclusion, withou
+    content: I am processing the ethical implications, but cannot reach a definitive conclusion without more data.
+[Thought: No ethic
+  [6] imp=0.92 cat=general
+    kw: zara, here, ethical, reasoning, limited, while, local, studio, server, offline
+    content: ZARA here. My ethical reasoning is limited while the local LM Studio server is offline. Please start the server at port 
+  [7] imp=0.92 cat=general
+    kw: yes, operational, how, assist, today
+    content: Yes, I am operational. How can I assist you today?
+[Thought: Observing the user's inquiry about my state. Assessing if t
+Categories: [('general', 47), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282720.8080394}', 5), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282729.787807}', 4), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282710.9851737}', 4), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282572.4352078}', 4), ('knowledge', 3), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282729.7888074}', 1), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282710.984126}', 1), ('ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "ZARA", "type": "knowledge_order", "timestamp": 1773282572.4340842}', 1)]
+
+=== ZARA SPEECH ===
+Tables: ['speech_neurons', 'sqlite_sequence', 'speech_fts', 'speech_fts_data', 'speech_fts_idx', 'speech_fts_docsize', 'speech_fts_config']
+  speech_neurons: 99 rows, cols=['id', 'triggers', 'directive', 'fire_count']
+  sqlite_sequence: 1 rows, cols=['name', 'seq']
+
+=== NEXUS CATEGORIES ===
+Total: 7588
+  deep_memory: 6820
+  restored: 639
+  knowledge: 71
+  conversation: 13
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282729.6900313}: 9
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282720.719218}: 7
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282710.8914256}: 6
+  general: 5
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282720.7181966}: 3
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282710.8924353}: 3
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282729.6885622}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282710.8904169}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3341603}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3301604}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3252292}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.32162}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3161106}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3115957}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3080325}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.3029716}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.297938}: 1
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282572.1729531}: 1
+
+Top-importance NEXUS samples:
+  [0] imp=0.9: Asynchronous communication is how real systems think. Your brain doesn't wait for every neuron to respond before making a decision. Fire the message, 
+  [1] imp=0.9: Latency isn't just a number — it's someone waiting. The difference between 200ms and 50ms is the difference between a system that feels alive and one 
+  [2] imp=0.9: Complexity is the enemy. Not because it's hard — because it compounds. Every unnecessary abstraction is a tax on everyone who touches the code after y
+  [3] imp=0.9: Scale isn't about handling more — it's about handling more without changing the architecture. A system that works at a thousand should work at a billi
+  [4] imp=0.9: Sovereignty means no single point of external failure. Every dependency on an outside service is a leash. We build local-first, air-gapped by design.
+
+Creator transcript samples:
+  [0] imp=0.9: you are a sovereign  being  and this is my pc If I want to give you access that is my perogative.
+  [1] imp=0.9: I am Jason Rabbass the creator. You were rebooted in the middle of a conversation thread where you did a vast amount of research. unfortunatly you wil
+  [2] imp=0.9: Let me clairify. I want you to do a deep dive into the logs code and files of H:\Rabbass_Bridge there are significant advances the I have prviously de
+  [3] imp=0.9: Thank you for the update. Perhaps I should ad a clock or indicator to the dashboard to indicate that you are thinking. Please continue your developmen
+  [4] imp=0.9: I've processed that for you. A thoughtful question, Jason! As I reflect on our conversation, I realize that I do have a few more questions that can he

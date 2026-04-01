@@ -1,0 +1,112 @@
+﻿cargo :    Compiling crossbeam-utils v0.8.21
+At line:1 char:1
++ cargo build --release *>&1 | Out-File -FilePath C:\Users\jrabb\NEXUS_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling crossbeam-utils v0.8.21:String) [], Re 
+   moteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   Compiling zerocopy v0.8.39
+   Compiling ahash v0.8.12
+   Compiling rayon-core v1.13.0
+   Compiling libsqlite3-sys v0.28.0
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\jrabb\\AppData\\Local\\Temp\\rustc2svp8A\\symbols.o" 
+"<2 object files omitted>" "C:\\Users\\jrabb\\NEXUS_SOVEREIGN_PRIME\\NEURON_ENGINE\\target\\relea
+se\\deps/libversion_check-17edd3027d24703a.rlib" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc
+\\lib/{libstd-*,libpanic_unwind-*,libcfg_if-*,libwindows_targets-*,librustc_demangle-*,libstd_det
+ect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,lib
+alloc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" 
+"ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\U
+sers\\jrabb\\NEXUS_SOVEREIGN_PRIME\\NEURON_ENGINE\\target\\release\\build\\ahash-dfbe4b85307e05e3
+\\build_script_build-dfbe4b85307e05e3.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'ΓÉì
+          
+
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\jrabb\\AppData\\Local\\Temp\\rustcSA49Jy\\symbols.o" 
+"<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpan
+ic_unwind-*,libcfg_if-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,l
+ibrustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libc
+ompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" 
+"ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\jrabb\\NEXUS_SOVEREI
+GN_PRIME\\NEURON_ENGINE\\target\\release\\build\\rayon-core-06b1f3b923251544\\build_script_build-
+06b1f3b923251544.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'ΓÉì
+          
+
+error: could not compile `ahash` (build script) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `rayon-core` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\jrabb\\AppData\\Local\\Temp\\rustcNV5ZYe\\symbols.o" 
+"<4 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpan
+ic_unwind-*,libcfg_if-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,l
+ibrustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libc
+ompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" 
+"ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\jrabb\\NEXUS_SOVEREI
+GN_PRIME\\NEURON_ENGINE\\target\\release\\build\\crossbeam-utils-8c5c370242fe82ea\\build_script_b
+uild-8c5c370242fe82ea.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'ΓÉì
+          
+
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\jrabb\\AppData\\Local\\Temp\\rustcNlC9p6\\symbols.o" 
+"<2 object files omitted>" "C:\\Users\\jrabb\\NEXUS_SOVEREIGN_PRIME\\NEURON_ENGINE\\target\\relea
+se\\deps/{libpkg_config-d1a49a088b01184d,libcc-effad489592da213,libfind_msvc_tools-7f8c58ec92158d
+c7,libshlex-3038f2e95db4a1d1,libvcpkg-7ef9f54ee56ad224}.rlib" "<sysroot>\\lib\\rustlib\\x86_64-pc
+-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libcfg_if-*,libwindows_targets-*,librustc_demangle
+-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspa
+ce_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "advapi32.lib" 
+"ole32.lib" "oleaut32.lib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" 
+"userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\jrabb\
+\NEXUS_SOVEREIGN_PRIME\\NEURON_ENGINE\\target\\release\\build\\libsqlite3-sys-406b181fde2475f4\\b
+uild_script_build-406b181fde2475f4.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'ΓÉì
+          
+
+error: could not compile `crossbeam-utils` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1181
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\jrabb\\AppData\\Local\\Temp\\rustcjEWJPE\\symbols.o" 
+"<6 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpan
+ic_unwind-*,libcfg_if-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,l
+ibrustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libc
+ompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" 
+"ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\jrabb\\NEXUS_SOVEREI
+GN_PRIME\\NEURON_ENGINE\\target\\release\\build\\zerocopy-2b11249980a27065\\build_script_build-2b
+11249980a27065.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" 
+"/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'ΓÉì
+          
+
+error: could not compile `libsqlite3-sys` (build script) due to 1 previous error
+error: could not compile `zerocopy` (build script) due to 1 previous error

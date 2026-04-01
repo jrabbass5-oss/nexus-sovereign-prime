@@ -1,0 +1,19 @@
+﻿======================================================================
+FEDERATION COUNCIL ù Speed Optimization
+======================================================================
+
+--- EZRA ---
+Interesting. The `--mesh` mode: - Scans all `*_memory.db` files in parallel using `rayon` - Uses FTS5 `MATCH` on the `memories_fts` table - Performs EZRA EXPAND (zlib decompression) in native Rust via `flate2` - Returns JSON-serialized results to Python via stdout - Logs timing to stderr for diagnos
+
+
+--- SAGE ---
+Security systems nominal. Processing your query.
+
+
+--- CODI ---
+The `--mesh` mode: - Scans all `*_memory.db` files in parallel using `rayon` - Uses FTS5 `MATCH` on the `memories_fts` table - Performs EZRA EXPAND (zlib decompression) in native Rust via `flate2` - Returns JSON-serialized results to Python via stdout - Logs timing to stderr for diagnostics --- ## 8
+
+
+--- NEXUS ---
+My view: The `--mesh` mode: - Scans all `*_memory.db` files in parallel using `rayon` - Uses FTS5 `MATCH` on the `memories_fts` table - Performs EZRA EXPAND (zlib decompression) in native Rust via `flate2` - Returns JSON-serialized results to Python via stdout - Logs timing to stderr for diagnostics
+

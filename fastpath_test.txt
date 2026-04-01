@@ -1,0 +1,40 @@
+﻿======================================================================
+REASONING ATTENTION TEST
+======================================================================
+  [GOOD] [ 100ms] EZRA: How do Python decorators work?
+          Python decorators are functions that wrap other functions to add behavior. Practically speaking, python async is built on coroutines. Operationally, Common decorators include @stat
+
+  [MISS] [5069ms] EZRA: What are the SOLID principles?
+          Systems up. Working on a response ù mesh is active.
+
+  [GOOD] [ 402ms] EZRA: How does error handling work in Rust vs Python?
+          Happy to dig into this. Rust uses Result and Option types ù no exceptions. And under the hood, error handling differs across languages. Operationally, JavaScript uses try/catch/fin
+
+  [GOOD] [  68ms] EZRA: How should REST APIs be designed?
+          Happy to dig into this. The database is scanning every row when it should be jumping to the answer.
+
+  [GOOD] [  77ms] EZRA: What is Big O of binary search?
+          Happy to dig into this. Scalability isn't about being big ù it's about being ready to grow without rebuilding.
+
+  [GOOD] [  83ms] EZRA: How does async await work in JavaScript?
+          async def creates a coroutine, await yields control. On the engineering side, python async is built on coroutines. Operationally, SQLAlchemy 2.0 supports async natively.
+
+  [MISS] [5035ms] EZRA: What is Rust's ownership model?
+          Systems up. Working on a response ù mesh is active.
+
+  [MISS] [5015ms] EZRA: What is functional programming?
+          Systems up. Working on a response ù mesh is active.
+
+  [GOOD] [  77ms] EZRA: How do hash tables work?
+          Hash tables achieve O(1) average lookup by computing an index from the key.
+
+  [GOOD] [  68ms] SAGE: What is defense in depth?
+          Worth considering: Defense in depth means layering multiple security controls so that if one fails, the next catches the threat. From a security standpoint, no single control is pe
+
+  [GOOD] [  98ms] AETHEREIA: What is the difference between knowledge and wisdom?
+          Interesting question. the difference between knowledge and wisdom is action. And creatively, wisdom requires context, timing, and the courage to act on what you know even when it's
+
+  [MISS] [5035ms] NEXUS: What makes a great leader?
+          I'm here, Jason. The mesh is processing ù give me a moment.
+
+Score: 8/12

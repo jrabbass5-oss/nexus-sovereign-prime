@@ -1,0 +1,8 @@
+{
+  "request_id": "monitor_56cb942a-5a2",
+  "status": "success",
+  "response": "Mock EZRA response to: 'MONITOR TEST' - [This is a simulated response. Real EZRA will be integrated soon]",
+  "processing_time_ms": 50,
+  "timestamp": "2025-12-18T09:27:49.358928",
+  "mode": "mock"
+}

@@ -1,0 +1,104 @@
+{
+  "name": "ezra-chat",
+  "displayName": "EZRA Direct Chat",
+  "description": "Direct communication plugin with EZRA AI Assistant in VS Code",
+  "version": "1.0.0",
+  "publisher": "Rabbass",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Chat",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:ezra.openChat",
+    "onView:ezraChat"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ezra.openChat",
+        "title": "Open EZRA Chat",
+        "category": "EZRA"
+      },
+      {
+        "command": "ezra.sendMessage",
+        "title": "Send Message to EZRA",
+        "category": "EZRA"
+      },
+      {
+        "command": "ezra.clearChat",
+        "title": "Clear Chat History",
+        "category": "EZRA"
+      },
+      {
+        "command": "ezra.toggleSidebar",
+        "title": "Toggle EZRA Sidebar",
+        "category": "EZRA"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ezra.openChat",
+        "key": "ctrl+shift+e",
+        "mac": "cmd+shift+e",
+        "when": "editorTextFocus"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "ezraChat",
+          "name": "EZRA Chat",
+          "icon": "media/ezra-icon.svg",
+          "contextualTitle": "EZRA Assistant"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ezra-container",
+          "title": "EZRA",
+          "icon": "media/ezra-icon.svg"
+        }
+      ]
+    },
+    "colors": [
+      {
+        "id": "ezra.backgroundColor",
+        "description": "EZRA background color",
+        "defaults": {
+          "dark": "#0a0a0a",
+          "light": "#ffffff"
+        }
+      },
+      {
+        "id": "ezra.textColor",
+        "description": "EZRA text color",
+        "defaults": {
+          "dark": "#00ff00",
+          "light": "#000000"
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run esbuild-base -- --minify",
+    "esbuild-base": "esbuild ./src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node",
+    "esbuild": "npm run esbuild-base -- --sourcemap",
+    "esbuild-watch": "npm run esbuild-base -- --sourcemap --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "esbuild": "^0.19.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}

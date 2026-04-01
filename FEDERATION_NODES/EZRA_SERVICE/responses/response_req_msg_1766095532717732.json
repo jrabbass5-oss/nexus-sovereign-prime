@@ -1,0 +1,12 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-20T14:05:31.327598",
+  "request_id": "req_msg_1766095532717732",
+  "status": "success",
+  "response": "Regarding 'YOU: fix the chat window so I can see your actual responses....' - I'm listening. What would you like to know?",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "Regarding 'YOU: fix the chat window so I can see your actual responses....' - I'm listening. What would you like to know?"
+  }
+}

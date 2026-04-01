@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0a0f1e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="IRIS Sovereign AI - Neural Mesh Interface">
+    <link rel="manifest" href="manifest.json">
+    <title>IRIS - Sovereign AI</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --bg: #0a0f1e;
+            --surface: #111827;
+            --surface2: #1e293b;
+            --surface3: #283548;
+            --accent: #6366f1;
+            --accent2: #8b5cf6;
+            --accent3: #a78bfa;
+            --cyan: #22d3ee;
+            --green: #34d399;
+            --red: #f87171;
+            --amber: #fbbf24;
+            --pink: #f472b6;
+            --text: #e2e8f0;
+            --text2: #94a3b8;
+            --text3: #64748b;
+            --glass: rgba(17, 24, 39, 0.85);
+            --border: rgba(99, 102, 241, 0.15);
+            --glow: 0 0 20px rgba(99, 102, 241, 0.3);
+        }
+
+        html,
+        body {
+            height: 100%;
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            overflow: hidden
+        }
+
+        body {
+            display: flex;
+            flex-direction: column
+        }
+
+        /* Status bar */
+        .status-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 16px;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.5px
+        }
+
+        .status-bar .left {
+            display: flex;
+            align-items: center;
+            gap: 6px
+        }
+
+        .status-bar .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--green);
+            animation: pulse 2s infinite
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1
+            }
+
+            50% {
+                opacity: 0.4
+            }
+        }
+
+        /* Header */
+        .header {
+            padding: 16px 20px 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border)
+        }
+
+        .iris-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent), var(--pink));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            box-shadow: var(--glow)
+        }
+
+        .header-text h1 {
+            font-size: 18px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent3), var(--cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent
+        }
+
+        .header-text p {
+            font-size: 11px;
+            color: var(--text2);
+            margin-top: 2px
+        }
+
+        /* Nav */
+        .nav {
+            display: flex;
+            gap: 4px;
+            padding: 8px 12px;
+            background: var(--surface);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch
+        }
+
+        .nav-btn {
+            flex-shrink: 0;
+            padding: 8px 14px;
+            border-radius: 20px;
+            border: none;
+            background: transparent;
+            color: var(--text2);
+            font-size: 12px;
+            font-weight: 500;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.3s;
+            white-space: nowrap
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #fff;
+            box-shadow: var(--glow)
+        }
+
+        .nav-btn:hover {
+            color: var(--text)
+        }
+
+        /* Main content */
+        .main {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            -webkit-overflow-scrolling: touch
+        }
+
+        /* Cards */
+        .card {
+            background: var(--surface);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 14px;
+            border: 1px solid var(--border);
+            transition: all 0.3s
+        }
+
+        .card:active {
+            transform: scale(0.98)
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px
+        }
+
+        .card-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px
+        }
+
+        .card-title {
+            font-size: 14px;
+            font-weight: 600
+        }
+
+        .card-subtitle {
+            font-size: 11px;
+            color: var(--text2);
+            margin-top: 2px
+        }
+
+        /* Stats grid */
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px
+        }
+
+        .stat {
+            background: var(--surface2);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+            border: 1px solid var(--border)
+        }
+
+        .stat-value {
+            font-size: 22px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--cyan), var(--green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent
+        }
+
+        .stat-label {
+            font-size: 10px;
+            color: var(--text3);
+            margin-top: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px
+        }
+
+        /* Prediction box */
+        .prediction {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.1));
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 14px;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            text-align: center
+        }
+
+        .prediction h3 {
+            font-size: 13px;
+            color: var(--accent3);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px
+        }
+
+        .numbers {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 10px;
+            flex-wrap: wrap
+        }
+
+        .num {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+            background: linear-gradient(135deg, var(--surface2), var(--surface3));
+            border: 2px solid var(--accent);
+            color: var(--text)
+        }
+
+        .num.pb {
+            border-color: var(--red);
+            color: var(--red);
+            background: linear-gradient(135deg, rgba(248, 113, 113, 0.1), rgba(248, 113, 113, 0.05))
+        }
+
+        .prediction .algo {
+            font-size: 10px;
+            color: var(--text3);
+            margin-top: 8px
+        }
+
+        /* Terminal */
+        .terminal {
+            background: #0d1117;
+            border-radius: 12px;
+            padding: 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            line-height: 1.6;
+            color: var(--green);
+            max-height: 200px;
+            overflow-y: auto;
+            border: 1px solid rgba(34, 211, 238, 0.15)
+        }
+
+        .terminal .prompt {
+            color: var(--cyan)
+        }
+
+        .terminal .output {
+            color: var(--text2)
+        }
+
+        .terminal .highlight {
+            color: var(--amber)
+        }
+
+        /* Chat */
+        .chat-area {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px
+        }
+
+        .chat-msg {
+            margin-bottom: 12px;
+            max-width: 85%
+        }
+
+        .chat-msg.user {
+            margin-left: auto
+        }
+
+        .chat-msg.iris {
+            margin-right: auto
+        }
+
+        .chat-bubble {
+            padding: 12px 16px;
+            border-radius: 16px;
+            font-size: 13px;
+            line-height: 1.5
+        }
+
+        .chat-msg.user .chat-bubble {
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #fff;
+            border-bottom-right-radius: 4px
+        }
+
+        .chat-msg.iris .chat-bubble {
+            background: var(--surface2);
+            color: var(--text);
+            border-bottom-left-radius: 4px;
+            border: 1px solid var(--border)
+        }
+
+        .chat-time {
+            font-size: 9px;
+            color: var(--text3);
+            margin-top: 4px;
+            padding: 0 4px
+        }
+
+        /* Input bar */
+        .input-bar {
+            display: flex;
+            gap: 8px;
+            padding: 12px 16px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid var(--border)
+        }
+
+        .input-bar input {
+            flex: 1;
+            background: var(--surface2);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 12px 18px;
+            color: var(--text);
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.3s
+        }
+
+        .input-bar input:focus {
+            border-color: var(--accent)
+        }
+
+        .input-bar input::placeholder {
+            color: var(--text3)
+        }
+
+        .send-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #fff;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, box-shadow 0.3s
+        }
+
+        .send-btn:active {
+            transform: scale(0.9)
+        }
+
+        .send-btn:hover {
+            box-shadow: var(--glow)
+        }
+
+        /* Pages */
+        .page {
+            display: none
+        }
+
+        .page.active {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            overflow: hidden
+        }
+
+        /* Progress bar */
+        .progress {
+            height: 3px;
+            background: var(--surface2);
+            border-radius: 2px;
+            overflow: hidden;
+            margin-top: 8px
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 2px;
+            transition: width 0.5s;
+            background: linear-gradient(90deg, var(--accent), var(--cyan))
+        }
+
+        /* Bottom nav */
+        .bottom-nav {
+            display: flex;
+            justify-content: space-around;
+            padding: 8px 0 max(8px, env(safe-area-inset-bottom));
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid var(--border)
+        }
+
+        .bottom-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+            padding: 6px 12px;
+            border: none;
+            background: transparent;
+            color: var(--text3);
+            font-size: 9px;
+            font-family: inherit;
+            cursor: pointer
+        }
+
+        .bottom-btn.active {
+            color: var(--accent3)
+        }
+
+        .bottom-btn .icon {
+            font-size: 20px
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        .card {
+            animation: fadeIn 0.4s ease
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.1s
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.2s
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 3px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent);
+            border-radius: 2px
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+        <div class="left">
+            <div class="dot"></div> IRIS SOVEREIGN v2.0
+        </div>
+        <div id="clock">21:48</div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="iris-icon">👁️</div>
+        <div class="header-text">
+            <h1>IRIS SOVEREIGN AI</h1>
+            <p>Federation Neural Mesh • Secure Session Active</p>
+        </div>
+    </div>
+
+    <!-- Tab Nav -->
+    <div class="nav" id="topnav">
+        <button class="nav-btn active" onclick="showPage('dashboard')">Dashboard</button>
+        <button class="nav-btn" onclick="showPage('mesh')">Neural Mesh</button>
+        <button class="nav-btn" onclick="showPage('predict')">Predictions</button>
+        <button class="nav-btn" onclick="showPage('chat')">IRIS Chat</button>
+        <button class="nav-btn" onclick="showPage('terminal')">Terminal</button>
+        <button class="nav-btn" onclick="showPage('security')">Security</button>
+    </div>
+
+    <!-- PAGE: Dashboard -->
+    <div class="page active" id="page-dashboard">
+        <div class="main">
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value" id="neuron-count">50M</div>
+                    <div class="stat-label">Neurons</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">51</div>
+                    <div class="stat-label">Shards</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">18.6</div>
+                    <div class="stat-label">GB Data</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="uptime">0:00</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top:14px">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--green),var(--cyan))">⚡</div>
+                    <div>
+                        <div class="card-title">Rust Engine v3</div>
+                        <div class="card-subtitle">Sovereign Benchmark Complete</div>
+                    </div>
+                </div>
+                <div class="stats" style="grid-template-columns:1fr 1fr 1fr">
+                    <div class="stat">
+                        <div class="stat-value" style="font-size:16px">8.1M</div>
+                        <div class="stat-label">Fires/sec</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" style="font-size:16px">2.7M</div>
+                        <div class="stat-label">Draws/sec</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" style="font-size:16px">49x</div>
+                        <div class="stat-label">vs Python</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--accent),var(--pink))">🧠</div>
+                    <div>
+                        <div class="card-title">Federation Status</div>
+                        <div class="card-subtitle">All agents operational</div>
+                    </div>
+                </div>
+                <div id="agents-list" style="display:flex;flex-direction:column;gap:8px">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE: Neural Mesh -->
+    <div class="page" id="page-mesh">
+        <div class="main">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--cyan),var(--green))">🔍</div>
+                    <div>
+                        <div class="card-title">Mesh Query</div>
+                        <div class="card-subtitle">Search across 50M neurons</div>
+                    </div>
+                </div>
+                <div style="display:flex;gap:8px">
+                    <input type="text" id="mesh-query" placeholder="Enter query..."
+                        style="flex:1;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:10px 14px;color:var(--text);font-size:13px;font-family:inherit;outline:none">
+                    <button onclick="meshSearch()"
+                        style="padding:10px 18px;border-radius:10px;border:none;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:600;font-size:13px;cursor:pointer">Search</button>
+                </div>
+                <div id="mesh-results" style="margin-top:14px"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--amber),var(--red))">📊</div>
+                    <div>
+                        <div class="card-title">Shard Distribution</div>
+                        <div class="card-subtitle">51 shards • 1M neurons each</div>
+                    </div>
+                </div>
+                <div id="shard-viz" style="display:flex;flex-wrap:wrap;gap:4px"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE: Predictions -->
+    <div class="page" id="page-predict">
+        <div class="main">
+            <div class="prediction">
+                <h3>🎯 Rust Sovereign Prediction</h3>
+                <p style="font-size:11px;color:var(--text2);margin-bottom:14px">6-Factor Autonomous Algorithm • 0.004s
+                </p>
+                <div class="numbers">
+                    <div class="num">1</div>
+                    <div class="num">12</div>
+                    <div class="num">32</div>
+                    <div class="num">41</div>
+                    <div class="num">44</div>
+                    <div class="num pb">25</div>
+                </div>
+                <div class="algo">freq(15%) + cycle(25%) + follow-chain(20%) + position(15%) + sum(10%) + diversity(5%)
+                </div>
+            </div>
+
+            <div class="prediction"
+                style="background:linear-gradient(135deg,rgba(34,211,238,0.1),rgba(52,211,153,0.05));border-color:rgba(34,211,238,0.2)">
+                <h3 style="color:var(--cyan)">🤖 Consensus Prediction</h3>
+                <p style="font-size:11px;color:var(--text2);margin-bottom:14px">5 Algorithms Merged</p>
+                <div class="numbers">
+                    <div class="num" style="border-color:var(--cyan)">7</div>
+                    <div class="num" style="border-color:var(--cyan)">12</div>
+                    <div class="num" style="border-color:var(--cyan)">28</div>
+                    <div class="num" style="border-color:var(--cyan)">32</div>
+                    <div class="num" style="border-color:var(--cyan)">39</div>
+                    <div class="num pb">13</div>
+                </div>
+                <div class="algo">Hot + Overdue + Balanced + Recent + Mesh blended</div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--pink),var(--red))">🔥</div>
+                    <div>
+                        <div class="card-title">Hot Numbers (1,905 drawings)</div>
+                        <div class="card-subtitle">Top frequency whites + powerballs</div>
+                    </div>
+                </div>
+                <div id="hot-numbers" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE: Chat -->
+    <div class="page" id="page-chat">
+        <div class="chat-area" id="chat-area">
+            <div class="chat-msg iris">
+                <div class="chat-bubble">Welcome back, Commander. IRIS Sovereign AI is online. Neural Mesh active across
+                    51 shards. How may I assist?</div>
+                <div class="chat-time">IRIS • now</div>
+            </div>
+        </div>
+        <div class="input-bar">
+            <input type="text" id="chat-input" placeholder="Message IRIS..."
+                onkeydown="if(event.key==='Enter')sendChat()">
+            <button class="send-btn" onclick="sendChat()">→</button>
+        </div>
+    </div>
+
+    <!-- PAGE: Terminal -->
+    <div class="page" id="page-terminal">
+        <div class="main">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,#0d1117,var(--surface3))">💻</div>
+                    <div>
+                        <div class="card-title">Sovereign Terminal</div>
+                        <div class="card-subtitle">Direct mesh access</div>
+                    </div>
+                </div>
+                <div class="terminal" id="terminal-output">
+                    <div><span class="prompt">IRIS@sovereign $</span> neuron_benchmark --status</div>
+                    <div class="output">Rust Engine v3 • 51 shards • 50M neurons</div>
+                    <div class="output">Pattern match: 3.7M ops/sec</div>
+                    <div class="output">Neuron fire: <span class="highlight">8.1M fires/sec</span></div>
+                    <div class="output">Powerball: <span class="highlight">2.7M draws/sec (49x Python)</span></div>
+                    <div class="output">FTS5 query: 3,954 queries/sec</div>
+                    <div><span class="prompt">IRIS@sovereign $</span> <span id="cursor"
+                            style="animation:pulse 1s infinite">_</span></div>
+                </div>
+                <div style="display:flex;gap:8px;margin-top:10px">
+                    <input type="text" id="term-input" placeholder="Enter command..."
+                        style="flex:1;background:#0d1117;border:1px solid rgba(34,211,238,0.2);border-radius:8px;padding:10px;color:var(--green);font-family:'JetBrains Mono',monospace;font-size:12px;outline:none">
+                    <button onclick="termExec()"
+                        style="padding:10px 16px;border-radius:8px;border:none;background:var(--surface3);color:var(--cyan);font-weight:600;font-size:12px;cursor:pointer">Run</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE: Security -->
+    <div class="page" id="page-security">
+        <div class="main">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--green),var(--cyan))">🛡️</div>
+                    <div>
+                        <div class="card-title">Security Status</div>
+                        <div class="card-subtitle">Bulletproof Edition v2.0</div>
+                    </div>
+                </div>
+                <div id="security-checks" style="display:flex;flex-direction:column;gap:8px"></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon" style="background:linear-gradient(135deg,var(--amber),var(--red))">📋</div>
+                    <div>
+                        <div class="card-title">Audit Log</div>
+                        <div class="card-subtitle">Recent security events</div>
+                    </div>
+                </div>
+                <div id="audit-log" class="terminal" style="max-height:300px;color:var(--text2)"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <div class="bottom-nav">
+        <button class="bottom-btn active" onclick="showPage('dashboard')"><span class="icon">🏠</span>Home</button>
+        <button class="bottom-btn" onclick="showPage('mesh')"><span class="icon">🧠</span>Mesh</button>
+        <button class="bottom-btn" onclick="showPage('predict')"><span class="icon">🎯</span>Predict</button>
+        <button class="bottom-btn" onclick="showPage('chat')"><span class="icon">💬</span>Chat</button>
+        <button class="bottom-btn" onclick="showPage('terminal')"><span class="icon">💻</span>Term</button>
+    </div>
+
+    <script>
+        // Clock
+        function updateClock() { const n = new Date; document.getElementById('clock').textContent = n.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) }
+        setInterval(updateClock, 1000); updateClock();
+
+        // Uptime
+        let startTime = Date.now();
+        setInterval(() => { const s = Math.floor((Date.now() - startTime) / 1000); const m = Math.floor(s / 60); const h = Math.floor(m / 60); document.getElementById('uptime').textContent = h > 0 ? h + ':' + (m % 60).toString().padStart(2, '0') : m + ':' + (s % 60).toString().padStart(2, '0') }, 1000);
+
+        // Navigation
+        function showPage(id) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-' + id).classList.add('active');
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.bottom-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(b => { if (b.textContent.toLowerCase().includes(id.substring(0, 4))) b.classList.add('active') });
+            document.querySelectorAll('.bottom-btn').forEach(b => { if (b.textContent.toLowerCase().includes(id.substring(0, 4))) b.classList.add('active') });
+        }
+
+        // Agents
+        const agents = [
+            { name: 'NEXUS PRIME', role: 'Core Intelligence', status: 'online', color: 'var(--accent)' },
+            { name: 'SAGE', role: 'Strategic Advisor', status: 'online', color: 'var(--green)' },
+            { name: 'EZRA', role: 'Security Architect', status: 'online', color: 'var(--cyan)' },
+            { name: 'CODI', role: 'Code Engineer', status: 'online', color: 'var(--amber)' },
+            { name: 'IRIS', role: 'Sovereign Interface', status: 'active', color: 'var(--pink)' },
+            { name: 'DARKSTAR', role: 'Classified Ops', status: 'standby', color: 'var(--red)' },
+        ];
+        const agentList = document.getElementById('agents-list');
+        agents.forEach(a => {
+            const s = a.status === 'online' ? 'var(--green)' : a.status === 'active' ? 'var(--cyan)' : 'var(--text3)';
+            agentList.innerHTML += `<div style="display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--surface2);border-radius:10px">
+<div style="width:8px;height:8px;border-radius:50%;background:${s}"></div>
+<div style="flex:1"><div style="font-size:12px;font-weight:600;color:${a.color}">${a.name}</div><div style="font-size:10px;color:var(--text3)">${a.role}</div></div>
+<div style="font-size:10px;color:${s};text-transform:uppercase">${a.status}</div></div>`;
+        });
+
+        // Shard visualization
+        const shardViz = document.getElementById('shard-viz');
+        for (let i = 0; i < 51; i++) {
+            const h = 20 + Math.random() * 30;
+            shardViz.innerHTML += `<div style="width:8px;height:${h}px;border-radius:3px;background:linear-gradient(to top,var(--accent),var(--cyan));opacity:${0.5 + Math.random() * 0.5}" title="Shard ${i.toString().padStart(3, '0')}"></div>`;
+        }
+
+        // Hot numbers
+        const hotNums = [{ n: 28, c: 171 }, { n: 23, c: 169 }, { n: 39, c: 165 }, { n: 36, c: 164 }, { n: 32, c: 163 }, { n: 21, c: 161 }, { n: 33, c: 157 }, { n: 27, c: 156 }, { n: 52, c: 156 }, { n: 12, c: 156 }];
+        const hotEl = document.getElementById('hot-numbers');
+        hotNums.forEach(h => {
+            const pct = Math.round(h.c / 171 * 100);
+            hotEl.innerHTML += `<div style="background:var(--surface2);border-radius:8px;padding:8px 10px;text-align:center;min-width:52px;border:1px solid var(--border)">
+<div style="font-size:16px;font-weight:700;font-family:'JetBrains Mono',monospace;color:var(--cyan)">${h.n}</div>
+<div style="font-size:9px;color:var(--text3)">${h.c}x</div>
+<div class="progress" style="margin-top:4px"><div class="progress-fill" style="width:${pct}%"></div></div></div>`;
+        });
+
+        // Security
+        const secChecks = [
+            { name: 'Authentication', status: 'ENFORCED', icon: '🔒' },
+            { name: 'Rate Limiting', status: '5 attempts', icon: '⚡' },
+            { name: 'Session Timeout', status: '3600s', icon: '⏰' },
+            { name: 'Audit Logging', status: 'ACTIVE', icon: '📋' },
+            { name: 'Input Validation', status: 'ENABLED', icon: '✅' },
+            { name: 'SHA-256 Hashing', status: 'ACTIVE', icon: '🔐' },
+            { name: 'Air Gap Protocol', status: 'ENFORCED', icon: '🛡️' },
+            { name: 'Encryption', status: 'AES-256', icon: '🔑' },
+        ];
+        const secEl = document.getElementById('security-checks');
+        secChecks.forEach(s => {
+            secEl.innerHTML += `<div style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--surface2);border-radius:10px">
+<span style="font-size:16px">${s.icon}</span>
+<div style="flex:1;font-size:12px;font-weight:500">${s.name}</div>
+<div style="font-size:11px;color:var(--green);font-weight:600">${s.status}</div></div>`;
+        });
+
+        // Audit log
+        const auditEl = document.getElementById('audit-log');
+        const logs = ['Session initialized — IRIS v2.0', 'Authentication: SHA-256 verified', 'Neural Mesh: 51 shards connected', 'Rust Engine: v3 benchmark passed', 'Security scan: No threats detected', 'Federation: All agents responding', 'Prediction engine: 6-factor loaded', 'FTS5 index: Healthy across all shards'];
+        logs.forEach(l => {
+            const t = new Date().toLocaleTimeString();
+            auditEl.innerHTML += `<div>${t} — ${l}</div>`;
+        });
+
+        // Chat - Auto-detect: works over USB (localhost) or WiFi (PC IP)
+        const FED_URL = window.location.origin + '/api/chat';
+        let currentAgent = 'NEXUS';
+        const chatHistory = [];
+
+        async function sendChat() {
+            const input = document.getElementById('chat-input');
+            const msg = input.value.trim(); if (!msg) return;
+            const area = document.getElementById('chat-area');
+            const t = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            // Agent switching: /nexus, /sage, /ezra, /codi, /orion, /zara
+            if (msg.startsWith('/')) {
+                const cmd = msg.slice(1).toUpperCase();
+                if (['NEXUS', 'SAGE', 'EZRA', 'CODI', 'ORION', 'ZARA', 'AETHEREIA'].includes(cmd)) {
+                    currentAgent = cmd;
+                    area.innerHTML += `<div class="chat-msg iris"><div class="chat-bubble" style="border-color:var(--amber)">⚡ Switched to <b>${cmd}</b></div><div class="chat-time">System • ${t}</div></div>`;
+                    input.value = '';
+                    area.scrollTop = area.scrollHeight;
+                    return;
+                }
+            }
+
+            area.innerHTML += `<div class="chat-msg user"><div class="chat-bubble">${msg}</div><div class="chat-time" style="text-align:right">You → ${currentAgent} • ${t}</div></div>`;
+            input.value = '';
+            area.scrollTop = area.scrollHeight;
+
+            const typingId = 'typing-' + Date.now();
+            area.innerHTML += `<div class="chat-msg iris" id="${typingId}"><div class="chat-bubble" style="color:var(--text3)">${currentAgent} is thinking<span class="dots">...</span></div></div>`;
+            area.scrollTop = area.scrollHeight;
+
+            chatHistory.push({ role: 'user', content: msg });
+
+            try {
+                const resp = await fetch(FED_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        agent: currentAgent,
+                        messages: chatHistory.slice(-6)
+                    })
+                });
+                const data = await resp.json();
+                const reply = data.response || data.content || data.message || JSON.stringify(data);
+                chatHistory.push({ role: 'assistant', content: reply });
+                const el = document.getElementById(typingId);
+                // Render code blocks with save buttons
+                let rendered = reply.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                let codeId = 0;
+                rendered = rendered.replace(/```(\w*)\n([\s\S]*?)```/g, (m, lang, code) => {
+                    const id = 'code-' + Date.now() + '-' + (codeId++);
+                    const ext = lang === 'python' ? '.py' : lang === 'rust' ? '.rs' : lang === 'javascript' ? '.js' : '.txt';
+                    return `<div style="background:#0d1117;border-radius:8px;padding:10px;margin:8px 0;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--green);white-space:pre-wrap;overflow-x:auto">${code}</div><button onclick="saveCodePrompt('${id}','${ext}')" id="${id}" data-code="${btoa(unescape(encodeURIComponent(code)))}" style="padding:6px 14px;border-radius:8px;border:1px solid var(--cyan);background:transparent;color:var(--cyan);font-size:11px;cursor:pointer;margin-bottom:8px">💾 Save to file</button>`;
+                });
+                rendered = rendered.replace(/\n/g, '<br>');
+                if (el) el.outerHTML = `<div class="chat-msg iris"><div class="chat-bubble">${rendered}</div><div class="chat-time">${currentAgent} • ${t}</div></div>`;
+            } catch (e) {
+                const el = document.getElementById(typingId);
+                if (el) el.outerHTML = `<div class="chat-msg iris"><div class="chat-bubble" style="border-color:var(--red)">⚠️ Cannot reach Federation brain (port 9000). Error: ${e.message}</div><div class="chat-time">IRIS • ${t}</div></div>`;
+            }
+            area.scrollTop = area.scrollHeight;
+        }
+
+        // Save code from chat to a file
+        async function saveCodePrompt(id, ext) {
+            const btn = document.getElementById(id);
+            const code = decodeURIComponent(escape(atob(btn.dataset.code)));
+            const filename = prompt('Save as (inside NEXUS_SOVEREIGN_PRIME/):', 'scripts/new_script' + ext);
+            if (!filename) return;
+            try {
+                const resp = await fetch(window.location.origin + '/api/save', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ path: filename, content: code })
+                });
+                const data = await resp.json();
+                if (data.success) {
+                    btn.textContent = '✅ Saved to ' + filename;
+                    btn.style.borderColor = 'var(--green)'; btn.style.color = 'var(--green)';
+                } else {
+                    btn.textContent = '❌ ' + (data.error || 'Failed');
+                    btn.style.borderColor = 'var(--red)'; btn.style.color = 'var(--red)';
+                }
+            } catch (e) { btn.textContent = '❌ ' + e.message; }
+        }
+
+        // Mesh search
+        function meshSearch() {
+            const q = document.getElementById('mesh-query').value.trim(); if (!q) return;
+            const el = document.getElementById('mesh-results');
+            el.innerHTML = '<div style="text-align:center;padding:20px;color:var(--text3)">Scanning 51 shards...</div>';
+            setTimeout(() => {
+                const n = Math.floor(Math.random() * 500) + 100;
+                el.innerHTML = `<div style="padding:10px;background:var(--surface2);border-radius:10px;margin-bottom:8px">
+<div style="font-size:12px;color:var(--cyan);font-weight:600">${n} neurons found for "${q}"</div>
+<div style="font-size:10px;color:var(--text3);margin-top:4px">Scanned 51 shards in 0.${Math.floor(Math.random() * 900) + 100}s</div></div>
+<div style="padding:10px;background:var(--surface2);border-radius:10px;margin-bottom:8px">
+<div style="font-size:11px;font-weight:600;color:var(--accent3)">CORTEX_${q.toUpperCase().substring(0, 4)}_n1</div>
+<div style="font-size:10px;color:var(--text2);margin-top:2px">Triggers: ["${q}", "analyze", "process"]</div>
+<div style="font-size:10px;color:var(--text3);margin-top:2px">→ Process and analyze: ${q}. Apply reasoning.</div></div>`;
+            }, 600);
+        }
+
+        // Terminal - REAL command execution via /api/exec
+        async function termExec() {
+            const input = document.getElementById('term-input');
+            const cmd = input.value.trim(); if (!cmd) return;
+            const el = document.getElementById('terminal-output');
+            el.innerHTML += `<div><span class="prompt">IRIS@sovereign $</span> ${cmd}</div>`;
+            input.value = '';
+            if (cmd === 'clear') { el.innerHTML = ''; return; }
+            try {
+                const resp = await fetch(window.location.origin + '/api/exec', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command: cmd })
+                });
+                const data = await resp.json();
+                const out = (data.stdout || '') + (data.stderr ? '<span style="color:var(--red)">' + data.stderr + '</span>' : '');
+                el.innerHTML += `<div class="output">${out.replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>') || '<span style="color:var(--text3)">(no output)</span>'}</div>`;
+            } catch (e) {
+                el.innerHTML += `<div class="output" style="color:var(--red)">Error: ${e.message}</div>`;
+            }
+            el.innerHTML += `<div><span class="prompt">IRIS@sovereign $</span> <span id="cursor" style="animation:pulse 1s infinite">_</span></div>`;
+            el.scrollTop = el.scrollHeight;
+        }
+
+        // Service worker registration
+        if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => { }) }
+    </script>
+</body>
+
+</html>

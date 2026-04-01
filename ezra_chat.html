@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EZRA Direct Chat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0d0d2b, #1a1a40);
+      color: #e0e0ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .chat-container {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 12px;
+      width: 420px;
+      max-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+    }
+    .header {
+      padding: 1rem;
+      background: rgba(255,255,255,0.12);
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+    .messages {
+      flex: 1;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    .msg {
+      margin-bottom: 0.8rem;
+      line-height: 1.4;
+    }
+    .msg.user { color: #a0e0ff; }
+    .msg.agent { color: #ffb380; }
+    .input-area {
+      display: flex;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+    .input-area input {
+      flex: 1;
+      padding: 0.8rem;
+      border: none;
+      background: transparent;
+      color: #e0e0ff;
+      font-size: 1rem;
+    }
+    .input-area button {
+      padding: 0 1rem;
+      border: none;
+      background: #ff7f50;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .input-area button:hover { background: #ff5722; }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="header">🛠️ EZRA – Direct LLM Chat</div>
+    <div class="messages" id="msgBox"></div>
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Ask EZRA..." autocomplete="off" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+  <script>
+    const msgBox = document.getElementById('msgBox');
+    const input = document.getElementById('userInput');
+
+    function appendMessage(text, role) {
+      const div = document.createElement('div');
+      div.className = 'msg ' + (role === 'user' ? 'user' : 'agent');
+      div.textContent = text;
+      msgBox.appendChild(div);
+      msgBox.scrollTop = msgBox.scrollHeight;
+    }
+
+    async function sendMessage() {
+      const text = input.value.trim();
+      if (!text) return;
+      appendMessage(text, 'user');
+      input.value = '';
+      try {
+        const payload = JSON.stringify({ agent: 'EZRA', message: text });
+        const resp = await fetch('http://127.0.0.1:9000/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+        });
+        const data = await resp.json();
+        const reply = data.content || data.response || '...';
+        appendMessage(reply, 'agent');
+      } catch (e) {
+        appendMessage('Error contacting IDE server.', 'agent');
+      }
+    }
+    // Allow Enter key to send
+    input.addEventListener('keypress', e => { if (e.key === 'Enter') sendMessage(); });
+  </script>
+</body>
+</html>

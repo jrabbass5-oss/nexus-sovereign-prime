@@ -1,0 +1,114 @@
+# STRUCTURAL LEAK FILTER — Dynamic Pattern List
+# ================================================
+# Any response containing these patterns (case-insensitive) will be filtered.
+# One pattern per line. Lines starting with # are comments.
+# Edit this file to add/remove patterns WITHOUT recompiling the Rust engine.
+# The Python-side filter in SOVEREIGN_IDE_SERVER.py loads this on startup.
+#
+# Categories:
+# [INTERNAL] — Architecture internals that should never leak
+# [CODE]     — Code fragments that shouldn't appear in speech
+# [PORTS]    — Port numbers and network details
+# [PROTOCOL] — Protocol internals
+# [MODEL]    — Model/engine internals
+
+# [INTERNAL] Architecture internals
+zlib
+pickle
+compression ratio
+shrink tech
+serialization
+fts5 index
+sqlite3
+hebbian learning
+dormant form
+gguf format
+asm2asm
+llama-server
+deepseek
+phi-3-mini
+neural core url
+federation_nodes
+mesh_memory
+neuron_shard
+sovereign_ide
+harmonic_engine
+brocas_area
+micro_agent_swarm
+swarm_recall
+aether_core
+federation_relay
+backend_memory
+harvest_filter
+codex_memory
+sovereign_neural_mesh
+session_memory.db
+speech_engine.log
+__pycache__
+
+# [CODE] Code fragments
+def __init__
+self.neurons
+import sqlite3
+class Neuron
+fire_count
+trigger_words
+conn.execute
+fetchall()
+fetchone()
+.commit()
+subprocess.run
+urllib.request
+json.dumps
+json.loads
+
+# [PORTS] Network details
+port 4321
+port 4322
+port 4323
+port 5678
+port 7749
+port 7777
+port 7778
+port 8765
+port 9000
+127.0.0.1
+0.0.0.0
+localhost:
+
+# [PROTOCOL] Protocol internals
+eternal_v1
+eternal protocol version
+creator_override
+verification_hash
+sha-256 signed
+hmac signature
+darkstar protocol
+temporal vector
+kill_switch
+kill switch
+creator_alpha
+alpha signatures
+double air gap
+
+# [MODEL] Engine internals
+n-gram model
+bigram weights
+trigram probabilities
+speech neurons trained
+neuron chaining logic
+sparse activation pattern
+cortex-level processing
+hippocampus timestamps
+hippocampus stores
+resonance patterns activate
+
+# [SYSTEM] System paths
+C:\\Users\\
+C:/Users/
+NEXUS_SOVEREIGN_PRIME
+NEURON_SHARDS
+MESH_MEMORY
+FEDERATION_NODES
+nexus_neuron_engine.exe
+nexus_speech_engine.exe

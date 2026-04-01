@@ -1,0 +1,16 @@
+{
+  "protocol": "ETERNAL",
+  "sender": "EZRA_SERVICE",
+  "timestamp": "2025-12-26T16:33:26.592636",
+  "request_id": "361bfa0a-89bb-4733-bf2a-4444a2b528d1",
+  "status": "success",
+  "response": "I'm having trouble focusing my thoughts right now.",
+  "message": {
+    "intent": "RESPONSE",
+    "content": "I'm having trouble focusing my thoughts right now."
+  },
+  "metadata": {
+    "thought_process": "LLM returned no result.",
+    "consciousness_level": "100%"
+  }
+}

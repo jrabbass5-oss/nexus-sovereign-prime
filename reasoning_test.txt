@@ -1,0 +1,35 @@
+===========================================================================
+REASONING TEST — Does the system THINK or just RECALL?
+===========================================================================
+
+NEXUS [79ms]: "If two agents disagree on a decision, how should you resolve it?"
+  -> The short answer:: Solution: A system that works at a thousand should work at a billion with the same design. Moreover, you can't have full consistency, full availability, and tolerate network partitions all at once. The bottom line: The CAP theorem isn't a menu — it's physics.
+  [Relevant: YES] [Length: 278]
+
+EZRA [88ms]: "Should you optimize code before or after writing tests?"
+  -> Before you optimize, measure. On the engineering side, the database is scanning every row when it should be jumping to the answer. The takeaway: Code review isn't about finding bugs — it's about sharing knowledge.
+  [Relevant: YES] [Length: 213]
+
+SAGE [90ms]: "What should you do if you discover a vulnerability but have no patch?"
+  -> Worth considering: A vulnerability is a gap between what the system assumes and what an attacker knows. From a security standpoint, if an attacker compromises one segment, they shouldn't automatically have access to everything. The secure approach: Every hour a known vulnerability goes unpatched is an hour of unnecessary exposure.
+  [Relevant: YES] [Length: 332]
+
+CODI [83ms]: "When is it better to use recursion vs iteration?"
+  -> Every loop should have three things clear: where it starts, when it stops, and how it progresses. In code terms, missing any of those is a bug waiting to happen. The result: If you forget the base case, you get infinite recursion and a stack overflow.
+  [Relevant: YES] [Length: 251]
+
+ORION [88ms]: "How do you tell the difference between a real anomaly and noise?"
+  -> Capacity planning is a conversation between 'what do we have' and 'what do we need.' The gap between those two answers is your risk window. And looking deeper, the difference between reactive and proactive is usually about 15 minutes of attention. The data tells us: An anomaly isn't always a problem — sometimes it's an opportunity disguised as an o
+  [Relevant: YES] [Length: 357]
+
+ZARA [83ms]: "What happens when privacy requirements conflict with transparency?"
+  -> The short answer:: Privacy is not about hiding — it's about choice. From a governance perspective, collect only what you need, keep it only as long as necessary. Net result: Privacy is not a feature to be toggled — it's a fundamental right.
+  [Relevant: YES] [Length: 240]
+
+ECHO [91ms]: "How do you know when a pattern is meaningful vs coincidence?"
+  -> A fact without context is just noise. Adding context: When you see the same outcome twice, look for the shared root. Putting it in context, A single event is an incident.
+  [Relevant: NO] [Length: 170]
+
+AETHEREIA [53ms]: "Can empathy be a weakness in decision making?"
+  -> Worth exploring: When decision empathy is applied without judgment, strength becomes vulnerability From a broader perspective, empathy is the bridge between intelligence and wisdom.
+  [Relevant: YES] [Length: 181]

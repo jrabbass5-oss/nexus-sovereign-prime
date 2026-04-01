@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS SOVEREIGN BRIDGE v7.5 (AUDIO)</title>
+    <style>
+        :root {
+            --bg-deep: #050505;
+            --bg-panel: #0a0a0f;
+            --accent-nexus: #00ff9f;
+            /* Sovereign Green */
+            --accent-sage: #ff3333;
+            /* Security Red */
+            --accent-ezra: #00d4ff;
+            /* Tech Blue */
+            --accent-zara: #a64dff;
+            /* Royal Purple */
+            --accent-core: #ffffff;
+            /* Pure White */
+            --text-muted: #666666;
+            --font-mono: 'Consolas', 'Monaco', 'Courier New', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--accent-nexus);
+            font-family: var(--font-mono);
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- HEADER --- */
+        .top-bar {
+            background: #111;
+            border-bottom: 1px solid #333;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 50px;
+            flex-shrink: 0;
+            user-select: none;
+        }
+
+        .system-title {
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: var(--accent-nexus);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .audio-controls {
+            display: flex;
+            gap: 10px;
+        }
+
+        .icon-btn {
+            background: #222;
+            border: 1px solid #333;
+            color: #888;
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 16px;
+            min-width: 40px;
+        }
+
+        .icon-btn.active {
+            color: var(--accent-nexus);
+            border-color: var(--accent-nexus);
+        }
+
+        .icon-btn.speaking {
+            color: #ff3333;
+            border-color: #ff3333;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        /* --- MAIN LAYOUT --- */
+        .main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        /* --- SIDEBAR --- */
+        .sidebar {
+            width: 220px;
+            background: var(--bg-panel);
+            border-right: 1px solid #333;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        .sidebar-header {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .agent-btn {
+            background: transparent;
+            border: 1px solid #333;
+            color: #888;
+            padding: 12px 15px;
+            text-align: left;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .agent-btn:hover {
+            background: #1a1a1a;
+            border-color: #555;
+            color: #fff;
+        }
+
+        .agent-btn.active {
+            background: #1a1a1a;
+            border-color: currentColor;
+            font-weight: bold;
+            box-shadow: inset 2px 0 0 currentColor;
+        }
+
+        /* --- CHAT STREAM --- */
+        .chat-stream {
+            flex: 1;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            overflow-y: auto;
+            scroll-behavior: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .log-entry {
+            padding: 8px 10px;
+            border-left: 2px solid transparent;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #ccc;
+            animation: fadeIn 0.1s ease-out;
+            word-wrap: break-word;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(2px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .log-entry:hover {
+            background: #0e0e0e;
+        }
+
+        .log-entry.USER {
+            border-left-color: var(--accent-nexus);
+            color: #fff;
+            background: rgba(0, 255, 159, 0.05);
+        }
+
+        .log-entry.NEXUS {
+            border-left-color: var(--accent-core);
+            color: var(--accent-nexus);
+        }
+
+        .log-entry.SAGE {
+            border-left-color: var(--accent-sage);
+            color: #ff9999;
+        }
+
+        .log-entry.EZRA {
+            border-left-color: var(--accent-ezra);
+            color: #99e6ff;
+        }
+
+        .log-entry.DARKSTAR {
+            border-left-color: #333;
+            color: #888;
+            background: rgba(10, 10, 10, 0.8);
+            font-family: 'Courier New', monospace;
+        }
+
+        .log-entry.SYSTEM {
+            color: var(--text-muted);
+            font-style: italic;
+            font-size: 11px;
+            padding-left: 12px;
+        }
+
+        .timestamp {
+            display: inline-block;
+            width: 70px;
+            color: #444;
+            font-size: 11px;
+            user-select: none;
+        }
+
+        .sender-tag {
+            display: inline-block;
+            font-weight: bold;
+            margin-right: 10px;
+            min-width: 80px;
+        }
+
+        /* --- INPUT AREA --- */
+        .input-area {
+            background: var(--bg-panel);
+            border-top: 1px solid #333;
+            padding: 15px;
+            display: flex;
+            gap: 10px;
+            flex-shrink: 0;
+            align-items: flex-end;
+        }
+
+        textarea {
+            flex: 1;
+            background: #111;
+            border: 1px solid #333;
+            color: #fff;
+            padding: 10px;
+            font-family: var(--font-mono);
+            font-size: 13px;
+            resize: none;
+            height: 50px;
+            outline: none;
+        }
+
+        textarea:focus {
+            border-color: var(--accent-nexus);
+        }
+
+        button.send-btn {
+            width: 80px;
+            height: 50px;
+            background: #111;
+            border: 1px solid var(--accent-nexus);
+            color: var(--accent-nexus);
+            font-family: var(--font-mono);
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button.send-btn:hover {
+            background: var(--accent-nexus);
+            color: #000;
+        }
+
+        button.mic-btn {
+            width: 50px;
+            height: 50px;
+            background: #111;
+            border: 1px solid #444;
+            color: #888;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button.mic-btn.active {
+            border-color: #ff3333;
+            color: #ff3333;
+            background: rgba(255, 51, 51, 0.1);
+            animation: pulse 1s infinite;
+        }
+
+        /* --- SCROLLBAR --- */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #222;
+            border: 2px solid #050505;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="system-title">
+            <span>⚡ NEXUS SOVEREIGN BRIDGE</span>
+            <span style="font-weight:normal; opacity:0.5;">|</span>
+            <span id="current-target-display" style="color:white;">NEXUS CORE</span>
+        </div>
+        <div class="audio-controls">
+            <button id="tts-toggle" class="icon-btn active" onclick="toggleTTS()" title="Text-to-Speech">🔊</button>
+            <div id="status-indicator" style="font-size:12px; color:#444; align-self:center;">READY</div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <!-- AGENT SELECTOR -->
+        <div class="sidebar">
+            <div class="sidebar-header">Direct Link Channel</div>
+            <button class="agent-btn active" style="color: var(--accent-core)"
+                onclick="switchAgent('NEXUS')"><span>👑</span> NEXUS CORE</button>
+            <button class="agent-btn" style="color: #d4af37" onclick="switchAgent('AETHEREIA')"><span>✨</span> AETHEREIA
+                (Sage)</button>
+            <button class="agent-btn" style="color: var(--accent-sage)" onclick="switchAgent('SAGE')"><span>🛡️</span>
+                SAGE (Sec)</button>
+            <button class="agent-btn" style="color: var(--accent-ezra)" onclick="switchAgent('EZRA')"><span>🛠️</span>
+                EZRA (Tech)</button>
+            <button class="agent-btn" style="color: var(--accent-zara)" onclick="switchAgent('ZARA')"><span>⚖️</span>
+                ZARA (Gov)</button>
+            <button class="agent-btn" style="color: #ffaa00" onclick="switchAgent('ORION')"><span>⚔️</span> ORION
+                (Ops)</button>
+            <button class="agent-btn" style="color: #aaaaaa" onclick="switchAgent('ECHO')"><span>📡</span> ECHO
+                (Comms)</button>
+            <button class="agent-btn" style="color: #444444; border-color: #444;"
+                onclick="switchAgent('DARKSTAR')"><span>⚫</span> DARKSTAR
+                (SysOp)</button>
+        </div>
+
+        <!-- MESSAGE STREAM -->
+        <div id="terminal-output" class="chat-stream">
+            <div class="log-entry SYSTEM">
+                <span class="timestamp">[SYSTEM]</span>
+                <span class="content">Initializing Secure Sovereign Uplink (v7.5 AUDIO ENABLED)...</span>
+            </div>
+            <div class="log-entry SYSTEM">
+                <span class="timestamp">[SYSTEM]</span>
+                <span class="content">Channel Open. Using Web Speech API for I/O.</span>
+            </div>
+            <!-- Messages go here -->
+        </div>
+    </div>
+
+    <!-- INPUT -->
+    <div class="input-area">
+        <button id="mic-btn" class="mic-btn" onclick="toggleSTT()" title="Voice Input (Microphone)">🎤</button>
+        <textarea id="user-input" placeholder="Enter command or speak..." spellcheck="false"></textarea>
+        <button class="send-btn" onclick="commitMessage()">SEND</button>
+    </div>
+
+    <script>
+        // CONFIG
+        const API_URL = 'http://localhost:7777/api';
+        const RELAY_URL = 'http://localhost:8765'; // Federation RelaySTATE
+        let TTS_ENABLED = true;
+        let RECOGNITION = null;
+        let IS_LISTENING = false;
+
+        // DOM ELEMENTS
+        const terminal = document.getElementById('terminal-output');
+        const inputField = document.getElementById('user-input');
+        const ttsBtn = document.getElementById('tts-toggle');
+        const micBtn = document.getElementById('mic-btn');
+        const statusInd = document.getElementById('status-indicator');
+        const targetDisplay = document.getElementById('current-target-display');
+
+        // --- LIFECYCLE ---
+        window.onload = () => {
+            initSpeechRecognition();
+            inputField.focus();
+        };
+
+        // --- SPEECH TO TEXT (STT) ---
+        function initSpeechRecognition() {
+            if ('webkitSpeechRecognition' in window) {
+                RECOGNITION = new webkitSpeechRecognition();
+                RECOGNITION.continuous = false; // We handle reliability manually
+                RECOGNITION.interimResults = false;
+
+                RECOGNITION.onstart = () => {
+                    IS_LISTENING = true;
+                    micBtn.classList.add('active');
+                    statusInd.innerText = "LISTENING...";
+                    statusInd.style.color = "#ff3333";
+                };
+
+                RECOGNITION.onend = () => {
+                    // Check if we manually stopped it or if it just finished a sentence
+                    if (should_be_listening) {
+                        try { RECOGNITION.start(); } catch (e) { }
+                    } else {
+                        IS_LISTENING = false;
+                        micBtn.classList.remove('active');
+                        statusInd.innerText = "READY";
+                        statusInd.style.color = "#444";
+                    }
+                };
+
+                RECOGNITION.onerror = (event) => {
+                    console.error("Speech Recognition Error:", event.error);
+                    if (event.error === 'not-allowed') {
+                        statusInd.innerText = "MIC BLOCKED";
+                        statusInd.style.color = "red";
+                        logSystem("ERROR: Microphone access denied. Check your browser settings.");
+                    } else if (event.error === 'no-speech') {
+                        // Ignore 'no-speech' in continuous mode
+                    } else {
+                        statusInd.innerText = "MIC ERROR: " + event.error;
+                    }
+                };
+
+                RECOGNITION.onresult = (event) => {
+                    if (event.results.length > 0) {
+                        const transcript = event.results[0][0].transcript;
+                        inputField.value = transcript;
+                        commitMessage();
+                    }
+                };
+            } else {
+                micBtn.style.display = 'none'; // Hide if not supported
+                console.log("Web Speech API not supported.");
+                logSystem("Notice: Use Chrome or Edge for Voice Features.");
+            }
+        }
+
+        let should_be_listening = false;
+
+        function toggleSTT() {
+            if (!RECOGNITION) return;
+
+            if (should_be_listening) {
+                // TURN OFF
+                should_be_listening = false;
+                RECOGNITION.stop();
+            } else {
+                // TURN ON
+                should_be_listening = true;
+                try { RECOGNITION.start(); } catch (e) { }
+            }
+        }
+
+        // --- TEXT TO SPEECH (TTS) ---
+        function toggleTTS() {
+            TTS_ENABLED = !TTS_ENABLED;
+            if (TTS_ENABLED) {
+                ttsBtn.classList.add('active');
+                speakText("Voice Output Enabled");
+            } else {
+                ttsBtn.classList.remove('active');
+                window.speechSynthesis.cancel();
+            }
+        }
+
+        function speakText(text) {
+            if (!TTS_ENABLED) return;
+            window.speechSynthesis.cancel(); // Stop current
+
+            const utterance = new SpeechSynthesisUtterance(text);
+
+            // Try to pick a female voice for Nexus Core
+            const voices = window.speechSynthesis.getVoices();
+            // Preference order: Zira (Microsoft), Google US English (Female-sounding), any female
+            const nexusVoice = voices.find(v => v.name.includes("Zira")) ||
+                voices.find(v => v.name.includes("Google US English")) ||
+                voices.find(v => v.name.includes("Female"));
+
+            if (nexusVoice) utterance.voice = nexusVoice;
+
+            utterance.rate = 1.0;
+            utterance.pitch = 1.0; // Standard pitch
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // --- AGENT SWITCHING ---
+        let CURRENT_AGENT = 'NEXUS'; // Initialize with default agent
+
+        function switchAgent(agentName) {
+            CURRENT_AGENT = agentName;
+            document.querySelectorAll('.agent-btn').forEach(btn => btn.classList.remove('active'));
+            // Find and activate the clicked button
+            document.querySelectorAll('.agent-btn').forEach(btn => {
+                if (btn.textContent.includes(agentName)) {
+                    btn.classList.add('active');
+                }
+            });
+            targetDisplay.innerText = agentName + (agentName === 'NEXUS' ? " CORE" : "");
+            logSystem(`Channel Switched >> Target: ${agentName}`);
+            inputField.focus();
+        }
+
+        // --- MESSAGING (HMAC OF MOSFIT PROTOCOL) ---
+        async function commitMessage() {
+            const text = inputField.value.trim();
+            if (!text) return;
+
+            addLogEntry("USER", text);
+            inputField.value = "";
+
+            // Prepare streaming UI container for Assisant
+            const aiEntry = createLogEntry(CURRENT_AGENT, "");
+            const contentSpan = aiEntry.querySelector('.content');
+            let fullText = "";
+
+            try {
+                // 1. COMPUTE HMAC (MOSFIT SIMULATION)
+                // In a real browser env, we can't easily access the file system key.
+                // We send a request to the backend with a flag, and the Python backend (OmniTranslator)
+                // applies the true HMAC of MOSFIT before relaying to the Brain.
+
+                const response = await fetch(`${API_URL}/multi-chat`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "X-Protocol-Mode": "MOSFIT_STREAMING", // Flag for Backend
+                        "X-Auth-Signature": "CREATOR_DIRECT_OVERRIDE" // Client-side claim
+                    },
+                    body: JSON.stringify({
+                        target: CURRENT_AGENT,
+                        message: text,
+                        protocol: "MOSFIT_V1"
+                    })
+                });
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const chunk = decoder.decode(value);
+                    const lines = chunk.split("\n\n");
+
+                    for (const line of lines) {
+                        if (line.startsWith("data: ")) {
+                            try {
+                                const data = JSON.parse(line.substring(6));
+
+                                // MOSFIT Protocol: Packets are signed
+                                if (data.token) {
+                                    fullText += data.token;
+                                    // Live rendering
+                                    contentSpan.innerHTML = formatContent(fullText);
+                                    terminal.scrollTop = terminal.scrollHeight;
+                                }
+                                if (data.status === 'complete') {
+                                    // Finished
+                                    if (TTS_ENABLED) speakText(fullText);
+                                }
+                                if (data.error) {
+                                    logSystem(`MOSFIT Error: ${data.error}`);
+                                }
+                            } catch (e) { }
+                        }
+                    }
+                }
+            } catch (err) {
+                logSystem(`HMAC Transmission Failed: ${err.message}`);
+            }
+        }
+
+        function createLogEntry(role, content) {
+            const div = document.createElement('div');
+            div.className = `log-entry ${role}`;
+            const time = new Date().toLocaleTimeString('en-US', { hour12: false, hour: "2-digit", minute: "2-digit", second: "2-digit" });
+            div.innerHTML = `
+                <span class="timestamp">[${time}]</span>
+                <span class="sender-tag">${role}:</span>
+                <span class="content">${formatContent(content)}</span>
+            `;
+            terminal.appendChild(div);
+            terminal.scrollTop = terminal.scrollHeight;
+            return div;
+        }
+
+        // --- RENDERING ---
+        function addLogEntry(role, content) {
+            const div = document.createElement('div');
+            div.className = `log-entry ${role}`;
+            const time = new Date().toLocaleTimeString('en-US', { hour12: false, hour: "2-digit", minute: "2-digit", second: "2-digit" });
+            div.innerHTML = `
+                <span class="timestamp">[${time}]</span>
+                <span class="sender-tag">${role}:</span>
+                <span class="content">${formatContent(content)}</span>
+            `;
+            terminal.appendChild(div);
+            terminal.scrollTop = terminal.scrollHeight;
+        }
+
+        function logSystem(msg) {
+            const div = document.createElement('div');
+            div.className = "log-entry SYSTEM";
+            div.innerHTML = `<span class="timestamp">[SYSTEM]</span> <span class="content">${msg}</span>`;
+            terminal.appendChild(div);
+            terminal.scrollTop = terminal.scrollHeight;
+        }
+
+        function formatContent(text) {
+            // ETERNAL PROTOCOL FILTER
+            // Aggressively match JSON structure to strip it
+            if (text.trim().startsWith('{') && text.includes('"protocol":')) {
+                try {
+                    // 1. Extract Content
+                    const contentMatch = text.match(/"content":\s*"((?:[^"\\]|\\.)*)"/);
+                    let coreMsg = "";
+                    if (contentMatch) {
+                        coreMsg = contentMatch[1].replace(/\\n/g, "\n").replace(/\\"/g, '"');
+                    }
+
+                    // 2. Extract Intent (Optional)
+                    const intentMatch = text.match(/"intent":\s*"([^"]+)"/);
+                    const intent = intentMatch ? intentMatch[1] : "";
+
+                    // 3. User Requested Footer Logic
+                    // "Remove the JSON... add this part at the end"
+                    let footer = "";
+                    if (intent === "ACKNOWLEDGE_AND_ACTION" || coreMsg.includes("_")) {
+                        footer = `<div style="margin-top:8px; font-style:italic; opacity:0.7; color:var(--accent-nexus);">[Repair protocol initiated for Nexus Local. All systems are attuned to your directive. The Federation's harmony shall be preserved]</div>`;
+                    }
+
+                    // 4. Return Clean Output
+                    // Use a clean visual style (no border box if user found it cluttery, just text + footer)
+                    // If coreMsg is just underscores or empty, maybe rely solely on footer?
+                    if (coreMsg.replace(/_/g, "").trim().length === 0) {
+                        return footer;
+                    }
+
+                    return formatBasic(coreMsg) + footer;
+
+                } catch (e) { }
+            }
+            return formatBasic(text);
+        }
+
+        function formatBasic(text) {
+            return text
+                .replace(/</g, "&lt;").replace(/>/g, "&gt;")
+                .replace(/\n/g, "<br>")
+                .replace(/```([\s\S]*?)```/g, '<pre style="background:#222; padding:10px; margin:5px 0;">$1</pre>')
+                .replace(/\*\*(.*?)\*\*/g, '<b>$1</b>');
+        }
+
+        // Enter Key Handler
+        inputField.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                commitMessage();
+            }
+        });
+
+    </script>
+</body>
+
+</html>

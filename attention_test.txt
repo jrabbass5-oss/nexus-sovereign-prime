@@ -1,0 +1,40 @@
+﻿======================================================================
+REASONING ATTENTION TEST
+======================================================================
+  [GOOD] [  80ms] EZRA: How do Python decorators work?
+          Python decorators are functions that wrap other functions to add behavior. And under the hood, python async is built on coroutines. In practice, Decorators wrap functions with @syn
+
+  [MISS] [5088ms] EZRA: What are the SOLID principles?
+          Systems up. Working on a response ù mesh is active.
+
+  [GOOD] [ 566ms] EZRA: How does error handling work in Rust vs Python?
+          Happy to dig into this. The principle is the same in every language: handle errors close to where they occur, provide useful context in error messages, and never silently swallow e
+
+  [GOOD] [  88ms] EZRA: How should REST APIs be designed?
+          The database is scanning every row when it should be jumping to the answer.
+
+  [GOOD] [  79ms] EZRA: What is Big O of binary search?
+          Happy to dig into this. Scalability isn't about being big ù it's about being ready to grow without rebuilding.
+
+  [GOOD] [  72ms] EZRA: How does async await work in JavaScript?
+          Happy to dig into this. async def creates a coroutine, await yields control. And under the hood, python async is built on coroutines. The takeaway: FastAPI is the modern async web 
+
+  [GOOD] [  61ms] EZRA: What is Rust's ownership model?
+          Rust's ownership system prevents memory bugs at compile time. And under the hood, references borrow values ù &T is immutable, &mut T is mutable. The takeaway: When the owner goes o
+
+  [GOOD] [  83ms] EZRA: What is functional programming?
+          Happy to dig into this. Functional patterns work in any language ù Python, JavaScript, Rust, and Java all support them. And under the hood, functional programming treats computatio
+
+  [GOOD] [  83ms] EZRA: How do hash tables work?
+          Happy to dig into this. Hash tables achieve O(1) average lookup by computing an index from the key.
+
+  [GOOD] [  76ms] SAGE: What is defense in depth?
+          Worth considering: No single control is perfect ù the stack of controls is what provides real protection. From a security standpoint, defense in depth means layering multiple secur
+
+  [GOOD] [  84ms] AETHEREIA: What is the difference between knowledge and wisdom?
+          Interesting question. the difference between knowledge and wisdom is action. From a broader perspective, wisdom requires context, timing, and the courage to act on what you know ev
+
+  [GOOD] [ 101ms] NEXUS: What makes a great leader?
+          Listen ù: A great leader doesn't have all the answers ù they ask the right questions and create space for the team to find the answers together
+
+Score: 11/12

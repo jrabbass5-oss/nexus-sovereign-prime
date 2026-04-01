@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>IRIS — Sovereign Federation</title>
+    <link rel="manifest"
+        href="data:application/json;base64,eyJuYW1lIjoiSVJJUyIsInNob3J0X25hbWUiOiJJUklTIiwic3RhcnRfdXJsIjoiL2lyaXMiLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImJhY2tncm91bmRfY29sb3IiOiIjMGEwYTBmIiwidGhlbWVfY29sb3IiOiIjMGEwYTBmIn0=">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        :root {
+            --bg-deep: #0a0a0f;
+            --bg-surface: #12121a;
+            --bg-card: #1a1a28;
+            --bg-input: #22223a;
+            --text-primary: #e8e8f0;
+            --text-secondary: #8888aa;
+            --text-dim: #555566;
+            --accent: #00ffcc;
+            --accent-dim: #00cc99;
+            --glow: rgba(0, 255, 204, 0.15);
+            --danger: #ff4466;
+            --border: rgba(255, 255, 255, 0.06);
+            --radius: 16px;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            overflow: hidden;
+            touch-action: manipulation;
+        }
+
+        /* ═══ APP SHELL ═══ */
+        #app {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            height: 100dvh;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* ═══ TOP BAR ═══ */
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+
+        .top-bar .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .top-bar .iris-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #00ffcc, #0088ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+        }
+
+        .top-bar h1 {
+            font-size: 18px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #00ffcc, #0088ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .top-bar .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #44ff88;
+            box-shadow: 0 0 8px #44ff88;
+            animation: pulse 2s infinite;
+        }
+
+        .top-bar .status-dot.offline {
+            background: var(--danger);
+            box-shadow: 0 0 8px var(--danger);
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+        }
+
+        /* ═══ AGENT SELECTOR ═══ */
+        .agent-bar {
+            display: flex;
+            gap: 6px;
+            padding: 10px 12px;
+            overflow-x: auto;
+            flex-shrink: 0;
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border);
+            scrollbar-width: none;
+        }
+
+        .agent-bar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .agent-btn {
+            flex-shrink: 0;
+            padding: 8px 14px;
+            border-radius: 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .agent-btn.active {
+            background: var(--glow);
+            border-color: var(--accent);
+            color: var(--accent);
+            box-shadow: 0 0 12px rgba(0, 255, 204, 0.2);
+        }
+
+        .agent-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* ═══ CHAT AREA ═══ */
+        .chat-area {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            scroll-behavior: smooth;
+        }
+
+        .chat-area::-webkit-scrollbar {
+            width: 3px;
+        }
+
+        .chat-area::-webkit-scrollbar-thumb {
+            background: var(--text-dim);
+            border-radius: 4px;
+        }
+
+        .msg {
+            max-width: 85%;
+            padding: 12px 16px;
+            border-radius: var(--radius);
+            font-size: 14px;
+            line-height: 1.6;
+            animation: slideUp 0.3s ease;
+            word-wrap: break-word;
+        }
+
+        .msg.user {
+            align-self: flex-end;
+            background: linear-gradient(135deg, #1a3a5a, #1a2a4a);
+            border: 1px solid rgba(0, 136, 255, 0.2);
+            border-bottom-right-radius: 4px;
+        }
+
+        .msg.agent {
+            align-self: flex-start;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-bottom-left-radius: 4px;
+        }
+
+        .msg .agent-tag {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .msg .msg-time {
+            font-size: 10px;
+            color: var(--text-dim);
+            margin-top: 6px;
+            text-align: right;
+        }
+
+        .msg .msg-source {
+            font-size: 10px;
+            color: var(--text-dim);
+            margin-top: 2px;
+            font-style: italic;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ═══ TYPING INDICATOR ═══ */
+        .typing {
+            display: none;
+            align-self: flex-start;
+            padding: 12px 16px;
+        }
+
+        .typing.show {
+            display: flex;
+            gap: 4px;
+            align-items: center;
+        }
+
+        .typing span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-dim);
+            animation: bounce 1.4s infinite;
+        }
+
+        .typing span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        /* ═══ INPUT BAR ═══ */
+        .input-bar {
+            display: flex;
+            align-items: flex-end;
+            gap: 8px;
+            padding: 12px 16px;
+            padding-bottom: max(12px, env(safe-area-inset-bottom));
+            background: var(--bg-surface);
+            border-top: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+
+        .input-bar textarea {
+            flex: 1;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 10px 16px;
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            resize: none;
+            outline: none;
+            max-height: 120px;
+            min-height: 42px;
+            line-height: 1.4;
+            transition: border-color 0.2s;
+        }
+
+        .input-bar textarea:focus {
+            border-color: var(--accent);
+        }
+
+        .input-bar textarea::placeholder {
+            color: var(--text-dim);
+        }
+
+        .send-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #00ffcc, #0088ff);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: all 0.2s;
+        }
+
+        .send-btn:active {
+            transform: scale(0.9);
+        }
+
+        .send-btn:disabled {
+            opacity: 0.3;
+        }
+
+        .send-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: #0a0a0f;
+        }
+
+        /* ═══ WELCOME ═══ */
+        .welcome {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .welcome .iris-orb {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #00ffcc, #0044aa);
+            box-shadow: 0 0 40px rgba(0, 255, 204, 0.3), 0 0 80px rgba(0, 136, 255, 0.15);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .welcome h2 {
+            font-size: 22px;
+            font-weight: 600;
+            background: linear-gradient(90deg, #00ffcc, #0088ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .welcome p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* ═══ CONNECTION ERROR ═══ */
+        .error-banner {
+            display: none;
+            background: rgba(255, 68, 102, 0.15);
+            border: 1px solid rgba(255, 68, 102, 0.3);
+            color: var(--danger);
+            padding: 8px 16px;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .error-banner.show {
+            display: block;
+        }
+
+        /* ═══ LOCK SCREEN ═══ */
+        .lock-screen {
+            position: fixed;
+            inset: 0;
+            background: var(--bg-deep);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            padding: 32px;
+            z-index: 100;
+        }
+
+        .lock-screen .lock-orb {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #00ffcc, #0044aa);
+            box-shadow: 0 0 50px rgba(0, 255, 204, 0.3), 0 0 100px rgba(0, 136, 255, 0.15);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .lock-screen h2 {
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #00ffcc, #0088ff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lock-screen p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .lock-screen input {
+            width: 100%;
+            max-width: 300px;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 18px;
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            text-align: center;
+            letter-spacing: 2px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .lock-screen input:focus {
+            border-color: var(--accent);
+        }
+
+        .lock-screen .register-btn {
+            width: 100%;
+            max-width: 300px;
+            padding: 14px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #00ffcc, #0088ff);
+            border: none;
+            color: #0a0a0f;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .lock-screen .register-btn:active {
+            transform: scale(0.97);
+        }
+
+        .lock-screen .lock-error {
+            color: var(--danger);
+            font-size: 13px;
+            min-height: 20px;
+        }
+
+        .lock-screen .lock-bound {
+            color: var(--accent);
+            font-size: 12px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- LOCK SCREEN (device registration) -->
+    <div class="lock-screen" id="lockScreen">
+        <div class="lock-orb"></div>
+        <h2>IRIS</h2>
+        <p>Sovereign Federation Mobile Interface<br>Enter passphrase to bind this device</p>
+        <input type="password" id="passInput" placeholder="PASSPHRASE" autocomplete="off">
+        <button class="register-btn" id="registerBtn" onclick="registerDevice()">BIND DEVICE</button>
+        <div class="lock-error" id="lockError"></div>
+        <div class="lock-bound">🔒 Device-locked access only</div>
+    </div>
+
+    <div id="app" style="display:none">
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <div class="logo">
+                <div class="iris-icon">👁</div>
+                <h1>IRIS</h1>
+            </div>
+            <div class="status-dot" id="statusDot" title="Connection Status"></div>
+        </div>
+
+        <!-- ERROR BANNER -->
+        <div class="error-banner" id="errorBanner">
+            ⚠ Cannot reach Federation — check connection
+        </div>
+
+        <!-- AGENT SELECTOR -->
+        <div class="agent-bar" id="agentBar">
+            <!-- Populated by JS -->
+        </div>
+
+        <!-- CHAT AREA -->
+        <div class="chat-area" id="chatArea">
+            <div class="welcome" id="welcome">
+                <div class="iris-orb"></div>
+                <h2>IRIS Online</h2>
+                <p>Sovereign Federation Mobile Interface<br>Select an agent and speak.</p>
+            </div>
+        </div>
+
+        <!-- TYPING INDICATOR -->
+        <div class="typing" id="typing">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- INPUT BAR -->
+        <div class="input-bar">
+            <textarea id="msgInput" placeholder="Speak to the Federation..." rows="1"></textarea>
+            <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+                <svg viewBox="0 0 24 24">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // ═══════════════════════════════════════════════════════════════════
+        // IRIS — Sovereign Federation Mobile Interface
+        // Device-bound. Token-gated. Creator access only.
+        // ═══════════════════════════════════════════════════════════════════
+
+        const API_BASE = `${window.location.protocol}//${window.location.host}`;
+        let currentAgent = 'NEXUS';
+        let agents = {};
+        let sending = false;
+        let IRIS_TOKEN = localStorage.getItem('iris_device_token') || '';
+
+        const AGENT_COLORS = {
+            'NEXUS': '#00ffcc', 'SAGE': '#ff4444', 'EZRA': '#44aaff',
+            'CODI': '#00ffcc', 'ECHO': '#aaffaa', 'ORION': '#ffaa00',
+            'ZARA': '#ff66ff', 'AETHEREIA': '#ffd700', 'DARKSTAR': '#888888',
+            'AAMI': '#ffffff'
+        };
+
+        // ═══ DEVICE REGISTRATION ═══
+        async function registerDevice() {
+            const passInput = document.getElementById('passInput');
+            const errorEl = document.getElementById('lockError');
+            const passphrase = passInput.value.trim();
+
+            if (!passphrase) {
+                errorEl.textContent = 'Enter passphrase';
+                return;
+            }
+
+            // Generate device fingerprint
+            const deviceInfo = `${navigator.userAgent.slice(0, 50)}_${screen.width}x${screen.height}`;
+
+            try {
+                const res = await fetch(`${API_BASE}/api/iris/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ passphrase, device: deviceInfo })
+                });
+                const data = await res.json();
+
+                if (data.success) {
+                    IRIS_TOKEN = data.token;
+                    localStorage.setItem('iris_device_token', IRIS_TOKEN);
+                    errorEl.textContent = '';
+                    unlockApp();
+                } else {
+                    errorEl.textContent = '⚠ ' + (data.message || 'Access denied');
+                    passInput.value = '';
+                    passInput.style.borderColor = 'var(--danger)';
+                    setTimeout(() => {
+                        passInput.style.borderColor = '';
+                    }, 2000);
+                }
+            } catch (e) {
+                errorEl.textContent = '⚠ Cannot reach Federation';
+            }
+        }
+
+        async function verifyToken() {
+            if (!IRIS_TOKEN) return false;
+            try {
+                const res = await fetch(`${API_BASE}/api/iris/verify`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ token: IRIS_TOKEN })
+                });
+                const data = await res.json();
+                return data.valid === true;
+            } catch {
+                return false;
+            }
+        }
+
+        function unlockApp() {
+            document.getElementById('lockScreen').style.display = 'none';
+            document.getElementById('app').style.display = 'flex';
+            init();
+        }
+
+        // ═══ BOOT — Check device token ═══
+        (async function boot() {
+            // Enter key on passphrase input
+            document.getElementById('passInput').addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') registerDevice();
+            });
+
+            if (IRIS_TOKEN) {
+                const valid = await verifyToken();
+                if (valid) {
+                    unlockApp();
+                } else {
+                    // Token expired or revoked
+                    localStorage.removeItem('iris_device_token');
+                    IRIS_TOKEN = '';
+                }
+            }
+        })();
+
+        // ═══ INITIALIZATION ═══
+        async function init() {
+            await loadAgents();
+            checkStatus();
+            setInterval(checkStatus, 15000);
+
+            const input = document.getElementById('msgInput');
+            input.addEventListener('input', () => {
+                input.style.height = 'auto';
+                input.style.height = Math.min(input.scrollHeight, 120) + 'px';
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    sendMessage();
+                }
+            });
+        }
+
+        // ═══ API HEADERS (with device token) ═══
+        function authHeaders(extra = {}) {
+            return { 'Content-Type': 'application/json', 'X-IRIS-Token': IRIS_TOKEN, ...extra };
+        }
+
+        // ═══ LOAD AGENTS ═══
+        async function loadAgents() {
+            try {
+                const res = await fetch(`${API_BASE}/api/agents`);
+                agents = await res.json();
+                renderAgentBar();
+            } catch (e) {
+                agents = {
+                    'NEXUS': { name: 'NEXUS PRIME', icon: '👑' },
+                    'EZRA': { name: 'EZRA', icon: '🔧' },
+                    'SAGE': { name: 'SAGE', icon: '🛡️' },
+                    'CODI': { name: 'CODI', icon: '⌨️' },
+                    'DARKSTAR': { name: 'DARKSTAR', icon: '⬛' }
+                };
+                renderAgentBar();
+            }
+        }
+
+        function renderAgentBar() {
+            const bar = document.getElementById('agentBar');
+            bar.innerHTML = '';
+            for (const [key, agent] of Object.entries(agents)) {
+                const btn = document.createElement('button');
+                btn.className = `agent-btn${key === currentAgent ? ' active' : ''}`;
+                btn.innerHTML = `${agent.icon || '🤖'} ${key}`;
+                btn.onclick = () => selectAgent(key);
+                bar.appendChild(btn);
+            }
+        }
+
+        function selectAgent(key) {
+            currentAgent = key;
+            renderAgentBar();
+            document.getElementById('msgInput').focus();
+        }
+
+        // ═══ CONNECTION STATUS ═══
+        async function checkStatus() {
+            const dot = document.getElementById('statusDot');
+            const banner = document.getElementById('errorBanner');
+            try {
+                const res = await fetch(`${API_BASE}/api/status`, { signal: AbortSignal.timeout(3000) });
+                if (res.ok) {
+                    dot.classList.remove('offline');
+                    banner.classList.remove('show');
+                } else {
+                    throw 'err';
+                }
+            } catch {
+                dot.classList.add('offline');
+                banner.classList.add('show');
+            }
+        }
+
+        // ═══ SEND MESSAGE ═══
+        async function sendMessage() {
+            if (sending) return;
+            const input = document.getElementById('msgInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            sending = true;
+            document.getElementById('sendBtn').disabled = true;
+
+            const welcome = document.getElementById('welcome');
+            if (welcome) welcome.remove();
+
+            addMessage(text, 'user');
+            input.value = '';
+            input.style.height = 'auto';
+
+            document.getElementById('typing').classList.add('show');
+            scrollToBottom();
+
+            try {
+                const res = await fetch(`${API_BASE}/api/chat`, {
+                    method: 'POST',
+                    headers: authHeaders(),
+                    body: JSON.stringify({
+                        agent: currentAgent,
+                        messages: [{ role: 'user', content: text }]
+                    })
+                });
+
+                const data = await res.json();
+                document.getElementById('typing').classList.remove('show');
+
+                if (data.error && res.status === 403) {
+                    // Token revoked — re-lock
+                    localStorage.removeItem('iris_device_token');
+                    location.reload();
+                    return;
+                }
+
+                // Extract content — handle all response shapes
+                let content = '';
+                if (typeof data.content === 'string') content = data.content;
+                else if (typeof data.direct_response === 'string') content = data.direct_response;
+                else if (typeof data.text === 'string') content = data.text;
+                else if (typeof data.error === 'string') content = '⚠ ' + data.error;
+                else if (typeof data === 'string') content = data;
+                else content = JSON.stringify(data, null, 2);
+                const source = data.source || 'neural_mesh';
+                const regions = data.regions || [];
+
+                addMessage(content, 'agent', {
+                    agent: currentAgent,
+                    source,
+                    regions
+                });
+            } catch (e) {
+                document.getElementById('typing').classList.remove('show');
+                addMessage('⚠ Connection lost — could not reach Federation', 'agent', {
+                    agent: 'IRIS',
+                    source: 'error'
+                });
+            }
+
+            sending = false;
+            document.getElementById('sendBtn').disabled = false;
+            input.focus();
+        }
+
+        // ═══ RENDER MESSAGE ═══
+        function addMessage(text, type, meta = {}) {
+            const chat = document.getElementById('chatArea');
+            const div = document.createElement('div');
+            div.className = `msg ${type}`;
+
+            const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            if (type === 'agent') {
+                const agentColor = AGENT_COLORS[meta.agent] || '#00ffcc';
+                const sourceLabel = meta.source === 'neural_mesh' ? '⚡ mesh' :
+                    meta.source === 'error' ? '⚠ error' : meta.source || '';
+                const regionsStr = (meta.regions && meta.regions.length) ?
+                    meta.regions.join(', ').toLowerCase() :
+                    '';
+
+                div.innerHTML = `
+                <div class="agent-tag" style="color:${agentColor}">${meta.agent || currentAgent}</div>
+                <div>${formatText(text)}</div>
+                ${regionsStr ? `<div class="msg-source">${regionsStr}</div>` : ''}
+                <div class="msg-time">${sourceLabel} · ${time}</div>
+            `;
+            } else {
+                div.innerHTML = `
+                <div>${formatText(text)}</div>
+                <div class="msg-time">${time}</div>
+            `;
+            }
+
+            chat.appendChild(div);
+            scrollToBottom();
+        }
+
+        function formatText(text) {
+            return text
+                .replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                .replace(/\n/g, '<br>')
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/`(.*?)`/g, '<code style="background:rgba(255,255,255,0.08);padding:2px 6px;border-radius:4px;font-size:13px">$1</code>');
+        }
+
+        function scrollToBottom() {
+            const chat = document.getElementById('chatArea');
+            requestAnimationFrame(() => {
+                chat.scrollTop = chat.scrollHeight;
+            });
+        }
+    </script>
+</body>
+
+</html>

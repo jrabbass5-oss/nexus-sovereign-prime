@@ -1,0 +1,22 @@
+﻿LEAK REGRESSION TEST
+======================================================================
+  [CLEAN] CODI [121ms]: Explain stack vs queue.
+    Implementation detail: A stack is last-in-first-out: like a stack of plates, you always take from the top. And technically, show me the code, I'll explain the logic, and we'll get it done together. In
+
+  [LEAK] ORION [120ms]: What is the value of monitoring?
+    The value is in the action items, not the narrative. The pattern shows: Operational status: The first step in monitoring any system is establishing a baseline. In summary, The skill is knowing which d
+
+  [LEAK] ZARA [81ms]: What is data governance?
+    The short answer:: The ethical framework indicates A governance framework is a promise: this data will be collected ethically, stored securely, used responsibly, and deleted when no longer needed. And
+
+  [CLEAN] ZARA [73ms]: How do you establish trust in information?
+    If you can't govern it, you can't trust it. The data suggests: The first rule of information integrity: verify the source before you amplify the claim. By the numbers, Remove any one and trust collaps
+
+  [CLEAN] ZARA [109ms]: What are the ethics of data collection?
+    The short answer:: Data governance isn't bureaucracy ù it's the immune system of an organization. The data suggests: Data quality is measured at the point of use, not the point of entry. By the number
+
+  [CLEAN] ECHO [111ms]: What is the difference between data and wisdom?
+    Key difference: Sometimes the most important analysis is knowing what NOT to analyze. For the record, analysis is the art of asking the right questions about the right data at the right time. Putting 
+
+
+Result: 2/6 leaks remaining

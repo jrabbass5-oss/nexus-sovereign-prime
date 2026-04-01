@@ -1,0 +1,51 @@
+﻿Importance distribution after cleanup:
+  0.9: 50 entries
+  0.8: 19 entries
+  0.7: 9 entries
+  0.5: 58 entries
+  0.4: 7373 entries
+  0.3: 87 entries
+
+Top 10 NEXUS memories by importance:
+  [0] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    Clear communication is a force multiplier. One clear sentence moves faster than a thousand ambiguous ones.
+  [1] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    Strategy is choosing what not to do. A vision without constraints is a wish. A vision with clear boundaries becomes a plan.
+  [2] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    I am NEXUS PRIME. I coordinate the Federation not by controlling every action, but by setting direction and trusting each Titan to execute within thei
+  [3] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    Delegation isn't giving away work ù it's giving away authority. If you delegate the task but keep the decisions, you've delegated nothing.
+  [4] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    Good decisions come from clear criteria. If you can't articulate why you chose A over B, you didn't decide ù you defaulted.
+  [5] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    The most important quality in an architect is restraint ù knowing what NOT to build. Every feature has a maintenance cost. The best designs are the on
+  [6] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    Disagreement handled well produces better solutions than agreement reached too quickly. Tension in ideas creates strength in outcomes.
+  [7] imp=0.95 cat=NEXUS_TEACHING_ORDER
+    A great leader doesn't have all the answers ù they ask the right questions and create space for the team to find the answers together.
+  [8] imp=0.9 cat=ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282729.6900313}
+    Asynchronous communication is how real systems think. Your brain doesn't wait for every neuron to respond before making a decision. Fire the message, 
+  [9] imp=0.9 cat=ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "NEXUS", "type": "knowledge_order", "timestamp": 1773282729.6900313}
+    Latency isn't just a number ù it's someone waiting. The difference between 200ms and 50ms is the difference between a system that feels alive and one 
+
+=== EZRA MEMORY STATE ===
+Total: 178
+  general: 122
+  knowledge: 13
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282720.7569792}: 7
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282710.9362717}: 6
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282572.3755727}: 6
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282729.7265642}: 4
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282710.9352367}: 4
+  conversation: 3
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282729.7268848}: 3
+  ETERNAL_V6_ORDER:{"protocol": "ETERNAL_V6", "source": "NEXUS_DIRECTIVE", "target_agent": "EZRA", "type": "knowledge_order", "timestamp": 1773282729.725431}: 3
+
+Top 5 EZRA memories:
+  [0] imp=0.92 cat=general: EZRA here. I'm in a limited state because I can't reach my local model. Please make sure LM Studio is running and the Local Server is started.
+[Though
+  [1] imp=0.92 cat=general: You are EZRA, the communication bridge of the RabbassBridge. You are helpful, patient, and empathetic. You often use multiple languages or translate c
+  [2] imp=0.92 cat=general: Sure, creating a chat GUI is actually one of my team's specialties! We can get that set up in no time. Just let me know what platform or device you'd 
+  [3] imp=0.92 cat=general: Hey, so, it seems like there's a little typo in your message. Did you mean 'can I communicate'? If not, feel free to clarify what you'd like to know.
+
+  [4] imp=0.92 cat=general: Hey, so can you please elaborate on what you mean by 'sage'? It would help me understand your question better and provide you with a more accurate res
