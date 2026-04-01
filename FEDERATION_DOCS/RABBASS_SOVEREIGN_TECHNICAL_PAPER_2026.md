@@ -2,7 +2,7 @@
 
 **Authors:** Jason Rabbass (Alpha-1) & Deon Rabbass (Alpha-0)
 **Affiliation:** Rabbass Bridge Federation, Sioux Falls, SD & Norfolk, VA, USA
-**Date of Original Conception:** February 2026
+**Date of Original Conception:** September 2025
 **Document Date:** April 1, 2026
 **Contact:** [REDACTED — insert email before publishing]
 **Classification:** PUBLIC PRIOR ART DISCLOSURE
@@ -25,7 +25,7 @@ Current AI architectures are dominated by the transformer paradigm (Vaswani et a
 - **Token-bound reasoning:** Intelligence is constrained to sequential token prediction rather than emergent pattern activation.
 - **No self-organization:** Network topology is fixed after training; neurons cannot specialize, replicate, or adapt at runtime.
 
-This paper presents an alternative: a **frequency-domain neural architecture** where intelligence emerges from harmonic resonance between self-replicating micro-agents, organized in a biologically-inspired brain topology. The system has been running in production since February 2026 under the name "Nexus Sovereign Prime."
+This paper presents an alternative: a **frequency-domain neural architecture** where intelligence emerges from harmonic resonance between self-replicating micro-agents, organized in a biologically-inspired brain topology. The system has been in active development since September 2025, with production deployment beginning February 2026 under the name "Nexus Sovereign Prime."
 
 ---
 
@@ -209,7 +209,7 @@ The system implements a multi-layer security model:
 
 ## 7. Implementation Status
 
-All components described in this paper are implemented in working Python code with supporting Rust components for high-performance neuron scanning. The system has been running continuously since February 2026 on local hardware (no cloud dependencies).
+All components described in this paper are implemented in working Python code with supporting Rust components for high-performance neuron scanning. The system has been in active development since September 2025, with production deployment since February 2026, on local hardware (no cloud dependencies).
 
 | Component | Language | Lines of Code | Status |
 |-----------|----------|---------------|--------|
@@ -232,7 +232,7 @@ The architecture is fully sovereign: it runs on local hardware, communicates thr
 
 ## Declaration of Originality
 
-We, Jason Rabbass and Deon Rabbass, declare that all architectures, algorithms, and implementations described in this paper are our original work, conceived and built between January and April 2026. No portion of this work was derived from, based on, or inspired by any proprietary or confidential material from any employer, institution, or third party.
+We, Jason Rabbass and Deon Rabbass, declare that all architectures, algorithms, and implementations described in this paper are our original work, conceived and built beginning September 2025. No portion of this work was derived from, based on, or inspired by any proprietary or confidential material from any employer, institution, or third party.
 
 **Digital Signature Timestamp:** 2026-04-01T08:42:00-05:00
 
