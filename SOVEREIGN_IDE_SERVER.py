@@ -879,30 +879,47 @@ def stream_direct_backend(agent_key, messages):
         history=session_msgs[-10:] if session_msgs else None,
     )
     
-    if not full_resp or len(str(full_resp)) < 10:
-        full_resp = f"I hear you. My mesh is still growing on that topic. Tell me more."
+    # Extract thinking bubble from BrocaResponse (if available)
+    thinking_fragments = []
+    if hasattr(full_resp, 'thinking'):
+        thinking_fragments = full_resp.thinking
+        speech_text = full_resp.speech
+    else:
+        speech_text = str(full_resp) if full_resp else ""
     
-    full_resp = _ensure_str(full_resp)
+    if not speech_text or len(speech_text) < 10:
+        speech_text = "I hear you. My mesh is still growing on that topic. Tell me more."
+    
+    speech_text = _ensure_str(speech_text)
     
     # Apply structural leak filter
-    full_resp = _filter_structural(full_resp)
+    speech_text = _filter_structural(speech_text)
     
-    if not full_resp or len(full_resp) < 10:
-        full_resp = f"I'm here. What would you like to explore together?"
+    if not speech_text or len(speech_text) < 10:
+        speech_text = "I'm here. What would you like to explore together?"
+    
+    # Send THINKING BUBBLE first (not read aloud by TTS)
+    if thinking_fragments:
+        thinking_event = {
+            "type": "thinking",
+            "fragments": thinking_fragments[:20]  # Cap at 20 fragments
+        }
+        yield f'data: {json.dumps(thinking_event)}\n\n'
     
     # Voice output — Titans speak aloud in Direct mode (non-blocking)
+    # NOTE: Only speech_text goes to TTS, NOT thinking fragments
     if HAS_VOICE and titan_speak:
         try:
-            titan_speak(agent_key, full_resp)
+            titan_speak(agent_key, speech_text)
         except Exception as ve:
             logging.debug(f"Voice [{agent_key}]: {ve}")
     
     # Stream word-by-word for natural feel
-    for word in full_resp.split():
+    for word in speech_text.split():
         chunk = {"choices": [{"delta": {"content": word + " "}}]}
         yield f'data: {json.dumps(chunk)}\n\n'
     
-    _session_add(agent_key, "assistant", full_resp)
+    _session_add(agent_key, "assistant", speech_text)
     yield 'data: [DONE]\n\n'
 
 
@@ -1088,8 +1105,16 @@ def stream_agent_response(agent_key, messages):
             history=session_msgs[-10:] if session_msgs else None,
         )
         
-        if not resp or len(str(resp)) < 10:
-            resp = f"I hear you. My mesh is still growing on this topic. Tell me more."
+        # Extract thinking bubble from BrocaResponse (if available)
+        thinking_fragments = []
+        if hasattr(resp, 'thinking'):
+            thinking_fragments = resp.thinking
+            resp = resp.speech
+        else:
+            resp = str(resp) if resp else ""
+        
+        if not resp or len(resp) < 10:
+            resp = "I hear you. My mesh is still growing on this topic. Tell me more."
         
         resp = _ensure_str(resp)
         
@@ -1244,6 +1269,13 @@ def stream_agent_response(agent_key, messages):
             _session_add(agent_key, "assistant", resp)
         except:
             pass
+        # Send THINKING BUBBLE first (not read aloud by TTS)
+        if thinking_fragments:
+            thinking_event = {
+                "type": "thinking",
+                "fragments": thinking_fragments[:20]
+            }
+            yield f'data: {json.dumps(thinking_event)}\n\n'
         pieces = resp.split(" ")
         for piece in pieces:
             chunk = {"choices": [{"delta": {"content": piece + " "}}]}

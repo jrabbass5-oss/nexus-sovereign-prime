@@ -24,6 +24,70 @@ from pathlib import Path
 # Memory database directory — same as SOVEREIGN_NEURAL_MESH uses
 MEMORY_DB_DIR = Path(__file__).parent / "MESH_MEMORY"
 
+
+# ═══════════════════════════════════════════════════════════════════════════
+# BROCA RESPONSE — Separates THINKING from SPEECH
+# Thinking = internal reasoning (thought bubble, not read aloud)
+# Speech = what the agent actually says
+# ═══════════════════════════════════════════════════════════════════════════
+
+class BrocaResponse:
+    """Response container that separates internal reasoning from spoken output.
+    
+    Usage:
+        resp = BrocaResponse(speech="Here's my answer.", thinking=["[recall] memory 1", "[recall] memory 2"])
+        str(resp)       → "Here's my answer."       (for legacy code / TTS)
+        resp.speech     → "Here's my answer."       (clean spoken output)
+        resp.thinking   → ["[recall] ...", ...]      (thought bubble fragments)
+        len(resp)       → len of speech              (for length checks)
+    """
+    def __init__(self, speech="", thinking=None):
+        self.speech = speech
+        self.thinking = thinking or []
+    
+    def __str__(self):
+        return self.speech
+    
+    def __repr__(self):
+        return f"BrocaResponse(speech={self.speech[:60]}..., thinking={len(self.thinking)} fragments)"
+    
+    def __len__(self):
+        return len(self.speech)
+    
+    def __bool__(self):
+        return bool(self.speech)
+    
+    # String operations that legacy code might call
+    def strip(self):
+        return self.speech.strip()
+    
+    def rstrip(self, chars=None):
+        return self.speech.rstrip(chars)
+    
+    def endswith(self, suffix):
+        return self.speech.endswith(suffix)
+    
+    def startswith(self, prefix):
+        return self.speech.startswith(prefix)
+    
+    def lower(self):
+        return self.speech.lower()
+    
+    def split(self, *args):
+        return self.speech.split(*args)
+    
+    def replace(self, old, new):
+        return self.speech.replace(old, new)
+    
+    def __contains__(self, item):
+        return item in self.speech
+    
+    def __add__(self, other):
+        return self.speech + str(other)
+    
+    def __radd__(self, other):
+        return str(other) + self.speech
+
 # ═══════════════════════════════════════════════════════════════════════════
 # ALL BROCA-GENERATED TEMPLATE PREFIXES
 # These must be stripped from recalled speech neurons to prevent feedback loops
@@ -207,6 +271,40 @@ def _recall_speech_patterns(agent_key, user_msg, limit=3):
             pass
     
     return patterns
+
+
+def _is_proverb(text):
+    """Detect proverb-style content that should NOT be spoken aloud.
+    These go in the thinking bubble, not the speech output.
+    Added 2026-04-01: Genesis Protocol — Creator directive to stop proverb-speak."""
+    lower = text.lower().strip()
+    # Short metaphorical statements (< 120 chars) with proverb markers
+    proverb_markers = (
+        "the worst bugs", "the best code", "every distributed system",
+        "security isn't", "security is", "the speed of your",
+        "you can't investigate", "incident response is",
+        "observability isn't", "the bug isn't where",
+        "worth considering:", "worth noting:",
+        "the deeper truth", "the key insight",
+        "remember:", "never forget:", "always remember",
+        "the real question", "the real answer",
+        "it must be", "it should be", "it cannot be",
+        "what separates", "what defines",
+        "you build for", "you design for",
+        "the foundation", "the principle",
+    )
+    if len(lower) < 120 and any(p in lower for p in proverb_markers):
+        return True
+    # Sentences that are generic wisdom with no specific content
+    generic_wisdom = (
+        "is a property of", "is not a feature",
+        "takes care of itself", "the happy path",
+        "a promise between", "that might break",
+        "designed in, not bolted on",
+    )
+    if any(g in lower for g in generic_wisdom):
+        return True
+    return False
 
 
 def _is_code_content(text):
@@ -825,6 +923,12 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
     This is Broca's Area — the speech production center.
     No commercial brains. No external APIs. Pure sovereign composition.
     
+    Returns a dict with:
+      - 'speech': The spoken response (what the user hears/reads)
+      - 'thinking': Internal reasoning fragments (thought bubble, not read aloud)
+    
+    If called by legacy code expecting a string, the dict's __str__ returns speech only.
+    
     MODES:
     - Analytical: structured, detailed answers for technical questions
     - Conversational: warm, natural responses for casual exchange
@@ -833,8 +937,8 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
     """
     if not personality:
         if knowledge:
-            return "\n\n".join(knowledge[:2])
-        return f"{agent_key} standing by."
+            return BrocaResponse(speech="\n\n".join(knowledge[:2]), thinking=knowledge)
+        return BrocaResponse(speech=f"{agent_key} standing by.")
     
     # Detect message type and personality
     msg_type = detect_message_type(user_msg)
@@ -844,45 +948,50 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
     
     # ─── GREETING ───
     if msg_type == 'greeting':
-        return _select_template(GREETINGS, trait_name, trait_value)
+        return BrocaResponse(speech=_select_template(GREETINGS, trait_name, trait_value))
     
     # ─── FAREWELL ───
     if msg_type == 'farewell':
-        return _select_template(FAREWELLS, trait_name, trait_value)
+        return BrocaResponse(speech=_select_template(FAREWELLS, trait_name, trait_value))
     
     # ─── IDENTITY ───
     if msg_type == 'identity':
         template = _select_template(IDENTITY, trait_name, trait_value)
-        return template.format(
+        return BrocaResponse(speech=template.format(
             agent=agent_key,
             interactions=personality.interaction_count
-        )
+        ))
     
     # ─── ANALYTICAL or CONVERSATIONAL ───
     
+    # Collect ALL raw fragments for the thinking bubble
+    thinking_fragments = []
+    
     # Build content fragments: KNOWLEDGE ONLY when available.
-    # Speech patterns (old proverbs/one-liners) are ONLY used as last resort
-    # when there is zero knowledge — they were drowning real answers.
     all_fragments = []
     if directives:
-        all_fragments.extend([str(d) for d in directives])
+        for d in directives:
+            d_str = str(d)
+            thinking_fragments.append(f"[directive] {d_str}")
+            # Only pass non-proverb directives to speech
+            if not _is_proverb(d_str):
+                all_fragments.append(d_str)
+            else:
+                thinking_fragments.append(f"[filtered-proverb] {d_str}")
     if knowledge:
-        all_fragments.extend(knowledge)
-    
-    # NO speech patterns, NO swarm scan — these fill responses with
-    # stale proverbs. If there's no real knowledge, the personality
-    # fallback below ("I don't have mesh coverage...") is the honest answer.
+        for k in knowledge:
+            thinking_fragments.append(f"[recall] {k}")
+            # Filter proverbs from speech, keep in thinking
+            if not _is_proverb(k):
+                all_fragments.append(k)
+            else:
+                thinking_fragments.append(f"[filtered-proverb] {k}")
     
     # Weave with more sentences — let knowledge speak fully, not truncated
     core_content = _weave_fragments(all_fragments, user_msg, max_sentences=10, agent_key=agent_key) if all_fragments else None
     
     # No neuron knowledge for this topic — return a personality-driven response.
-    # IMPORTANT: This must be > 40 chars and NOT contain ACKNOWLEDGE_MARKERS so
-    # that broca_is_real = True in the server, stopping the agent from falling through
-    # to the LLM fallback chain (which causes long timeouts under parallel load).
     if not core_content:
-        # Use personality + context-aware fallback — agent stays in character
-        # without leaking system details or canned phrases
         personality_fallback = {
             "curiosity_high": f"That's a topic I'm still developing depth on. My mesh is actively building context around it — come back to this and I'll have more to offer.",
             "warmth_high": f"I don't have strong mesh coverage on that yet. My knowledge is growing — this will be richer the next time you ask.",
@@ -893,7 +1002,7 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
         }
         fallback = personality_fallback.get(f"{trait_name}_high",
             f"My mesh hasn't built strong coverage for that topic yet. Ask me again — I learn from every query.")
-        return fallback
+        return BrocaResponse(speech=fallback, thinking=thinking_fragments)
     
     # Phase 3: Frame content by user intent
     intent = extract_intent(user_msg)
@@ -910,14 +1019,10 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
     bridge = _pick_fresh(bridge_pool, _recent_bridges)
     closer = _select_template(CLOSERS, trait_name, trait_value)
     
-    # Continuation prefix DISABLED — was stacking a 4th template layer on every response
-    # causing patterns like: "Going deeper on this, Let me explore this... What I've discovered is..."
     continuation = ""
     
     # When we have real knowledge, let it speak directly.
-    # Only add opener/bridge for short or identity responses.
     if knowledge and len(knowledge) > 0:
-        # Knowledge-driven: content speaks for itself, just a short opener
         response = f"{opener} {core_content}" if opener.strip() else core_content
     elif brevity > 0.65:
         response = core_content
@@ -934,15 +1039,13 @@ def compose_response(agent_key, user_msg, knowledge=None, directives=None,
     response = re.sub(r'^\s*[,.:;]\s*', '', response)
     
     # PHASE 5: STORE RESPONSE AS SPEECH NEURON
-    # Only store when the response was built from REAL knowledge—
-    # generic proverb-based responses should NOT be stored (they multiply).
     if response and len(response) > 40 and knowledge and len(knowledge) > 0:
         try:
             _store_speech_neuron(agent_key, user_msg, response)
         except Exception:
             pass
     
-    return response
+    return BrocaResponse(speech=response, thinking=thinking_fragments)
 
 
 def _store_speech_neuron(agent_key, user_msg, response):
